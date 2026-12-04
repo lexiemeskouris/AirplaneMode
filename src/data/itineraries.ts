@@ -38,6 +38,12 @@ import malta from "@/assets/malta.jpg";
 import southAfrica from "@/assets/south-africa.jpg";
 import victoriaFalls from "@/assets/victoria-falls.jpg";
 import stockholm from "@/assets/stockholm.jpg";
+import oman from "@/assets/oman.jpg";
+import kualaLumpur from "@/assets/kuala-lumpur.jpg";
+import australia from "@/assets/australia.jpg";
+import newZealand from "@/assets/new-zealand.jpg";
+import india from "@/assets/india.jpg";
+import dubai from "@/assets/dubai.jpg";
 import morocco from "@/assets/morocco.jpg";
 import cardiff from "@/assets/cardiff.jpg";
 import peru from "@/assets/peru.jpg";
@@ -6826,6 +6832,108 @@ export const itineraries: Itinerary[] = [
         ],
       },
     ],
+  },
+  {
+    slug: "oman",
+    title: "Six Days in Oman",
+    destination: "Oman",
+    country: "Oman",
+    coords: { lat: 23.588, lon: 58.3829 },
+    duration: "6 days",
+    season: "January",
+    summary:
+      "Wadis, a night in the dunes, mountain villages and Muscat, driven in a 4x4.",
+    cover: oman,
+    gated: false,
+    comingSoon: true,
+    teaser: "A road trip with four of us in one car.",
+    tags: ["#Wadis", "#Dunes", "#Muscat"],
+    highlights: ["Wadis", "Desert camp", "Mountains", "Muscat"],
+  },
+  {
+    slug: "kuala-lumpur",
+    title: "Three Days in Kuala Lumpur",
+    destination: "Kuala Lumpur",
+    country: "Malaysia",
+    coords: { lat: 3.139, lon: 101.6869 },
+    duration: "3 days",
+    season: "January",
+    summary:
+      "Chinatown, Batu Caves, the Petronas Towers and a lot of cheap eating.",
+    cover: kualaLumpur,
+    gated: false,
+    comingSoon: true,
+    teaser: "Planned around cheap food.",
+    tags: ["#BatuCaves", "#JalanAlor", "#Petronas"],
+    highlights: ["Street food", "Batu Caves", "Chinatown"],
+  },
+  {
+    slug: "australia",
+    title: "Eight Days in Australia",
+    destination: "Sydney and Melbourne",
+    country: "Australia",
+    coords: { lat: -33.8688, lon: 151.2093 },
+    duration: "8 days",
+    season: "January",
+    summary:
+      "The Coogee to Bondi walk, a day in Manly, the Opera House, then Melbourne and a day at the Australian Open.",
+    cover: australia,
+    gated: false,
+    comingSoon: true,
+    teaser: "Four days in Sydney, three in Melbourne.",
+    tags: ["#BondiToCoogee", "#Manly", "#AustralianOpen"],
+    highlights: ["Beaches", "Coastal walks", "Australian Open", "Coffee"],
+  },
+  {
+    slug: "new-zealand",
+    title: "Seven Days in New Zealand",
+    destination: "New Zealand",
+    country: "New Zealand",
+    coords: { lat: -44.0, lon: 170.15 },
+    duration: "7 days",
+    season: "January",
+    summary:
+      "A South Island road trip from Christchurch to Queenstown, by way of Lake Tekapo, Aoraki/Mount Cook and Wānaka.",
+    cover: newZealand,
+    gated: false,
+    comingSoon: true,
+    teaser: "Driven from Christchurch to Queenstown.",
+    tags: ["#Tekapo", "#HookerValley", "#Wanaka"],
+    highlights: ["Road trip", "Lakes", "Hikes", "Wine"],
+  },
+  {
+    slug: "india",
+    title: "Seven Days in India",
+    destination: "India",
+    country: "India",
+    coords: { lat: 27.1751, lon: 78.0421 },
+    duration: "7 days",
+    season: "February",
+    summary:
+      "Delhi, sunrise at the Taj Mahal, two safaris in Ranthambore and the Pink City in Jaipur.",
+    cover: india,
+    gated: false,
+    comingSoon: true,
+    teaser: "Driven from Delhi to Jaipur.",
+    tags: ["#TajMahal", "#Ranthambore", "#Jaipur"],
+    highlights: ["Taj Mahal", "Safari", "Forts", "Old Delhi"],
+  },
+  {
+    slug: "dubai",
+    title: "Three Days in Dubai",
+    destination: "Dubai",
+    country: "United Arab Emirates",
+    coords: { lat: 25.2048, lon: 55.2708 },
+    duration: "3 days",
+    season: "February",
+    summary:
+      "Kite Beach, Downtown and the Burj Khalifa, and a beach club day, based in Dubai Marina.",
+    cover: dubai,
+    gated: false,
+    comingSoon: true,
+    teaser: "No early starts.",
+    tags: ["#KiteBeach", "#BurjKhalifa", "#DubaiMarina"],
+    highlights: ["Beaches", "Burj Khalifa", "Beach clubs"],
   },
 ];
 

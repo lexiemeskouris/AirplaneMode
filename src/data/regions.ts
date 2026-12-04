@@ -8,6 +8,7 @@ export const REGIONS = [
   "The Americas",
   "Asia",
   "Middle East and Africa",
+  "Australia and New Zealand",
   "Elsewhere",
 ] as const;
 
@@ -54,14 +55,21 @@ const BY_COUNTRY: Record<string, Region> = {
   Taiwan: "Asia",
   Thailand: "Asia",
   Vietnam: "Asia",
+  Malaysia: "Asia",
+  India: "Asia",
   // Middle East and Africa
   Egypt: "Middle East and Africa",
   Morocco: "Middle East and Africa",
+  Oman: "Middle East and Africa",
+  "United Arab Emirates": "Middle East and Africa",
   "Saudi Arabia": "Middle East and Africa",
   Tunisia: "Middle East and Africa",
   "South Africa": "Middle East and Africa",
   Tanzania: "Middle East and Africa",
   "Zimbabwe and Zambia": "Middle East and Africa",
+  // Australia and New Zealand
+  Australia: "Australia and New Zealand",
+  "New Zealand": "Australia and New Zealand",
 };
 
 export function regionOf(country: string): Region {
