@@ -6943,15 +6943,101 @@ export const itineraries: Itinerary[] = [
     country: "Germany",
     coords: { lat: 50.9375, lon: 6.9603 },
     duration: "3 days",
-    season: "Winter",
+    season: "December",
     summary:
-      "Two cities on the Rhine, about half an hour apart by train, in one trip.",
+      "Christmas markets in both cities, a night out on Kurze Straße, and Düsseldorf's Little Tokyo.",
     cover: cologneDusseldorf,
     gated: false,
-    comingSoon: true,
-    teaser: "Cologne and Düsseldorf in one trip.",
-    tags: ["#Cologne", "#Dusseldorf", "#Rhine"],
-    highlights: ["Cologne", "Düsseldorf", "The Rhine"],
+    teaser: "Based in Düsseldorf, with a day trip to Cologne.",
+    tags: ["#ChristmasMarkets", "#KurzeStrasse", "#LittleTokyo"],
+    highlights: ["Christmas markets", "Altstadt bars", "Little Tokyo"],
+    days: [
+      {
+        day: "Day One",
+        title: "Altstadt Markets and Kurze Straße",
+        activities: [
+          {
+            time: "12:00",
+            description: "Pasta at Casa Cortilla.",
+            places: [{ name: "Casa Cortilla", near: "Düsseldorf, Germany" }],
+          },
+          {
+            description: "Christmas markets in the Altstadt, then shopping in the centre.",
+            places: [{ name: "Peek & Cloppenburg", near: "Düsseldorf, Germany" }],
+          },
+          {
+            time: "20:30",
+            description: "Dinner at Da Clà.",
+            places: [{ name: "Da Clà", near: "Düsseldorf, Germany" }],
+          },
+          {
+            description: "Night out, starting at Brauerei Kürzer and moving round the bars on Kurze Straße.",
+            places: [
+              { name: "Brauerei Kürzer", near: "Düsseldorf, Germany" },
+              { name: "Kurze Straße", near: "Düsseldorf, Germany" },
+            ],
+          },
+          {
+            description: "Kebab at KudrEt.",
+            places: [{ name: "KudrEt", near: "Düsseldorf, Germany" }],
+          },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Cologne's Christmas Markets",
+        activities: [
+          {
+            description: "Train from Düsseldorf Hbf to Köln Hbf.",
+            places: [{ name: "Köln Hbf", near: "Cologne, Germany" }],
+          },
+          {
+            description: "The Christmas market at the cathedral.",
+            places: [{ name: "Cologne Cathedral Christmas Market", near: "Cologne, Germany" }],
+          },
+          {
+            description: "Heinzels Wintermärchen.",
+            places: [{ name: "Heinzels Wintermärchen", near: "Cologne, Germany" }],
+          },
+          {
+            description: "The harbour market by the Chocolate Museum.",
+            places: [{ name: "Hafen-Weihnachtsmarkt", near: "Cologne, Germany" }],
+          },
+          {
+            description: "Markt der Engel, on Neumarkt.",
+            places: [{ name: "Markt der Engel", near: "Cologne, Germany" }],
+          },
+          {
+            description: "Order in from La Noodle and watch Christmas movies.",
+            places: [{ name: "La Noodle", near: "Düsseldorf, Germany" }],
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "Hofgarten and Little Tokyo",
+        activities: [
+          {
+            time: "15:00",
+            description: "Hofgarten.",
+            places: [{ name: "Hofgarten", near: "Düsseldorf, Germany" }],
+          },
+          {
+            time: "17:00",
+            description: "Little Tokyo on Immermannstraße: Japanese supermarkets, bakeries and shops.",
+            places: [{ name: "Immermannstraße", near: "Düsseldorf, Germany" }],
+          },
+          {
+            time: "18:30",
+            description: "Ramen at Takumi or Naniwa.",
+            places: [
+              { name: "Takumi", near: "Düsseldorf, Germany" },
+              { name: "Naniwa", near: "Düsseldorf, Germany" },
+            ],
+          },
+        ],
+      },
+    ],
   },
 ];
 
