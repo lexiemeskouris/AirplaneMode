@@ -44,6 +44,7 @@ import australia from "@/assets/australia.jpg";
 import newZealand from "@/assets/new-zealand.jpg";
 import india from "@/assets/india.jpg";
 import dubai from "@/assets/dubai.jpg";
+import cologneDusseldorf from "@/assets/cologne-dusseldorf.jpg";
 import morocco from "@/assets/morocco.jpg";
 import cardiff from "@/assets/cardiff.jpg";
 import peru from "@/assets/peru.jpg";
@@ -6934,6 +6935,23 @@ export const itineraries: Itinerary[] = [
     teaser: "No early starts.",
     tags: ["#KiteBeach", "#BurjKhalifa", "#DubaiMarina"],
     highlights: ["Beaches", "Burj Khalifa", "Beach clubs"],
+  },
+  {
+    slug: "cologne-dusseldorf",
+    title: "Three Days in Cologne and Düsseldorf",
+    destination: "Cologne and Düsseldorf",
+    country: "Germany",
+    coords: { lat: 50.9375, lon: 6.9603 },
+    duration: "3 days",
+    season: "Winter",
+    summary:
+      "Two cities on the Rhine, about half an hour apart by train, in one trip.",
+    cover: cologneDusseldorf,
+    gated: false,
+    comingSoon: true,
+    teaser: "Cologne and Düsseldorf in one trip.",
+    tags: ["#Cologne", "#Dusseldorf", "#Rhine"],
+    highlights: ["Cologne", "Düsseldorf", "The Rhine"],
   },
 ];
 
