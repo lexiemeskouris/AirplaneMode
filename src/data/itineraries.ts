@@ -7015,25 +7015,30 @@ export const itineraries: Itinerary[] = [
       },
       {
         day: "Day Three",
-        title: "Hofgarten and Little Tokyo",
+        title: "Hofgarten, Little Tokyo, and the Airport",
         activities: [
           {
-            time: "15:00",
+            time: "09:30",
             description: "Hofgarten.",
             places: [{ name: "Hofgarten", near: "Düsseldorf, Germany" }],
           },
           {
-            time: "17:00",
+            time: "10:30",
             description: "Little Tokyo on Immermannstraße: Japanese supermarkets, bakeries and shops.",
             places: [{ name: "Immermannstraße", near: "Düsseldorf, Germany" }],
           },
           {
-            time: "18:30",
-            description: "Ramen at Takumi or Naniwa.",
+            time: "12:00",
+            description: "Lunch at Takumi or Naniwa.",
             places: [
               { name: "Takumi", near: "Düsseldorf, Germany" },
               { name: "Naniwa", near: "Düsseldorf, Germany" },
             ],
+          },
+          {
+            time: "13:30",
+            description: "Head to Düsseldorf Airport for an afternoon flight.",
+            places: [{ name: "Düsseldorf Airport", near: "Düsseldorf, Germany" }],
           },
         ],
       },
