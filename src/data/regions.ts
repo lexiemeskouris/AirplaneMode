@@ -53,6 +53,7 @@ const BY_COUNTRY: Record<string, Region> = {
   Singapore: "Asia",
   "South Korea": "Asia",
   Taiwan: "Asia",
+  China: "Asia",
   Thailand: "Asia",
   Vietnam: "Asia",
   Malaysia: "Asia",
