@@ -46,6 +46,8 @@ type TileProps = {
   cta: string;
   gated?: boolean;
   comingSoon?: boolean | undefined;
+  /** A recs page with no timed day anywhere in it. */
+  recsOnly?: boolean;
   // Explicitly undefined-able: an itinerary with no link passes undefined
   // through, and exactOptionalPropertyTypes rejects a bare optional.
   bmcUrl?: string | undefined;
@@ -56,7 +58,7 @@ type TileProps = {
  * lines up: fixed 4:5 cover, clamped summary, and the link pinned to the bottom.
  */
 function Tile(props: TileProps) {
-  const { kind, slug, cover, title, country, summary, tags, chipA, chipB, cta, gated, comingSoon, bmcUrl } =
+  const { kind, slug, cover, title, country, summary, tags, chipA, chipB, cta, gated, comingSoon, bmcUrl, recsOnly } =
     props;
   // Tags that only repeat the title ("#Ljubljana" under "Ljubljana and Lake
   // Bled") waste the two chips a phone shows, so they are dropped.
@@ -112,9 +114,9 @@ function Tile(props: TileProps) {
           )}
         </div>
 
-        {/* Recs pages have no day-by-day plan. Their chips can read like an
-            itinerary's ("4 DAYS"), so a corner tag says so outright. */}
-        {kind === "recommendation" && (
+        {/* A recs page with no timed day in it. Pages like New York carry
+            day plans inside their sections, so they don't get the tag. */}
+        {recsOnly && (
           <span className="pointer-events-none absolute bottom-2 right-2 z-10 rounded-full bg-brand-indigo px-2.5 py-1 text-[0.65rem] font-extrabold tracking-tight text-background shadow-sm sm:bottom-3 sm:right-3">
             RECS ONLY
           </span>
@@ -438,6 +440,7 @@ function Index() {
               chipA={g.label ?? "RECS"}
               chipB={spots >= tips ? `${spots} SPOTS` : `${tips} TIPS`}
               cta="See the list"
+              recsOnly={!g.sections.some((s) => s.activities?.length)}
             />
           ),
         };
