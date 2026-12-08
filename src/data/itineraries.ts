@@ -6976,7 +6976,7 @@ export const itineraries: Itinerary[] = [
           },
           {
             description: "Christmas markets in the Altstadt.",
-            places: [{ name: "Marktplatz", near: "Düsseldorf, Germany" }],
+            places: [{ name: "Altstadt", near: "Düsseldorf, Germany" }],
           },
           {
             time: "20:30",
@@ -7028,38 +7028,33 @@ export const itineraries: Itinerary[] = [
       },
       {
         day: "Day Three",
-        title: "Hofgarten, Little Tokyo, and the Airport",
+        title: "Hofgarten, Little Tokyo, and Christmas Markets",
         activities: [
           {
             time: "09:30",
-            description: "Hofgarten.",
+            description: "Morning walk through the Hofgarten with a coffee.",
             places: [{ name: "Hofgarten", near: "Düsseldorf, Germany" }],
           },
           {
-            time: "10:15",
-            description: "Little Tokyo on Immermannstraße: Japanese supermarkets, bakeries and shops.",
-            places: [{ name: "Immermannstraße", near: "Düsseldorf, Germany" }],
-          },
-          {
-            time: "11:30",
-            description: "Lunch at Takumi or Naniwa.",
+            time: "12:00",
+            description: "Ramen at Takumi or Naniwa.",
             places: [
               { name: "Takumi", near: "Düsseldorf, Germany" },
               { name: "Naniwa", near: "Düsseldorf, Germany" },
             ],
           },
           {
-            time: "12:30",
-            description: "The Handwerkermarkt on Marktplatz, then Roncalli's Weihnachtspromenade on Burgplatz.",
-            places: [
-              { name: "Marktplatz Handwerkermarkt", near: "Düsseldorf, Germany" },
-              { name: "Roncalli's Weihnachtspromenade", near: "Düsseldorf, Germany" },
-            ],
+            time: "13:30",
+            description: "Little Tokyo on Immermannstraße: Japanese supermarkets, bakeries and shops.",
+            places: [{ name: "Immermannstraße", near: "Düsseldorf, Germany" }],
           },
           {
-            time: "13:30",
-            description: "Head to Düsseldorf Airport for an afternoon flight.",
-            places: [{ name: "Düsseldorf Airport", near: "Düsseldorf, Germany" }],
+            time: "17:00",
+            description: "The Handwerkermarkt on Marktplatz, then Roncalli's Weihnachtspromenade on Burgplatz.",
+            places: [
+              { name: "Marktplatz", near: "Düsseldorf, Germany" },
+              { name: "Roncalli's Weihnachtspromenade", near: "Düsseldorf, Germany" },
+            ],
           },
         ],
       },
