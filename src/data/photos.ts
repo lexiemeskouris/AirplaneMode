@@ -382,9 +382,14 @@ const CAPTIONS: Record<string, string> = {
   "mallorca/05.jpg": "In crochet, at lunch by the sea.",
   "mallorca/06.jpg": "If lost, return to Emma. If lost, return to Lexie.",
 
-  // Cologne and Düsseldorf. Only the shots the frame confirms are captioned;
-  // the rest wait for Lexie.
+  // Cologne and Düsseldorf.
+  "cologne-dusseldorf/01.jpg": "At Da Clà.",
+  "cologne-dusseldorf/02.jpg": "At Higher Coffee Roastery.",
   "cologne-dusseldorf/03.jpg": "The Christmas market at Cologne Cathedral.",
+  "cologne-dusseldorf/04-w.jpg": "At the Cologne Cathedral market.",
+  "cologne-dusseldorf/05.jpg": "Dinner at Da Clà.",
+  "cologne-dusseldorf/06.jpg": "The Cologne Cathedral market.",
+  "cologne-dusseldorf/07-w.jpg": "Pregaming at Lylan's apartment.",
   "cologne-dusseldorf/08.jpg": "At Brauerei Kürzer.",
 
   // Lisbon.
