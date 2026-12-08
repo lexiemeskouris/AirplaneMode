@@ -5155,6 +5155,11 @@ export const itineraries: Itinerary[] = [
             places: [{ name: "Seongsu-dong", near: "Seoul, South Korea" }],
           },
           {
+            description:
+              "Custom foundation at Amore Seongsu, matched to your shade. They also make custom lip colour and custom skincare.",
+            places: [{ name: "Amore Seongsu", near: "Seoul, South Korea" }],
+          },
+          {
             description: "Seoul Forest Park, one to two hours.",
             places: [{ name: "Seoul Forest" }],
           },

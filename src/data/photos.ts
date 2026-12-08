@@ -238,7 +238,7 @@ const CAPTIONS: Record<string, string> = {
   // Seoul.
   "seoul/01.jpg": "The Gangnam Style sculpture, two giant gold fists.",
   "seoul/02-w.jpg": "Under the shelves at Starfield Library in COEX.",
-  "seoul/03.jpg": "A machine matching my foundation shade. It went with 19C1.",
+  "seoul/03.jpg": "A machine matching my foundation shade at Amore Seongsu. It went with 19C1.",
   "seoul/04.jpg": "Every angle of the face, measured to the decimal.",
   "seoul/05.jpg": "The aqua facial, from inside the bubble.",
   "seoul/06.jpg": "In hanbok at Gyeongbokgung, which gets you in free.",
