@@ -6846,10 +6846,219 @@ export const itineraries: Itinerary[] = [
       "Wadis, a night in the dunes, mountain villages and Muscat, driven in a 4x4.",
     cover: oman,
     gated: false,
-    comingSoon: true,
     teaser: "A road trip with four of us in one car.",
     tags: ["#Wadis", "#Dunes", "#Muscat"],
     highlights: ["Wadis", "Desert camp", "Mountains", "Muscat"],
+    days: [
+      {
+        day: "Day One",
+        title: "Arrive in Muscat",
+        activities: [
+          {
+            time: "23:10",
+            description: "Land at Muscat airport.",
+          },
+          {
+            time: "00:00",
+            description: "Check in at Gisa Hostel in Mawaleh, near the airport.",
+            places: [{ name: "Gisa Hostel", near: "Mawaleh, Oman" }],
+          },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Bimmah, Wadi Shab, and the Desert",
+        activities: [
+          {
+            time: "07:30",
+            description: "Pick up the 4x4 at Muscat airport and get cash (Omani rials) before the drive.",
+          },
+          {
+            time: "09:00",
+            description: "Bimmah Sinkhole.",
+            places: [{ name: "Bimmah Sinkhole", near: "Oman" }],
+          },
+          {
+            time: "10:00",
+            description: "Wadi Shab: boat across (cash), then hike in and swim to the keyhole cave.",
+            places: [{ name: "Wadi Shab", near: "Oman" }],
+          },
+          {
+            time: "13:30",
+            description: "Lunch at Tiwi Restaurant on Tiwi beach or Vaidyans Fish & Grill in Sur.",
+            places: [
+              { name: "Tiwi Restaurant", near: "Tiwi, Oman" },
+              { name: "Vaidyans Fish & Grill", near: "Sur, Oman" },
+            ],
+          },
+          {
+            time: "16:45",
+            description: "Check in at the Infinity Camp office in Bidiyah, then drive into the dunes to camp.",
+            places: [{ name: "Infinity Camp", near: "Bidiyah, Oman" }],
+          },
+          {
+            time: "17:15",
+            description: "Sunset on the dunes.",
+          },
+          {
+            time: "19:30",
+            description: "Dinner at camp.",
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "Wadi Bani Khalid to Misfat Al Abriyeen",
+        activities: [
+          {
+            time: "07:30",
+            description: "Breakfast at camp, then drive out of the desert.",
+          },
+          {
+            time: "08:30",
+            description: "Wadi Bani Khalid and Muqal cave.",
+            places: [{ name: "Wadi Bani Khalid", near: "Oman" }],
+          },
+          {
+            time: "13:15",
+            description: "Lunch at Bin Ateeq, Nizwa.",
+            places: [{ name: "Bin Ateeq", near: "Nizwa, Oman" }],
+          },
+          {
+            time: "15:00",
+            description: "Optional: Bait Al Safah museum in Al Hamra.",
+            places: [{ name: "Bait Al Safah", near: "Al Hamra, Oman" }],
+          },
+          {
+            time: "16:00",
+            description: "Check in at Al Misfah Hospitality Inn.",
+            places: [{ name: "Al Misfah Hospitality Inn", near: "Misfat Al Abriyeen, Oman" }],
+          },
+          {
+            time: "16:15",
+            description: "Walk the village, terraces and falaj until sunset.",
+            places: [{ name: "Misfat Al Abriyeen", near: "Oman" }],
+          },
+          {
+            time: "19:30",
+            description: "Dinner at the inn.",
+          },
+        ],
+      },
+      {
+        day: "Day Four",
+        title: "The Balcony Walk on Jebel Shams",
+        activities: [
+          {
+            time: "07:00",
+            description: "Breakfast at the inn, then drive up Jebel Shams.",
+          },
+          {
+            time: "08:45",
+            description: "The Balcony Walk (W6), starting from Al Khitaym Guest House.",
+            places: [{ name: "Balcony Walk W6", near: "Jebel Shams, Oman" }],
+          },
+          {
+            time: "12:45",
+            description: "Lunch at Jebel Shams Resort.",
+            places: [{ name: "Jebel Shams Resort", near: "Jebel Shams, Oman" }],
+          },
+          {
+            time: "14:00",
+            description: "Check in at Al Khitaym Guest House.",
+            places: [{ name: "Al Khitaym Guest House", near: "Jebel Shams, Oman" }],
+          },
+          {
+            time: "17:15",
+            description: "Sunset on the canyon rim outside the guesthouse.",
+          },
+          {
+            time: "19:30",
+            description: "Home-cooked dinner at the guesthouse. Cash only.",
+          },
+        ],
+      },
+      {
+        day: "Day Five",
+        title: "Nizwa to Muscat",
+        activities: [
+          {
+            time: "06:45",
+            description: "Nizwa Friday goat market.",
+            places: [{ name: "Nizwa Goat Market", near: "Nizwa, Oman" }],
+          },
+          {
+            time: "08:30",
+            description: "Breakfast at Athar Café, overlooking the fort.",
+            places: [{ name: "Athar Café", near: "Nizwa, Oman" }],
+          },
+          {
+            time: "09:00",
+            description: "Nizwa Fort.",
+            places: [{ name: "Nizwa Fort", near: "Nizwa, Oman" }],
+          },
+          {
+            time: "10:30",
+            description: "Nizwa Souk.",
+            places: [{ name: "Nizwa Souk", near: "Nizwa, Oman" }],
+          },
+          {
+            time: "12:00",
+            description: "Lunch at Al Aqr Traditional Restaurant.",
+            places: [{ name: "Al Aqr Traditional Restaurant", near: "Nizwa, Oman" }],
+          },
+          {
+            time: "15:30",
+            description: "Check in at JW Marriott Hotel Muscat.",
+            places: [{ name: "JW Marriott Hotel Muscat", near: "Muscat, Oman" }],
+          },
+          {
+            time: "17:00",
+            description: "Mutrah Souk.",
+            places: [{ name: "Mutrah Souk", near: "Muscat, Oman" }],
+          },
+          {
+            time: "18:30",
+            description: "Walk the Mutrah Corniche.",
+            places: [{ name: "Mutrah Corniche", near: "Muscat, Oman" }],
+          },
+          {
+            time: "19:30",
+            description: "Dinner at Bait Al Luban.",
+            places: [{ name: "Bait Al Luban", near: "Muscat, Oman" }],
+          },
+        ],
+      },
+      {
+        day: "Day Six",
+        title: "Muscat",
+        activities: [
+          {
+            time: "08:30",
+            description: "Breakfast at the hotel.",
+          },
+          {
+            time: "09:30",
+            description: "Sultan Qaboos Grand Mosque. Non-Muslim visitors until about 11:00.",
+            places: [{ name: "Sultan Qaboos Grand Mosque", near: "Muscat, Oman" }],
+          },
+          {
+            time: "12:00",
+            description: "Lunch at Mani's Café, Qurum.",
+            places: [{ name: "Mani's Café", near: "Muscat, Oman" }],
+          },
+          {
+            time: "13:30",
+            description: "Qurum beach.",
+            places: [{ name: "Qurum Beach", near: "Muscat, Oman" }],
+          },
+          {
+            time: "17:45",
+            description: "Return the 4x4 at Muscat airport.",
+          },
+        ],
+      },
+    ],
   },
   {
     slug: "kuala-lumpur",
@@ -6863,10 +7072,131 @@ export const itineraries: Itinerary[] = [
       "Chinatown, Batu Caves, the Petronas Towers and a lot of cheap eating.",
     cover: kualaLumpur,
     gated: false,
-    comingSoon: true,
     teaser: "Planned around cheap food.",
     tags: ["#BatuCaves", "#JalanAlor", "#Petronas"],
     highlights: ["Street food", "Batu Caves", "Chinatown"],
+    days: [
+      {
+        day: "Day One",
+        title: "Bukit Bintang and the Petronas Towers",
+        activities: [
+          {
+            time: "08:05",
+            description: "Land at KLIA.",
+          },
+          {
+            time: "10:00",
+            description: "Drop your bags at EQ.",
+            places: [{ name: "EQ Kuala Lumpur", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "12:30",
+            description: "Lunch at Congkak, Bukit Bintang.",
+            places: [{ name: "Congkak", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "14:00",
+            description: "Check in, then the pool at EQ.",
+          },
+          {
+            time: "17:30",
+            description: "Walk to KLCC Park for the Petronas Twin Towers.",
+            places: [{ name: "KLCC Park", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "18:45",
+            description: "Sunset drinks at Sky51, EQ's rooftop bar.",
+            places: [{ name: "Sky51", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "20:00",
+            description: "Dinner at Kampachi, EQ.",
+            places: [{ name: "Kampachi EQ", near: "Kuala Lumpur, Malaysia" }],
+          },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Batu Caves and Old KL",
+        activities: [
+          {
+            time: "10:00",
+            description: "Breakfast at EQ.",
+          },
+          {
+            time: "11:00",
+            description: "Batu Caves: climb the 272 rainbow steps to the Temple Cave. Cover shoulders and knees.",
+            places: [{ name: "Batu Caves", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "13:45",
+            description: "Lunch at Nam Heong Chicken Rice, Chinatown.",
+            places: [{ name: "Nam Heong Chicken Rice", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "14:30",
+            description: "Walk through Petaling Street.",
+            places: [{ name: "Petaling Street", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "15:00",
+            description: "Kwai Chai Hong, Sri Mahamariamman Temple and Guan Di Temple.",
+            places: [
+              { name: "Kwai Chai Hong", near: "Kuala Lumpur, Malaysia" },
+              { name: "Sri Mahamariamman Temple", near: "Kuala Lumpur, Malaysia" },
+              { name: "Guan Di Temple", near: "Kuala Lumpur, Malaysia" },
+            ],
+          },
+          {
+            time: "16:00",
+            description: "Walk past Central Market and Kasturi Walk.",
+            places: [{ name: "Central Market", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "16:15",
+            description: "Merdeka Square: the Sultan Abdul Samad Building, Masjid Jamek and the River of Life.",
+            places: [{ name: "Merdeka Square", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "18:15",
+            description: "Dinner at De.Wan 1958 by Chef Wan, The LINC KL.",
+            places: [{ name: "De.Wan 1958", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "20:00",
+            description: "Walk to Saloma Bridge for the Petronas Towers lit up at night.",
+            places: [{ name: "Saloma Bridge", near: "Kuala Lumpur, Malaysia" }],
+          },
+          {
+            time: "21:45",
+            description: "Optional: speakeasy at Three X Co.",
+            places: [{ name: "Three X Co", near: "Kuala Lumpur, Malaysia" }],
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "Slow Morning, Fly to Sydney",
+        activities: [
+          {
+            time: "10:00",
+            description: "Breakfast at EQ.",
+          },
+          {
+            time: "11:00",
+            description: "Pool at EQ, then check out.",
+          },
+          {
+            time: "13:45",
+            description: "Grab to KLIA.",
+          },
+          {
+            time: "17:15",
+            description: "Overnight flight to Sydney.",
+          },
+        ],
+      },
+    ],
   },
   {
     slug: "australia",
@@ -6880,10 +7210,301 @@ export const itineraries: Itinerary[] = [
       "The Coogee to Bondi walk, a day in Manly, the Opera House, then Melbourne and a day at the Australian Open.",
     cover: australia,
     gated: false,
-    comingSoon: true,
     teaser: "Four days in Sydney, three in Melbourne.",
     tags: ["#BondiToCoogee", "#Manly", "#AustralianOpen"],
     highlights: ["Beaches", "Coastal walks", "Australian Open", "Coffee"],
+    days: [
+      {
+        day: "Day One",
+        title: "Arrive in Sydney, Surry Hills Food Tour",
+        activities: [
+          {
+            time: "06:30",
+            description: "Land in Sydney.",
+          },
+          {
+            time: "08:00",
+            description: "Leave your bags at YEHS Hotel Sydney CBD.",
+            places: [{ name: "YEHS Hotel Sydney CBD", near: "Sydney, Australia" }],
+          },
+          {
+            time: "12:00",
+            description: "Food tour of Surry Hills with Secret Food Tours. This is lunch.",
+            places: [{ name: "Secret Food Tours Sydney", near: "Sydney, Australia" }],
+          },
+          {
+            time: "15:30",
+            description: "Back to the hotel to rest.",
+          },
+          {
+            time: "18:30",
+            description: "Woolloomooloo and the Finger Wharf. Optional swim at Andrew (Boy) Charlton Pool, open until 20:00.",
+            places: [
+              { name: "Finger Wharf", near: "Sydney, Australia" },
+              { name: "Andrew (Boy) Charlton Pool", near: "Sydney, Australia" },
+            ],
+          },
+          {
+            time: "20:00",
+            description: "Optional dinner: a pie at Harry's Café de Wheels, or walk up to The Apollo, Potts Point.",
+            places: [
+              { name: "Harry's Café de Wheels", near: "Sydney, Australia" },
+              { name: "The Apollo", near: "Sydney, Australia" },
+            ],
+          },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Bondi and the Coastal Walk",
+        activities: [
+          {
+            time: "09:30",
+            description: "Coffee at Hendry's Coffee.",
+            places: [{ name: "Hendry's Coffee", near: "Sydney, Australia" }],
+          },
+          {
+            time: "10:30",
+            description: "Optional: breakfast at Barzura, Coogee Beach.",
+            places: [{ name: "Barzura", near: "Sydney, Australia" }],
+          },
+          {
+            time: "11:00",
+            description: "Coogee to Bondi coastal walk. Swim at Clovelly or Bronte along the way.",
+            places: [{ name: "Coogee to Bondi Coastal Walk", near: "Sydney, Australia" }],
+          },
+          {
+            time: "14:00",
+            description: "Lunch at Don Pedro's, Bondi.",
+            places: [{ name: "Don Pedro's", near: "Sydney, Australia" }],
+          },
+          {
+            time: "15:15",
+            description: "Drink at the bar at Bondi Icebergs.",
+            places: [{ name: "Bondi Icebergs", near: "Sydney, Australia" }],
+          },
+          {
+            time: "16:00",
+            description: "Beach and swim at Bondi.",
+            places: [{ name: "Bondi Beach", near: "Sydney, Australia" }],
+          },
+          {
+            time: "18:30",
+            description: "Sundowner on the balcony at Hotel Ravesis.",
+            places: [{ name: "Hotel Ravesis", near: "Sydney, Australia" }],
+          },
+          {
+            time: "20:00",
+            description: "Dinner at Totti's Bondi.",
+            places: [{ name: "Totti's Bondi", near: "Sydney, Australia" }],
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "Manly",
+        activities: [
+          {
+            time: "11:00",
+            description: "Ferry from Circular Quay to Manly.",
+            places: [{ name: "Circular Quay", near: "Sydney, Australia" }],
+          },
+          {
+            time: "11:30",
+            description: "Walk the Corso to Manly Beach, then along Marine Parade to Shelly Beach.",
+            places: [{ name: "Shelly Beach", near: "Sydney, Australia" }],
+          },
+          {
+            time: "13:30",
+            description: "Lunch at The Pantry, Manly Beach.",
+            places: [{ name: "The Pantry Manly", near: "Sydney, Australia" }],
+          },
+          {
+            time: "14:30",
+            description: "Beach time at Manly Beach.",
+            places: [{ name: "Manly Beach", near: "Sydney, Australia" }],
+          },
+          {
+            time: "17:30",
+            description: "Ferry back to Circular Quay, then the hotel to change.",
+          },
+          {
+            time: "20:30",
+            description: "Dinner at Bessie's, Surry Hills.",
+            places: [{ name: "Bessie's", near: "Sydney, Australia" }],
+          },
+          {
+            time: "00:30",
+            description: "Oxford Art Factory, Darlinghurst. Open until 04:30 on Fridays.",
+            places: [{ name: "Oxford Art Factory", near: "Sydney, Australia" }],
+          },
+        ],
+      },
+      {
+        day: "Day Four",
+        title: "Watsons Bay and The Rocks",
+        activities: [
+          {
+            time: "11:30",
+            description: "Watsons Bay. Walk the South Head Heritage Trail to Hornby Lighthouse, then swim at Camp Cove.",
+            places: [
+              { name: "Hornby Lighthouse", near: "Sydney, Australia" },
+              { name: "Camp Cove", near: "Sydney, Australia" },
+            ],
+          },
+          {
+            time: "13:30",
+            description: "Pub lunch at the Watsons Bay Hotel beach club.",
+            places: [{ name: "Watsons Bay Hotel", near: "Sydney, Australia" }],
+          },
+          {
+            time: "15:30",
+            description: "Back to the hotel to rest and change.",
+          },
+          {
+            time: "18:00",
+            description: "Pre-dinner cocktail at Maybe Sammy, The Rocks.",
+            places: [{ name: "Maybe Sammy", near: "Sydney, Australia" }],
+          },
+          {
+            time: "19:45",
+            description: "Dinner at Bistecca.",
+            places: [{ name: "Bistecca", near: "Sydney, Australia" }],
+          },
+          {
+            time: "22:00",
+            description: "ivy, or The Unicorn in Paddington.",
+            places: [
+              { name: "ivy", near: "Sydney, Australia" },
+              { name: "The Unicorn", near: "Sydney, Australia" },
+            ],
+          },
+        ],
+      },
+      {
+        day: "Day Five",
+        title: "The Harbour, Then Melbourne",
+        activities: [
+          {
+            time: "10:30",
+            description: "Check out and leave your bags at the hotel.",
+          },
+          {
+            time: "12:00",
+            description: "Lunch at the Sydney Fish Market.",
+            places: [{ name: "Sydney Fish Market", near: "Sydney, Australia" }],
+          },
+          {
+            time: "13:00",
+            description: "Shop at KOOKAÏ Sydney Central, Pitt St Mall.",
+            places: [{ name: "KOOKAÏ Sydney Central", near: "Sydney, Australia" }],
+          },
+          {
+            time: "14:00",
+            description: "Walk through The Domain and the Royal Botanic Garden to Mrs Macquarie's Chair.",
+            places: [
+              { name: "Royal Botanic Garden Sydney", near: "Sydney, Australia" },
+              { name: "Mrs Macquarie's Chair", near: "Sydney, Australia" },
+            ],
+          },
+          {
+            time: "15:00",
+            description: "Walk along the harbour to the Opera House, up the front steps and round to Bennelong Point.",
+            places: [{ name: "Sydney Opera House", near: "Sydney, Australia" }],
+          },
+          {
+            time: "15:30",
+            description: "Drinks at Opera Bar.",
+            places: [{ name: "Opera Bar", near: "Sydney, Australia" }],
+          },
+          {
+            time: "19:15",
+            description: "Fly to Melbourne.",
+          },
+          {
+            time: "22:00",
+            description: "Check in at YEHS Hotel Melbourne CBD.",
+            places: [{ name: "YEHS Hotel Melbourne CBD", near: "Melbourne, Australia" }],
+          },
+        ],
+      },
+      {
+        day: "Day Six",
+        title: "St Kilda",
+        activities: [
+          {
+            time: "10:30",
+            description: "Brunch at Higher Ground.",
+            places: [{ name: "Higher Ground", near: "Melbourne, Australia" }],
+          },
+          {
+            time: "13:30",
+            description: "St Kilda Beach and St Kilda Pier: swim, then walk out along the pier.",
+            places: [{ name: "St Kilda Pier", near: "Melbourne, Australia" }],
+          },
+          {
+            time: "18:30",
+            description: "Dinner at Shandong Mama, Mid City Arcade.",
+            places: [{ name: "Shandong Mama", near: "Melbourne, Australia" }],
+          },
+          {
+            time: "20:00",
+            description: "Cocktails at Caretaker's Cottage, then Three Horses.",
+            places: [
+              { name: "Caretaker's Cottage", near: "Melbourne, Australia" },
+              { name: "Three Horses", near: "Melbourne, Australia" },
+            ],
+          },
+        ],
+      },
+      {
+        day: "Day Seven",
+        title: "The Australian Open",
+        activities: [
+          {
+            time: "09:00",
+            description: "Pastries and coffee to go from Lune Croissanterie's CBD shop.",
+            places: [{ name: "Lune Croissanterie CBD", near: "Melbourne, Australia" }],
+          },
+          {
+            time: "10:00",
+            description: "The Australian Open, all day.",
+            places: [{ name: "Melbourne Park", near: "Melbourne, Australia" }],
+          },
+        ],
+      },
+      {
+        day: "Day Eight",
+        title: "Fitzroy and Collingwood, Fly to Christchurch",
+        activities: [
+          {
+            time: "11:30",
+            description: "Brunch at Proud Mary or Alimentari, Fitzroy.",
+            places: [
+              { name: "Proud Mary", near: "Melbourne, Australia" },
+              { name: "Alimentari", near: "Melbourne, Australia" },
+            ],
+          },
+          {
+            time: "13:00",
+            description: "Smith St in Collingwood, Gertrude St in Fitzroy, then Brunswick St for vintage and street art.",
+            places: [
+              { name: "Smith Street", near: "Melbourne, Australia" },
+              { name: "Gertrude Street", near: "Melbourne, Australia" },
+              { name: "Brunswick Street", near: "Melbourne, Australia" },
+            ],
+          },
+          {
+            time: "16:00",
+            description: "Back to the hotel to collect your bags.",
+          },
+          {
+            time: "19:10",
+            description: "Fly to Christchurch.",
+          },
+        ],
+      },
+    ],
   },
   {
     slug: "new-zealand",
@@ -6897,10 +7518,290 @@ export const itineraries: Itinerary[] = [
       "A South Island road trip from Christchurch to Queenstown, by way of Lake Tekapo, Aoraki/Mount Cook and Wānaka.",
     cover: newZealand,
     gated: false,
-    comingSoon: true,
     teaser: "Driven from Christchurch to Queenstown.",
     tags: ["#Tekapo", "#HookerValley", "#Wanaka"],
     highlights: ["Road trip", "Lakes", "Hikes", "Wine"],
+    days: [
+      {
+        day: "Day One",
+        title: "Christchurch to Lake Tekapo",
+        activities: [
+          {
+            time: "10:00",
+            description: "Pick up the rental car at Christchurch Airport.",
+          },
+          {
+            time: "12:45",
+            description: "Lunch at Fairlie Bakehouse.",
+            places: [{ name: "Fairlie Bakehouse", near: "Fairlie, New Zealand" }],
+          },
+          {
+            time: "14:00",
+            description: "Check in at Mackenzie Motels, Fairlie.",
+            places: [{ name: "Mackenzie Motels", near: "Fairlie, New Zealand" }],
+          },
+          {
+            time: "14:45",
+            description: "Church of the Good Shepherd on the Lake Tekapo lakefront.",
+            places: [{ name: "Church of the Good Shepherd", near: "Lake Tekapo, New Zealand" }],
+          },
+          {
+            time: "16:30",
+            description: "Mt John Summit Track, with coffee at Astro Café at the top.",
+            places: [
+              { name: "Mt John Summit Track", near: "Lake Tekapo, New Zealand" },
+              { name: "Astro Café", near: "Lake Tekapo, New Zealand" },
+            ],
+          },
+          {
+            time: "20:00",
+            description: "Dinner at Kohan.",
+            places: [{ name: "Kohan", near: "Lake Tekapo, New Zealand" }],
+          },
+          {
+            time: "21:30",
+            description: "Drive back to Fairlie. Watch for animals on the road.",
+          },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Lake Pukaki and Aoraki/Mount Cook",
+        activities: [
+          {
+            time: "09:00",
+            description: "Breakfast at Eat Cafe & Bar, Fairlie, then pies and sandwiches from Fairlie Bakehouse for lunch.",
+            places: [{ name: "Eat Cafe & Bar", near: "Fairlie, New Zealand" }],
+          },
+          {
+            time: "11:00",
+            description: "Mt Cook Alpine Salmon shop, Lake Pukaki.",
+            places: [{ name: "Mt Cook Alpine Salmon", near: "Lake Pukaki, New Zealand" }],
+          },
+          {
+            time: "11:45",
+            description: "Drive up Mount Cook Road, stopping at Peter's Lookout.",
+            places: [{ name: "Peter's Lookout", near: "New Zealand" }],
+          },
+          {
+            time: "12:45",
+            description: "Picnic lunch at the White Horse Hill picnic area.",
+            places: [{ name: "White Horse Hill Campground", near: "Aoraki/Mount Cook, New Zealand" }],
+          },
+          {
+            time: "14:00",
+            description: "Tasman Glacier View and Blue Lakes walk.",
+            places: [{ name: "Tasman Glacier View Track", near: "Aoraki/Mount Cook, New Zealand" }],
+          },
+          {
+            time: "15:30",
+            description: "Hooker Valley Track. Kea Point Track is the shorter, easier alternative.",
+            places: [{ name: "Hooker Valley Track", near: "Aoraki/Mount Cook, New Zealand" }],
+          },
+          {
+            time: "19:00",
+            description: "Drive to Twizel and check in.",
+          },
+          {
+            time: "20:00",
+            description: "Dinner at Mint Folk & Co, Twizel.",
+            places: [{ name: "Mint Folk & Co", near: "Twizel, New Zealand" }],
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "Lindis Pass to Wānaka",
+        activities: [
+          {
+            time: "08:30",
+            description: "Breakfast at The Musterers Hut Cafe, Twizel.",
+            places: [{ name: "The Musterers Hut Cafe", near: "Twizel, New Zealand" }],
+          },
+          {
+            time: "09:30",
+            description: "Drive to Wānaka over Lindis Pass.",
+            places: [{ name: "Lindis Pass", near: "New Zealand" }],
+          },
+          {
+            time: "11:30",
+            description: "Swim off the wharf and out to the pontoon.",
+            places: [{ name: "Wanaka Wharf", near: "Wānaka, New Zealand" }],
+          },
+          {
+            time: "12:00",
+            description: "Lunch at Big Fig.",
+            places: [{ name: "Big Fig", near: "Wānaka, New Zealand" }],
+          },
+          {
+            time: "12:40",
+            description: "Walk the lakefront to Rippon, past That Wānaka Tree.",
+            places: [{ name: "That Wānaka Tree", near: "Wānaka, New Zealand" }],
+          },
+          {
+            time: "13:30",
+            description: "Cellar door tasting at Rippon.",
+            places: [{ name: "Rippon", near: "Wānaka, New Zealand" }],
+          },
+          {
+            time: "15:00",
+            description: "Check in at The Brownston.",
+            places: [{ name: "The Brownston", near: "Wānaka, New Zealand" }],
+          },
+          {
+            time: "19:30",
+            description: "Dinner at Muttonbird.",
+            places: [{ name: "Muttonbird", near: "Wānaka, New Zealand" }],
+          },
+        ],
+      },
+      {
+        day: "Day Four",
+        title: "Isthmus Peak and the Lake",
+        activities: [
+          {
+            time: "07:00",
+            description: "Coffee and bagels to go at Curbside Coffee & Bagels.",
+            places: [{ name: "Curbside Coffee & Bagels", near: "Wānaka, New Zealand" }],
+          },
+          {
+            time: "07:45",
+            description: "Isthmus Peak. Roys Peak is the busier alternative.",
+            places: [{ name: "Isthmus Peak Track", near: "Wānaka, New Zealand" }],
+          },
+          {
+            time: "14:30",
+            description: "Lunch at Kai Whakapai on the lakefront.",
+            places: [{ name: "Kai Whakapai", near: "Wānaka, New Zealand" }],
+          },
+          {
+            time: "15:30",
+            description: "Swim at Glendhu Bay, or rent a paddleboard or kayak on the lakefront.",
+            places: [{ name: "Glendhu Bay", near: "Wānaka, New Zealand" }],
+          },
+          {
+            time: "19:30",
+            description: "Dinner at Francesca's Italian Kitchen.",
+            places: [{ name: "Francesca's Italian Kitchen", near: "Wānaka, New Zealand" }],
+          },
+        ],
+      },
+      {
+        day: "Day Five",
+        title: "The Crown Range and Gibbston Wine",
+        activities: [
+          {
+            time: "10:30",
+            description: "Coffee at the Cardrona Hotel.",
+            places: [{ name: "Cardrona Hotel", near: "Cardrona, New Zealand" }],
+          },
+          {
+            time: "11:00",
+            description: "Drive over the Crown Range to Queenstown.",
+            places: [{ name: "Crown Range Road", near: "New Zealand" }],
+          },
+          {
+            time: "12:00",
+            description: "E-bike wine tour of the Gibbston cellar doors with Going Blue.",
+            places: [{ name: "Going Blue", near: "Queenstown, New Zealand" }],
+          },
+          {
+            time: "13:00",
+            description: "Lunch at Gibbston Valley Winery.",
+            places: [{ name: "Gibbston Valley Winery", near: "Gibbston, New Zealand" }],
+          },
+          {
+            time: "19:30",
+            description: "Dinner at Madam Woo, Queenstown.",
+            places: [{ name: "Madam Woo", near: "Queenstown, New Zealand" }],
+          },
+          {
+            time: "21:30",
+            description: "Drinks at Cowboys.",
+            places: [{ name: "Cowboys", near: "Queenstown, New Zealand" }],
+          },
+        ],
+      },
+      {
+        day: "Day Six",
+        title: "Queenstown and Arrowtown",
+        activities: [
+          {
+            time: "09:00",
+            description: "Hike the Tiki Trail up Bob's Peak. Luge rides at the top, then the Skyline Gondola down.",
+            places: [
+              { name: "Tiki Trail", near: "Queenstown, New Zealand" },
+              { name: "Skyline Queenstown", near: "Queenstown, New Zealand" },
+            ],
+          },
+          {
+            time: "11:30",
+            description: "Coffee at odd saint, then the Queenstown waterfront and Queenstown Gardens.",
+            places: [
+              { name: "odd saint", near: "Queenstown, New Zealand" },
+              { name: "Queenstown Gardens", near: "Queenstown, New Zealand" },
+            ],
+          },
+          {
+            time: "14:30",
+            description: "Late lunch at Provisions of Arrowtown.",
+            places: [{ name: "Provisions of Arrowtown", near: "Arrowtown, New Zealand" }],
+          },
+          {
+            time: "16:00",
+            description: "Arrowtown's main street, the Chinese Settlement and the Arrow River.",
+            places: [{ name: "Arrowtown Chinese Settlement", near: "Arrowtown, New Zealand" }],
+          },
+          {
+            time: "17:30",
+            description: "Swim or walk at Lake Hayes.",
+            places: [{ name: "Lake Hayes", near: "Queenstown, New Zealand" }],
+          },
+          {
+            time: "19:30",
+            description: "Dinner at Blue Kanu.",
+            places: [{ name: "Blue Kanu", near: "Queenstown, New Zealand" }],
+          },
+        ],
+      },
+      {
+        day: "Day Seven",
+        title: "Glenorchy, Fly to Sydney",
+        activities: [
+          {
+            time: "08:00",
+            description: "Breakfast at Bespoke Kitchen, then check out.",
+            places: [{ name: "Bespoke Kitchen", near: "Queenstown, New Zealand" }],
+          },
+          {
+            time: "09:30",
+            description: "Bob's Cove: a short walk to the beach and a quick swim.",
+            places: [{ name: "Bob's Cove", near: "Queenstown, New Zealand" }],
+          },
+          {
+            time: "10:30",
+            description: "Glenorchy wharf, the red boat shed and the Glenorchy Lagoon walk.",
+            places: [
+              { name: "Glenorchy Wharf", near: "Glenorchy, New Zealand" },
+              { name: "Glenorchy Lagoon Walkway", near: "Glenorchy, New Zealand" },
+            ],
+          },
+          {
+            time: "12:45",
+            description: "Lunch at Finz Seafood & Grill, Steamer Wharf.",
+            places: [{ name: "Finz Seafood & Grill", near: "Queenstown, New Zealand" }],
+          },
+          {
+            time: "15:00",
+            description: "Return the car at Queenstown Airport.",
+          },
+          {
+            time: "17:15",
+            description: "Fly to Sydney.",
+          },
+        ],
+      },
+    ],
   },
   {
     slug: "india",
@@ -6914,10 +7815,221 @@ export const itineraries: Itinerary[] = [
       "Delhi, sunrise at the Taj Mahal, two safaris in Ranthambore and the Pink City in Jaipur.",
     cover: india,
     gated: false,
-    comingSoon: true,
     teaser: "Driven from Delhi to Jaipur.",
     tags: ["#TajMahal", "#Ranthambore", "#Jaipur"],
     highlights: ["Taj Mahal", "Safari", "Forts", "Old Delhi"],
+    days: [
+      {
+        day: "Day One",
+        title: "Arrive in Delhi",
+        activities: [
+          {
+            time: "20:15",
+            description: "Land in Delhi. Check in at Bloomrooms @ Janpath, Connaught Place.",
+            places: [{ name: "Bloomrooms @ Janpath", near: "New Delhi, India" }],
+          },
+          {
+            time: "22:00",
+            description: "Late dinner at Saravana Bhavan, Janpath. Kitchen closes at 23:00.",
+            places: [{ name: "Saravana Bhavan Janpath", near: "New Delhi, India" }],
+          },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Old Delhi, Humayun's Tomb and Lodhi Garden",
+        activities: [
+          {
+            time: "10:30",
+            description: "Jama Masjid. On Fridays it closes to visitors for midday prayers, so go before about 12:00.",
+            places: [{ name: "Jama Masjid", near: "New Delhi, India" }],
+          },
+          {
+            time: "11:30",
+            description: "Cycle rickshaw through Chandni Chowk to the Khari Baoli spice market.",
+            places: [
+              { name: "Chandni Chowk", near: "New Delhi, India" },
+              { name: "Khari Baoli", near: "New Delhi, India" },
+            ],
+          },
+          {
+            time: "13:30",
+            description: "Lunch at United Coffee House, Connaught Place.",
+            places: [{ name: "United Coffee House", near: "New Delhi, India" }],
+          },
+          {
+            time: "15:00",
+            description: "Humayun's Tomb.",
+            places: [{ name: "Humayun's Tomb", near: "New Delhi, India" }],
+          },
+          {
+            time: "16:45",
+            description: "Lodhi Garden.",
+            places: [{ name: "Lodhi Garden", near: "New Delhi, India" }],
+          },
+          {
+            time: "20:00",
+            description: "Dinner at Inja.",
+            places: [{ name: "Inja", near: "New Delhi, India" }],
+          },
+          {
+            time: "22:00",
+            description: "Drinks at Lair.",
+            places: [{ name: "Lair", near: "New Delhi, India" }],
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "Delhi to Agra",
+        activities: [
+          {
+            time: "09:00",
+            description: "The driver collects you at the hotel and drives to Agra.",
+          },
+          {
+            time: "13:00",
+            description: "Check in at DoubleTree by Hilton Agra and have lunch.",
+            places: [{ name: "DoubleTree by Hilton Agra", near: "Agra, India" }],
+          },
+          {
+            time: "14:30",
+            description: "Agra Fort.",
+            places: [{ name: "Agra Fort", near: "Agra, India" }],
+          },
+          {
+            time: "16:45",
+            description: "Optional: Mehtab Bagh across the river for sunset over the Taj.",
+            places: [{ name: "Mehtab Bagh", near: "Agra, India" }],
+          },
+          {
+            time: "20:00",
+            description: "Dinner at Pinch of Spice, Fatehabad Rd.",
+            places: [{ name: "Pinch of Spice Fatehabad Road", near: "Agra, India" }],
+          },
+        ],
+      },
+      {
+        day: "Day Four",
+        title: "Taj Sunrise, Fatehpur Sikri, on to Ranthambore",
+        activities: [
+          {
+            time: "06:20",
+            description: "Taj Mahal at sunrise. Bring only phones, wallet and water. If it is foggy, stay a while; it often lifts.",
+            places: [{ name: "Taj Mahal", near: "Agra, India" }],
+          },
+          {
+            time: "09:00",
+            description: "Breakfast at the hotel, then check out.",
+          },
+          {
+            time: "11:00",
+            description: "Fatehpur Sikri, the abandoned Mughal capital, with a guide.",
+            places: [{ name: "Fatehpur Sikri", near: "Uttar Pradesh, India" }],
+          },
+          {
+            time: "12:30",
+            description: "Drive on to Ranthambore.",
+          },
+          {
+            time: "20:00",
+            description: "Dinner at Moustache Ranthambore Luxuria.",
+            places: [{ name: "Moustache Ranthambore Luxuria", near: "Sawai Madhopur, India" }],
+          },
+        ],
+      },
+      {
+        day: "Day Five",
+        title: "Ranthambore",
+        activities: [
+          {
+            time: "09:30",
+            description: "Breakfast at the hotel, then Ranthambore Fort inside the park: the ramparts and the Trinetra Ganesh temple.",
+            places: [{ name: "Ranthambore Fort", near: "Sawai Madhopur, India" }],
+          },
+          {
+            time: "13:00",
+            description: "Lunch at the hotel.",
+          },
+          {
+            time: "14:30",
+            description: "Afternoon safari in Zone 3, shared open Canter. Bring your passport and a camera: phones are banned on safari. Bring a warm layer, hat and gloves.",
+            places: [{ name: "Ranthambore National Park", near: "Sawai Madhopur, India" }],
+          },
+          {
+            time: "20:00",
+            description: "Dinner at the hotel.",
+          },
+        ],
+      },
+      {
+        day: "Day Six",
+        title: "Morning Safari, Drive to Jaipur",
+        activities: [
+          {
+            time: "06:30",
+            description: "Morning safari in Zone 4, shared open Canter. It is near freezing at the start: wear every layer.",
+          },
+          {
+            time: "10:15",
+            description: "Breakfast at the hotel and check out.",
+          },
+          {
+            time: "15:30",
+            description: "Check in at Arya Niwas, then a quick walk through Johari and Bapu Bazaars to the Hawa Mahal facade.",
+            places: [
+              { name: "Arya Niwas", near: "Jaipur, India" },
+              { name: "Johari Bazaar", near: "Jaipur, India" },
+              { name: "Hawa Mahal", near: "Jaipur, India" },
+            ],
+          },
+          {
+            time: "17:30",
+            description: "Chai and snacks at Tapri Central, C-Scheme.",
+            places: [{ name: "Tapri Central", near: "Jaipur, India" }],
+          },
+          {
+            time: "20:00",
+            description: "Dinner at Peacock Rooftop Restaurant.",
+            places: [{ name: "Peacock Rooftop Restaurant", near: "Jaipur, India" }],
+          },
+        ],
+      },
+      {
+        day: "Day Seven",
+        title: "Amer, City Palace, and a Nahargarh Sunset",
+        activities: [
+          {
+            time: "09:00",
+            description: "Amer Fort.",
+            places: [{ name: "Amer Fort", near: "Jaipur, India" }],
+          },
+          {
+            time: "11:00",
+            description: "Panna Meena ka Kund stepwell, next to Amer.",
+            places: [{ name: "Panna Meena ka Kund", near: "Jaipur, India" }],
+          },
+          {
+            time: "12:30",
+            description: "Lunch at Baradari inside City Palace, then tour the palace.",
+            places: [
+              { name: "Baradari", near: "Jaipur, India" },
+              { name: "City Palace", near: "Jaipur, India" },
+            ],
+          },
+          {
+            time: "15:30",
+            description: "Hike up to Nahargarh Fort from the Garh Ganesh trailhead and watch the sunset from the ramparts. The driver meets you at the top.",
+            places: [{ name: "Nahargarh Fort", near: "Jaipur, India" }],
+          },
+          {
+            time: "20:00",
+            description: "Dinner at Handi Restaurant, MI Road.",
+            places: [{ name: "Handi Restaurant", near: "Jaipur, India" }],
+          },
+        ],
+      },
+    ],
   },
   {
     slug: "dubai",
@@ -6931,10 +8043,92 @@ export const itineraries: Itinerary[] = [
       "Kite Beach, Downtown and the Burj Khalifa, and a beach club day, based in Dubai Marina.",
     cover: dubai,
     gated: false,
-    comingSoon: true,
     teaser: "No early starts.",
     tags: ["#KiteBeach", "#BurjKhalifa", "#DubaiMarina"],
     highlights: ["Beaches", "Burj Khalifa", "Beach clubs"],
+    days: [
+      {
+        day: "Day One",
+        title: "Arrive, Jumeirah Dinner",
+        activities: [
+          {
+            time: "15:25",
+            description: "Land at DXB. Taxi to Dubai Marina.",
+          },
+          {
+            time: "19:30",
+            description: "Dinner at Sufret Maryam, Jumeirah 1.",
+            places: [{ name: "Sufret Maryam", near: "Dubai, United Arab Emirates" }],
+          },
+          {
+            time: "22:00",
+            description: "Nightcap at Mimi Kakushi, Four Seasons Resort Dubai at Jumeirah Beach.",
+            places: [{ name: "Mimi Kakushi", near: "Dubai, United Arab Emirates" }],
+          },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Kite Beach and Downtown",
+        activities: [
+          {
+            time: "11:30",
+            description: "Coffee at Common Grounds, Kite Beach.",
+            places: [{ name: "Common Grounds Kite Beach", near: "Dubai, United Arab Emirates" }],
+          },
+          {
+            time: "12:00",
+            description: "Swim and beach time at Kite Beach.",
+            places: [{ name: "Kite Beach", near: "Dubai, United Arab Emirates" }],
+          },
+          {
+            time: "14:00",
+            description: "Lunch at 11 Woodfire, Jumeirah 1.",
+            places: [{ name: "11 Woodfire", near: "Dubai, United Arab Emirates" }],
+          },
+          {
+            time: "15:30",
+            description: "Back to the Marina to rest and change.",
+          },
+          {
+            time: "19:55",
+            description: "Walk around Downtown and the Burj Khalifa.",
+            places: [{ name: "Burj Khalifa", near: "Dubai, United Arab Emirates" }],
+          },
+          {
+            time: "20:30",
+            description: "Dinner at Jun's, Downtown Dubai.",
+            places: [{ name: "Jun's", near: "Dubai, United Arab Emirates" }],
+          },
+          {
+            time: "23:00",
+            description: "Night out at Soho Garden DXB, Meydan.",
+            places: [{ name: "Soho Garden DXB", near: "Dubai, United Arab Emirates" }],
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "Dubai Marina and Playa Pacha",
+        activities: [
+          {
+            time: "11:00",
+            description: "Breakfast at Risen Café, Dubai Marina.",
+            places: [{ name: "Risen Café Dubai Marina", near: "Dubai, United Arab Emirates" }],
+          },
+          {
+            time: "13:00",
+            description: "Playa Pacha beach club, FIVE LUXE, JBR, through sunset.",
+            places: [{ name: "Playa Pacha", near: "Dubai, United Arab Emirates" }],
+          },
+          {
+            time: "19:30",
+            description: "Dinner at Kinoya, The Greens.",
+            places: [{ name: "Kinoya", near: "Dubai, United Arab Emirates" }],
+          },
+        ],
+      },
+    ],
   },
   {
     slug: "cologne-dusseldorf",
