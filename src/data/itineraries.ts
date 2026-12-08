@@ -44,6 +44,7 @@ import australia from "@/assets/australia.jpg";
 import newZealand from "@/assets/new-zealand.jpg";
 import india from "@/assets/india.jpg";
 import dubai from "@/assets/dubai.jpg";
+import china from "@/assets/china.jpg";
 import cologneDusseldorf from "@/assets/cologne-dusseldorf.jpg";
 import morocco from "@/assets/morocco.jpg";
 import cardiff from "@/assets/cardiff.jpg";
@@ -6846,6 +6847,7 @@ export const itineraries: Itinerary[] = [
       "Wadis, a night in the dunes, mountain villages and Muscat, driven in a 4x4.",
     cover: oman,
     gated: false,
+    comingSoon: true,
     teaser: "A road trip with four of us in one car.",
     tags: ["#Wadis", "#Dunes", "#Muscat"],
     highlights: ["Wadis", "Desert camp", "Mountains", "Muscat"],
@@ -7072,6 +7074,7 @@ export const itineraries: Itinerary[] = [
       "Chinatown, Batu Caves, the Petronas Towers and a lot of cheap eating.",
     cover: kualaLumpur,
     gated: false,
+    comingSoon: true,
     teaser: "Planned around cheap food.",
     tags: ["#BatuCaves", "#JalanAlor", "#Petronas"],
     highlights: ["Street food", "Batu Caves", "Chinatown"],
@@ -7210,6 +7213,7 @@ export const itineraries: Itinerary[] = [
       "The Coogee to Bondi walk, a day in Manly, the Opera House, then Melbourne and a day at the Australian Open.",
     cover: australia,
     gated: false,
+    comingSoon: true,
     teaser: "Four days in Sydney, three in Melbourne.",
     tags: ["#BondiToCoogee", "#Manly", "#AustralianOpen"],
     highlights: ["Beaches", "Coastal walks", "Australian Open", "Coffee"],
@@ -7518,6 +7522,7 @@ export const itineraries: Itinerary[] = [
       "A South Island road trip from Christchurch to Queenstown, by way of Lake Tekapo, Aoraki/Mount Cook and Wānaka.",
     cover: newZealand,
     gated: false,
+    comingSoon: true,
     teaser: "Driven from Christchurch to Queenstown.",
     tags: ["#Tekapo", "#HookerValley", "#Wanaka"],
     highlights: ["Road trip", "Lakes", "Hikes", "Wine"],
@@ -7815,6 +7820,7 @@ export const itineraries: Itinerary[] = [
       "Delhi, sunrise at the Taj Mahal, two safaris in Ranthambore and the Pink City in Jaipur.",
     cover: india,
     gated: false,
+    comingSoon: true,
     teaser: "Driven from Delhi to Jaipur.",
     tags: ["#TajMahal", "#Ranthambore", "#Jaipur"],
     highlights: ["Taj Mahal", "Safari", "Forts", "Old Delhi"],
@@ -8043,6 +8049,7 @@ export const itineraries: Itinerary[] = [
       "Kite Beach, Downtown and the Burj Khalifa, and a beach club day, based in Dubai Marina.",
     cover: dubai,
     gated: false,
+    comingSoon: true,
     teaser: "No early starts.",
     tags: ["#KiteBeach", "#BurjKhalifa", "#DubaiMarina"],
     highlights: ["Beaches", "Burj Khalifa", "Beach clubs"],
@@ -8125,6 +8132,291 @@ export const itineraries: Itinerary[] = [
             time: "19:30",
             description: "Dinner at Kinoya, The Greens.",
             places: [{ name: "Kinoya", near: "Dubai, United Arab Emirates" }],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "china",
+    title: "Eleven Days in China",
+    destination: "Beijing, Chongqing, Chengdu, Shanghai and Zhangjiajie",
+    country: "China",
+    coords: { lat: 39.9042, lon: 116.4074 },
+    duration: "11 days",
+    season: "Spring",
+    summary:
+      "The Forbidden City and the Great Wall, hotpot in Chongqing, pandas in Chengdu, a night on the Bund, and the stone pillars of Zhangjiajie.",
+    cover: china,
+    gated: false,
+    comingSoon: true,
+    teaser: "Four cities in eight days, with three more in Zhangjiajie.",
+    tags: ["#GreatWall", "#Pandas", "#TheBund"],
+    highlights: ["The Great Wall", "Pandas", "Hotpot", "Nightlife", "Mountains"],
+    notes: [
+      "This runs as the London Business School China Trek. The last three days, in Zhangjiajie, are an optional extension.",
+    ],
+    days: [
+      {
+        day: "Day One",
+        title: "Arrive in Beijing",
+        activities: [
+          {
+            description: "Arrive in Beijing.",
+          },
+          {
+            description: "Summer Palace or the Temple of Heaven.",
+            places: [
+              { name: "Summer Palace", near: "Beijing, China" },
+              { name: "Temple of Heaven", near: "Beijing, China" },
+            ],
+          },
+          {
+            description: "Welcome dinner: Peking duck.",
+          },
+          {
+            description: "Bar crawl through the hutongs or Sanlitun.",
+            places: [
+              { name: "Sanlitun", near: "Beijing, China" },
+            ],
+          },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Tiananmen and the Forbidden City",
+        activities: [
+          {
+            description: "Tiananmen Square and the Forbidden City.",
+            places: [
+              { name: "Tiananmen Square", near: "Beijing, China" },
+              { name: "Forbidden City", near: "Beijing, China" },
+            ],
+          },
+          {
+            description: "Picnic in Jingshan Park.",
+            places: [
+              { name: "Jingshan Park", near: "Beijing, China" },
+            ],
+          },
+          {
+            description: "Gulou hutong city walk.",
+            places: [
+              { name: "Gulou", near: "Beijing, China" },
+            ],
+          },
+          {
+            description: "Hutong family dinner with dumpling-making, or a tour of Solana and river kayaking.",
+          },
+          {
+            description: "Chinese bathhouse.",
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "The Great Wall, Fly to Chongqing",
+        activities: [
+          {
+            description: "The Great Wall.",
+            places: [
+              { name: "Great Wall of China", near: "Beijing, China" },
+            ],
+          },
+          {
+            description: "Lunch by the wall.",
+          },
+          {
+            description: "Fly to Chongqing and check in.",
+          },
+        ],
+      },
+      {
+        day: "Day Four",
+        title: "Chongqing",
+        activities: [
+          {
+            description: "8D city walk.",
+          },
+          {
+            description: "Guided street food lunch on Haochi Street.",
+          },
+          {
+            description: "Xiahaoli, or the Chongqing sky-high experience.",
+            places: [
+              { name: "Xiahaoli", near: "Chongqing, China" },
+            ],
+          },
+          {
+            description: "Riverside hotpot dinner, then Hongya Cave lit up.",
+            places: [
+              { name: "Hongya Cave", near: "Chongqing, China" },
+            ],
+          },
+          {
+            description: "Optional: rooftop bar.",
+          },
+        ],
+      },
+      {
+        day: "Day Five",
+        title: "Liziba, Then Chengdu",
+        activities: [
+          {
+            description: "Chongqing High School and Liziba, where the monorail runs through a building, or Shibati.",
+            places: [
+              { name: "Liziba Station", near: "Chongqing, China" },
+              { name: "Shibati", near: "Chongqing, China" },
+            ],
+          },
+          {
+            description: "High-speed train to Chengdu.",
+          },
+          {
+            description: "Renmin Park: tea, the dating corner, ear picking and mahjong lessons.",
+            places: [
+              { name: "People's Park", near: "Chengdu, China" },
+            ],
+          },
+          {
+            description: "Small group dinner.",
+          },
+          {
+            description: "Optional: Chengdu nightlife.",
+          },
+        ],
+      },
+      {
+        day: "Day Six",
+        title: "Pandas and a Han Banquet",
+        activities: [
+          {
+            description: "Chengdu Research Base of Giant Panda Breeding.",
+            places: [
+              { name: "Chengdu Research Base of Giant Panda Breeding", near: "Chengdu, China" },
+            ],
+          },
+          {
+            description: "Lunch at a local restaurant.",
+          },
+          {
+            description: "Free afternoon: Jinli, Kuanzhai Alley or Eastern Suburb Memory.",
+            places: [
+              { name: "Jinli Ancient Street", near: "Chengdu, China" },
+              { name: "Kuanzhai Alley", near: "Chengdu, China" },
+              { name: "Eastern Suburb Memory", near: "Chengdu, China" },
+            ],
+          },
+          {
+            description: "Traditional Han banquet at Shuyanfu.",
+            places: [
+              { name: "Shuyanfu", near: "Chengdu, China" },
+            ],
+          },
+        ],
+      },
+      {
+        day: "Day Seven",
+        title: "Fly to Shanghai, the Bund",
+        activities: [
+          {
+            description: "Fly to Shanghai.",
+          },
+          {
+            description: "The Bund and Nanjing Road.",
+            places: [
+              { name: "The Bund", near: "Shanghai, China" },
+              { name: "Nanjing Road", near: "Shanghai, China" },
+            ],
+          },
+          {
+            description: "Farewell cruise party on the Huangpu.",
+          },
+          {
+            description: "Asia's 50 Best bar crawl, or karaoke.",
+          },
+        ],
+      },
+      {
+        day: "Day Eight",
+        title: "Shanghai",
+        activities: [
+          {
+            description: "Breakfast tour, a xiaolongbao cooking class, a moped tour or a bike tour.",
+          },
+          {
+            description: "Shopping or free time.",
+          },
+          {
+            description: "Clubbing at INS Park.",
+            places: [
+              { name: "INS Park", near: "Shanghai, China" },
+            ],
+          },
+        ],
+      },
+      {
+        day: "Day Nine",
+        title: "Extension: Tianmen Mountain",
+        activities: [
+          {
+            description: "Fly to Zhangjiajie.",
+          },
+          {
+            description: "Tianmen Mountain.",
+            places: [
+              { name: "Tianmen Mountain", near: "Zhangjiajie, China" },
+            ],
+          },
+          {
+            description: "72 Magic Buildings, then dinner.",
+            places: [
+              { name: "72 Qi Lou", near: "Zhangjiajie, China" },
+            ],
+          },
+          {
+            description: "Check in at Wulingyuan.",
+            places: [
+              { name: "Wulingyuan", near: "Zhangjiajie, China" },
+            ],
+          },
+        ],
+      },
+      {
+        day: "Day Ten",
+        title: "Extension: Zhangjiajie National Forest Park",
+        activities: [
+          {
+            description: "Zhangjiajie National Forest Park: the Bailong Elevator and Yuanjiajie.",
+            places: [
+              { name: "Bailong Elevator", near: "Zhangjiajie, China" },
+              { name: "Yuanjiajie", near: "Zhangjiajie, China" },
+            ],
+          },
+          {
+            description: "Lunch in the park.",
+          },
+          {
+            description: "Tianzishan and Golden Whip Stream.",
+            places: [
+              { name: "Tianzishan", near: "Zhangjiajie, China" },
+              { name: "Golden Whip Stream", near: "Zhangjiajie, China" },
+            ],
+          },
+          {
+            description: "Dinner at a Xiangxi Tujia restaurant.",
+          },
+        ],
+      },
+      {
+        day: "Day Eleven",
+        title: "Extension: Via Ferrata, Then Home",
+        activities: [
+          {
+            description: "Via ferrata, Binglang Hole cave, or the forest park on your own.",
+          },
+          {
+            description: "Check out and fly home.",
           },
         ],
       },
