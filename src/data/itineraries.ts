@@ -7023,16 +7023,24 @@ export const itineraries: Itinerary[] = [
             places: [{ name: "Hofgarten", near: "Düsseldorf, Germany" }],
           },
           {
-            time: "10:30",
+            time: "10:15",
             description: "Little Tokyo on Immermannstraße: Japanese supermarkets, bakeries and shops.",
             places: [{ name: "Immermannstraße", near: "Düsseldorf, Germany" }],
           },
           {
-            time: "12:00",
+            time: "11:30",
             description: "Lunch at Takumi or Naniwa.",
             places: [
               { name: "Takumi", near: "Düsseldorf, Germany" },
               { name: "Naniwa", near: "Düsseldorf, Germany" },
+            ],
+          },
+          {
+            time: "12:30",
+            description: "The Handwerkermarkt on Marktplatz, then Roncalli's Weihnachtspromenade on Burgplatz.",
+            places: [
+              { name: "Marktplatz Handwerkermarkt", near: "Düsseldorf, Germany" },
+              { name: "Roncalli's Weihnachtspromenade", near: "Düsseldorf, Germany" },
             ],
           },
           {
