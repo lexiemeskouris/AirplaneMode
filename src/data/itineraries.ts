@@ -6957,18 +6957,26 @@ export const itineraries: Itinerary[] = [
         title: "Altstadt Markets and Kurze Straße",
         activities: [
           {
-            time: "10:00",
+            time: "09:00",
             description: "Coffee at Higher Coffee Roastery.",
             places: [{ name: "Higher Coffee Roastery", near: "Düsseldorf, Germany" }],
           },
           {
+            time: "10:00",
+            description: "Explore Carlsplatz market, then shopping in the centre.",
+            places: [
+              { name: "Carlsplatz", near: "Düsseldorf, Germany" },
+              { name: "Peek & Cloppenburg", near: "Düsseldorf, Germany" },
+            ],
+          },
+          {
             time: "12:00",
-            description: "Pasta at Casa Cortilla.",
+            description: "Pasta at Casa Cortilla, in Carlsplatz market.",
             places: [{ name: "Casa Cortilla", near: "Düsseldorf, Germany" }],
           },
           {
-            description: "Christmas markets in the Altstadt, then shopping in the centre.",
-            places: [{ name: "Peek & Cloppenburg", near: "Düsseldorf, Germany" }],
+            description: "Christmas markets in the Altstadt.",
+            places: [{ name: "Marktplatz", near: "Düsseldorf, Germany" }],
           },
           {
             time: "20:30",
