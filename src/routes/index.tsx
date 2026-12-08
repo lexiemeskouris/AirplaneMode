@@ -112,6 +112,14 @@ function Tile(props: TileProps) {
           )}
         </div>
 
+        {/* Recs pages have no day-by-day plan. Their chips can read like an
+            itinerary's ("4 DAYS"), so a corner tag says so outright. */}
+        {kind === "recommendation" && (
+          <span className="pointer-events-none absolute bottom-2 right-2 z-10 rounded-full bg-brand-indigo px-2.5 py-1 text-[0.65rem] font-extrabold tracking-tight text-background shadow-sm sm:bottom-3 sm:right-3">
+            RECS ONLY
+          </span>
+        )}
+
         {gated && (
           <div className="absolute inset-0 flex items-end justify-center bg-foreground/35 p-4 backdrop-blur-[3px]">
             <a
