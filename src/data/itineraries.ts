@@ -6957,6 +6957,11 @@ export const itineraries: Itinerary[] = [
         title: "Altstadt Markets and Kurze Straße",
         activities: [
           {
+            time: "10:00",
+            description: "Coffee at Higher Coffee Roastery.",
+            places: [{ name: "Higher Coffee Roastery", near: "Düsseldorf, Germany" }],
+          },
+          {
             time: "12:00",
             description: "Pasta at Casa Cortilla.",
             places: [{ name: "Casa Cortilla", near: "Düsseldorf, Germany" }],
