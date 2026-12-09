@@ -5691,6 +5691,11 @@ export const itineraries: Itinerary[] = [
         title: "Gamla Stan, and a Park at Ten",
         activities: [
           {
+            time: "12:30",
+            description: "IKEA, the city-centre store on Hamngatan.",
+            places: [{ name: "IKEA Stockholm City", near: "Stockholm, Sweden" }],
+          },
+          {
             time: "13:00",
             description:
               "Lunch and drinks at Glashuset, about twelve minutes away. On the waterfront, and an easy first stop.",
@@ -5709,9 +5714,10 @@ export const itineraries: Itinerary[] = [
           {
             time: "15:00",
             description:
-              "Explore Gamla Stan. The cobbled streets and hidden alleys, Stortorget, the Royal Palace.",
+              "Explore Gamla Stan. The cobbled streets and hidden alleys, Mårten Trotzigs gränd, Stortorget, the Royal Palace.",
             places: [
               { name: "Gamla Stan", near: "Stockholm, Sweden" },
+              { name: "Mårten Trotzigs gränd", near: "Stockholm, Sweden" },
               { name: "Stortorget", near: "Stockholm, Sweden" },
               { name: "Royal Palace", near: "Stockholm, Sweden" },
             ],
@@ -5794,6 +5800,11 @@ export const itineraries: Itinerary[] = [
             places: [{ name: "ABBA The Museum", near: "Stockholm, Sweden" }],
           },
           {
+            time: "14:00",
+            description: "Walk the Djurgården waterfront and out through the Blue Gate.",
+            places: [{ name: "Blå Porten", near: "Djurgården, Stockholm, Sweden" }],
+          },
+          {
             time: "14:30",
             description: "Lunch and drinks at Strandbryggan, on the water.",
             places: [{ name: "Strandbryggan", near: "Stockholm, Sweden" }],
@@ -5822,19 +5833,49 @@ export const itineraries: Itinerary[] = [
               },
             ],
           },
+          {
+            time: "02:55",
+            description: "Max burgers on the way home.",
+            places: [{ name: "Max Burgers Hamngatan", near: "Stockholm, Sweden" }],
+          },
+          {
+            time: "03:20",
+            description: "Sunrise walk over Norrbro and down to Strömparterren.",
+            places: [
+              { name: "Norrbro", near: "Stockholm, Sweden" },
+              { name: "Strömparterren", near: "Stockholm, Sweden" },
+            ],
+          },
         ],
       },
       {
         day: "Day Three",
-        title: "Sunday, Left Open",
+        title: "A Bakery, Candy and Gelato",
         activities: [
           {
-            description: "Stora Bageriet.",
+            time: "12:45",
+            description: "Stora Bageriet, in the courtyard of the Scenkonstmuseet.",
             places: [{ name: "Stora Bageriet", near: "Stockholm, Sweden" }],
           },
           {
-            description:
-              "The rest of the Sunday was deliberately left unplanned, and stayed that way.",
+            time: "13:30",
+            description: "BUBS, the candy brand's own shop.",
+            places: [{ name: "BUBS Stockholm", near: "Norrlandsgatan, Stockholm, Sweden" }],
+          },
+          {
+            time: "14:15",
+            description: "Caramella, pick and mix across from Hötorgshallen.",
+            places: [{ name: "Caramella", near: "Hötorget, Stockholm, Sweden" }],
+          },
+          {
+            time: "15:45",
+            description: "Walk along the water at Tegelbacken, looking over to Riddarholmen.",
+            places: [{ name: "Tegelbacken", near: "Stockholm, Sweden" }],
+          },
+          {
+            time: "16:30",
+            description: "Gelato at Letiz Gelato in Gamla Stan.",
+            places: [{ name: "Letiz Gelato", near: "Gamla Stan, Stockholm, Sweden" }],
           },
         ],
       },
