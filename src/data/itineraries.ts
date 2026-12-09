@@ -4875,7 +4875,11 @@ export const itineraries: Itinerary[] = [
         day: "Day Two",
         title: "Wine, Pool, Private Chef",
         activities: [
-          { time: "12:00", description: "Wine tour and lunch, until 16:00, if you booked it." },
+          {
+            time: "12:00",
+            description: "Wine tour and lunch at Castello Sonnino, until 16:00, if you booked it.",
+            places: [{ name: "Castello Sonnino", near: "Montespertoli, Italy" }],
+          },
           { time: "14:00", description: "The private chef arrives to prep." },
           { time: "16:00", description: "Back to the villa to lounge by the pool." },
           { time: "16:45", description: "Walk through the vineyards around the villa." },
