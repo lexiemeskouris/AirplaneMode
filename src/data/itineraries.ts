@@ -5775,8 +5775,8 @@ export const itineraries: Itinerary[] = [
           {
             time: "22:00",
             description:
-              "Grab wine, beers or snacks from a convenience store, then walk up to Ivar Los park. Stay half an hour or an hour. The sun will still be going down.",
-            places: [{ name: "Ivar Los Park", near: "Stockholm, Sweden" }],
+              "Grab wine, beers or snacks from a convenience store, then walk to Kungsträdgården. Stay half an hour or an hour. The sun will still be going down.",
+            places: [{ name: "Kungsträdgården", near: "Stockholm, Sweden" }],
           },
         ],
       },
@@ -5814,6 +5814,11 @@ export const itineraries: Itinerary[] = [
             ],
           },
           {
+            time: "11:45",
+            description: "Beers at Arturs Kafé, by the Skansen entrance.",
+            places: [{ name: "Arturs Kafé", near: "Djurgården, Stockholm, Sweden" }],
+          },
+          {
             time: "12:30",
             description: "ABBA Museum. Book the tickets in advance.",
             places: [{ name: "ABBA The Museum", near: "Stockholm, Sweden" }],
@@ -5832,8 +5837,8 @@ export const itineraries: Itinerary[] = [
           {
             time: "19:00",
             description:
-              "Rooftop screening of the football at Stockholm Under Stjärnorna, on top of Hotel At Six, two minutes from the hotel. Free entry, and national team shirts are fine but club shirts are not.",
-            places: [{ name: "Stockholm Under Stjärnorna", near: "Stockholm, Sweden" }],
+              "Watch the World Cup match outside at Hobo, two minutes from the hotel.",
+            places: [{ name: "Hobo Stockholm", near: "Stockholm, Sweden" }],
           },
           {
             time: "21:30",
@@ -5844,6 +5849,7 @@ export const itineraries: Itinerary[] = [
           {
             description: "Out afterwards, if you are still going.",
             places: [
+              { name: "The Soap Bar", near: "Stockholm, Sweden" },
               { name: "SPY Bar", near: "Stockholm, Sweden" },
               {
                 name: "Spesso",
