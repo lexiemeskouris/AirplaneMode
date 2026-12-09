@@ -4953,6 +4953,15 @@ export const itineraries: Itinerary[] = [
             description: "Climb the tower at Doria Castle, above the harbour.",
             places: [{ name: "Castello Doria", near: "Vernazza, Italy" }],
           },
+          {
+            description: "Dinner back in La Spezia at Parthenope.",
+            places: [
+              {
+                name: "Pizza Gourmet - Ristorante & Cocktail - Parthenope",
+                near: "La Spezia, Italy",
+              },
+            ],
+          },
         ],
       },
       {
