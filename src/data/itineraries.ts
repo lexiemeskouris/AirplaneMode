@@ -4917,6 +4917,14 @@ export const itineraries: Itinerary[] = [
             description: "Train to La Spezia, the base for the Cinque Terre.",
             places: [{ name: "La Spezia", near: "Italy" }],
           },
+          {
+            description: "Dinner at Pesto Fiore.",
+            places: [{ name: "Pesto Fiore", near: "La Spezia, Italy" }],
+          },
+          {
+            description: "Gelato at Gelateria Stella Marina.",
+            places: [{ name: "Gelateria Stella Marina", near: "La Spezia, Italy" }],
+          },
         ],
       },
       {
