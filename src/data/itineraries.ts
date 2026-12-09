@@ -4878,6 +4878,7 @@ export const itineraries: Itinerary[] = [
           { time: "12:00", description: "Wine tour and lunch, until 16:00, if you booked it." },
           { time: "14:00", description: "The private chef arrives to prep." },
           { time: "16:00", description: "Back to the villa to lounge by the pool." },
+          { time: "16:45", description: "Walk through the vineyards around the villa." },
           { time: "20:00", description: "Private chef at the house. Four courses." },
         ],
       },
@@ -4908,6 +4909,11 @@ export const itineraries: Itinerary[] = [
             places: [{ name: "Grand Hotel Principe di Piemonte", near: "Viareggio, Italy" }],
           },
           {
+            description: "Bike ride along the Passeggiata, the seafront promenade.",
+            places: [{ name: "Passeggiata a mare", near: "Viareggio, Italy" }],
+          },
+          { description: "The rooftop pool and the spa at the hotel." },
+          {
             description: "Train to La Spezia, the base for the Cinque Terre.",
             places: [{ name: "La Spezia", near: "Italy" }],
           },
@@ -4917,7 +4923,11 @@ export const itineraries: Itinerary[] = [
         day: "Day Five",
         title: "Vernazza",
         activities: [
-          { description: "Train out from La Spezia and hike." },
+          {
+            description:
+              "Train out from La Spezia to Monterosso. Coffee on the seafront, then hike the coastal path to Vernazza.",
+            places: [{ name: "Monterosso al Mare", near: "Italy" }],
+          },
           {
             description:
               "Cannoli at Il Pirata delle Cinque Terre, up the steps on the path out of Vernazza towards Corniglia. Literally unbelievable.",
@@ -4927,6 +4937,10 @@ export const itineraries: Itinerary[] = [
             description: "A wine tasting at Cinque Sensi.",
             places: [{ name: "Cinque Sensi", near: "Vernazza, Italy" }],
           },
+          {
+            description: "Climb the tower at Doria Castle, above the harbour.",
+            places: [{ name: "Castello Doria", near: "Vernazza, Italy" }],
+          },
         ],
       },
       {
@@ -4935,6 +4949,10 @@ export const itineraries: Itinerary[] = [
         activities: [
           { description: "More hiking from the La Spezia base." },
           {
+            description: "Riomaggiore.",
+            places: [{ name: "Riomaggiore", near: "Italy" }],
+          },
+          {
             description: "A pesto-making class at Nessun Dorma, looking out over Manarola.",
             places: [{ name: "Nessun Dorma", near: "Manarola, Italy" }],
           },
@@ -4942,6 +4960,7 @@ export const itineraries: Itinerary[] = [
             description: "Gelato at Alberto, there since 1999.",
             places: [{ name: "Alberto Gelateria", near: "Corniglia, Italy" }],
           },
+          { description: "Stay in Corniglia for the sunset." },
         ],
       },
     ],
