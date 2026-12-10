@@ -8569,8 +8569,8 @@ export const itineraries: Itinerary[] = [
             ],
           },
           {
-            description: "Döner at Tahas Döner.",
-            places: [{ name: "Tahas Döner", near: "Düsseldorf, Germany" }],
+            description: "Döner at Tahas Döner House.",
+            places: [{ name: "Tahas Döner House", near: "Düsseldorf, Germany" }],
           },
         ],
       },
