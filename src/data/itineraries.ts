@@ -6023,8 +6023,14 @@ export const itineraries: Itinerary[] = [
         activities: [
           {
             description:
-              "Three days in the desert: camping, ATVs, and whatever else. There was no real schedule beyond that, on purpose.",
-            places: [{ name: "Sahara Desert", near: "Morocco" }],
+              "3-Day Desert Trip to Fes from Marrakech, booked through Viator. It leaves from Marrakech and ends in Fes, so it doubles as the transfer. Camping, ATVs, and whatever else.",
+            places: [
+              {
+                name: "3-Day Desert Trip to Fes from Marrakech",
+                url: "https://www.viator.com/tours/Marrakech/3-Day-Desert-trip-to-Fes-from-Marrakech/d5408-115777P4",
+              },
+              { name: "Sahara Desert", near: "Morocco" },
+            ],
           },
         ],
       },
