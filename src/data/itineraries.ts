@@ -330,7 +330,7 @@ export const itineraries: Itinerary[] = [
     gated: true,
     bmcUrl: "https://buymeacoffee.com/lexiemeskouris/e/584146",
     teaser: "Based in Carthage, with everything else a taxi ride away.",
-    stayedIn: [{ area: "Carthage" }],
+    stayedIn: [{ name: "Airbnb", area: "Carthage" }],
     tags: ["#Carthage", "#SidiBouSaid", "#Bambalouni"],
     highlights: ["Carthage", "Sidi Bou Said", "The medina", "Beach clubs", "Bambalouni"],
     days: [
@@ -397,7 +397,7 @@ export const itineraries: Itinerary[] = [
     cover: berlin,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "Mitte" }],
+    stayedIn: [{ name: "Garner Hotel Berlin Gendarmenmarkt", area: "Mitte" }],
     tags: ["#Doner", "#Berghain", "#StreetFoodThursday"],
     highlights: ["Kebab", "Clubs", "Cold War history", "Street food", "Berghain"],
     extras: [
@@ -648,7 +648,7 @@ export const itineraries: Itinerary[] = [
     cover: amsterdam,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "Oud-Zuid" }],
+    stayedIn: [{ name: "The Alfred Hotel", area: "Oud-Zuid" }],
     tags: ["#VanGogh", "#DePijp", "#Vondelpark"],
     highlights: ["Van Gogh", "Canals", "De Pijp", "Vondelpark", "Anne Frank House"],
     extras: [
@@ -809,7 +809,7 @@ export const itineraries: Itinerary[] = [
     cover: nashville,
     gated: false,
     teaser: "Book Kayne Prime and the massages at Woodhouse ahead.",
-    stayedIn: [{ area: "Midtown" }],
+    stayedIn: [{ name: "Kimpton Aertson Hotel", area: "Midtown" }],
     tags: ["#Broadway", "#12South", "#ListeningRoom"],
     highlights: ["Barbecue", "Broadway", "Live music", "12 South", "Brunch"],
     extras: [
@@ -1285,7 +1285,7 @@ export const itineraries: Itinerary[] = [
     cover: copenhagen,
     gated: false,
     teaser: "Small enough to walk almost all of it.",
-    stayedIn: [{ area: "Nyhavn" }],
+    stayedIn: [{ name: "Hotel Skt. Annae", area: "Nyhavn" }],
     tags: ["#Tivoli", "#Reffen", "#RoundTower"],
     extras: [
       {
@@ -1421,7 +1421,7 @@ export const itineraries: Itinerary[] = [
     summary:
       "Castle Hill and the heavy museums on one day, the baths and a long dinner on the next.",
     teaser: "",
-    stayedIn: [{ area: "Belváros" }],
+    stayedIn: [{ name: "Vaci Boutique Loft Suites", area: "Belváros" }],
     cover: budapest,
     gated: false,
     tags: ["#RuinBars", "#TheBaths", "#CastleHill"],
@@ -1519,9 +1519,9 @@ export const itineraries: Itinerary[] = [
     gated: false,
     teaser: "Most of the big days are booked tours, so book well ahead.",
     stayedIn: [
-      { area: "Patong", city: "Phuket" },
-      { area: "Old City", city: "Chiang Mai" },
-      { area: "Asok", city: "Bangkok" },
+      { name: "Airbnb", area: "Patong", city: "Phuket" },
+      { name: "Airbnb", area: "Old City", city: "Chiang Mai" },
+      { name: "Airbnb", area: "Asok", city: "Bangkok" },
     ],
     tags: ["#PhiPhi", "#ChiangMai", "#Ayutthaya"],
     highlights: ["Islands", "Cooking class", "Elephants", "Temples", "Floating markets"],
@@ -1683,7 +1683,7 @@ export const itineraries: Itinerary[] = [
     cover: singapore,
     gated: false,
     teaser: "Based at Marina Bay Sands.",
-    stayedIn: [{ area: "Orchard" }],
+    stayedIn: [{ name: "The St. Regis Singapore", area: "Orchard" }],
     tags: ["#GardensByTheBay", "#MacRitchie", "#HajiLane"],
     notes: [
       "The first night here happened to be New Year's Eve, which is the only reason there are fireworks on it. Any other time of year that is just dinner.",
@@ -1764,8 +1764,8 @@ export const itineraries: Itinerary[] = [
     gated: false,
     teaser: "Book the cruise and the food tour ahead.",
     stayedIn: [
-      { area: "Old Quarter", city: "Hanoi" },
-      { area: "District 3", city: "Ho Chi Minh City" },
+      { name: "JM Marvel Hotel & Spa", area: "Old Quarter", city: "Hanoi" },
+      { name: "Orchids Saigon Hotel", area: "District 3", city: "Ho Chi Minh City" },
     ],
     tags: ["#HaLongBay", "#OldQuarter", "#StreetFood"],
     highlights: ["Ha Long Bay", "Street food", "The Old Quarter", "Bun cha", "Coffee"],
@@ -1915,7 +1915,7 @@ export const itineraries: Itinerary[] = [
     cover: cambodia,
     gated: false,
     teaser: "Book both tours well ahead.",
-    stayedIn: [{ area: "Wat Bo", city: "Siem Reap" }],
+    stayedIn: [{ name: "Riversoul Boutique", area: "Wat Bo", city: "Siem Reap" }],
     tags: ["#AngkorWat", "#SiemReap", "#PubStreet"],
     highlights: ["Angkor Wat", "Pottery", "Cooking class", "Countryside by bike", "Pub Street"],
     days: [
@@ -1989,7 +1989,7 @@ export const itineraries: Itinerary[] = [
     cover: vienna,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "Innere Stadt" }],
+    stayedIn: [{ name: "Airbnb", area: "Innere Stadt" }],
     tags: ["#StateOpera", "#Salzburg", "#Wurstelstand"],
     notes: ["Bring cash. Most places are cash only."],
     highlights: ["The opera", "Salzburg", "Museums", "Sausage stands"],
@@ -2140,9 +2140,9 @@ export const itineraries: Itinerary[] = [
     gated: false,
     teaser: "All of it by train.",
     stayedIn: [
-      { area: "North inner city", city: "Dublin" },
-      { area: "Eyre Square", city: "Galway" },
-      { area: "Shandon", city: "Cork" },
+      { name: "Airbnb", area: "North inner city", city: "Dublin" },
+      { name: "Eyre Square Townhouse", area: "Eyre Square", city: "Galway" },
+      { name: "Maldron Hotel Shandon", area: "Shandon", city: "Cork" },
     ],
     tags: ["#StPatricks", "#CliffsOfMoher", "#Blarney"],
     notes: [
@@ -2462,7 +2462,7 @@ export const itineraries: Itinerary[] = [
     cover: maine,
     gated: false,
     teaser: "Driven up from New York.",
-    stayedIn: [{ area: "Lamoine" }],
+    stayedIn: [{ name: "Airbnb", area: "Lamoine" }],
     tags: ["#Acadia", "#CadillacMountain", "#Lobster"],
     notes: [
       "Cadillac Mountain sunrise tickets are released well in advance and go fast. Set an alarm for the morning they drop.",
@@ -2656,7 +2656,7 @@ export const itineraries: Itinerary[] = [
     cover: mallorca,
     gated: false,
     teaser: "The Ibiza half is deliberately not scheduled.",
-    stayedIn: [{ area: "Pollença" }],
+    stayedIn: [{ name: "Airbnb", area: "Pollença" }],
     tags: ["#Pollenca", "#BoatDay", "#Ibiza"],
     notes: [
       "The Ibiza nights depend entirely on who is playing that week, so this lists the clubs rather than a schedule. Check the line-ups before you book anything.",
@@ -3163,7 +3163,7 @@ export const itineraries: Itinerary[] = [
     cover: brussels,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "Grand Place" }],
+    stayedIn: [{ name: "NH Brussels Grand Place Arenberg", area: "Grand Place" }],
     tags: ["#GrandPlace", "#Bruges", "#Waffles"],
     highlights: ["Grand Place", "Chocolate", "Waffles", "Bruges", "Ghent"],
     days: [
@@ -3241,7 +3241,7 @@ export const itineraries: Itinerary[] = [
     cover: switzerland,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "Interlaken" }],
+    stayedIn: [{ name: "Balmers Hostel", area: "Interlaken" }],
     tags: ["#Interlaken", "#Uetliberg", "#Fondue"],
     notes: [
       "Sunday counts as a public holiday in Zurich and a lot of the shops close. The Zurich day below is built around that.",
@@ -3336,7 +3336,7 @@ export const itineraries: Itinerary[] = [
     cover: lisbon,
     gated: false,
     teaser: "Wear comfortable shoes, seriously.",
-    stayedIn: [{ area: "Mouraria" }],
+    stayedIn: [{ name: "Airbnb", area: "Mouraria" }],
     tags: ["#Alfama", "#Sintra", "#PasteisDeBelem"],
     notes: ["The Alfama walking tour is very hilly. Wear comfortable shoes."],
     highlights: ["Alfama", "Sintra", "Belém", "Views", "Time Out Market"],
@@ -3437,7 +3437,7 @@ export const itineraries: Itinerary[] = [
     cover: quito,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "La Mariscal" }],
+    stayedIn: [{ name: "NH Collection Quito Royal", area: "La Mariscal" }],
     tags: ["#MitadDelMundo", "#Teleferico", "#OldTown"],
     notes: [
       "Go to the TelefériQo first thing in the morning. Quito is known for afternoon fog, and by lunchtime the view has gone.",
@@ -3504,8 +3504,8 @@ export const itineraries: Itinerary[] = [
     bmcUrl: "https://buymeacoffee.com/lexiemeskouris/e/584143",
     teaser: "Read the tips at the bottom before you go.",
     stayedIn: [
-      { area: "Puerto Ayora", city: "Santa Cruz" },
-      { area: "Puerto Baquerizo Moreno", city: "San Cristóbal" },
+      { name: "Airbnb", area: "Puerto Ayora", city: "Santa Cruz" },
+      { name: "Airbnb", area: "Puerto Baquerizo Moreno", city: "San Cristóbal" },
     ],
     tags: ["#Galapagos", "#Snorkelling", "#SeaLions"],
     notes: [
@@ -3587,10 +3587,10 @@ export const itineraries: Itinerary[] = [
     gated: false,
     teaser: "",
     stayedIn: [
-      { area: "Tsukiji", city: "Tokyo" },
-      { area: "Kyoto Station", city: "Kyoto" },
-      { area: "Namba", city: "Osaka" },
-      { area: "Shibuya", city: "Tokyo" },
+      { name: "Hotel Ann Tsukiji", area: "Tsukiji", city: "Tokyo" },
+      { name: "Via Inn Prime Kyoto Station Hachijoguchi", area: "Kyoto Station", city: "Kyoto" },
+      { name: "APA Hotel & Resort Osaka Namba Ekimae Tower", area: "Namba", city: "Osaka" },
+      { name: "Shibuya Tokyu REI Hotel", area: "Shibuya", city: "Tokyo" },
     ],
     tags: ["#GoldenGai", "#Kyoto", "#Tsukiji"],
     highlights: ["Tokyo nightlife", "Fish market", "Kyoto", "Nara", "Go-karting"],
@@ -4026,7 +4026,7 @@ export const itineraries: Itinerary[] = [
     cover: mexicoCity,
     gated: false,
     teaser: "Take it slow at first while you get used to the altitude.",
-    stayedIn: [{ area: "Condesa" }],
+    stayedIn: [{ name: "Casa Condesa Michoacán 113", area: "Condesa" }],
     tags: ["#Tacos", "#Rosetta", "#Roma"],
     notes: ["Mid 60s to low 70s during the day and high 50s to low 60s at night, so bring layers."],
     highlights: ["Tacos", "Rosetta", "Chapultepec", "The historic centre", "Mezcal"],
@@ -4197,7 +4197,7 @@ export const itineraries: Itinerary[] = [
     gated: true,
     bmcUrl: "https://buymeacoffee.com/lexiemeskouris/e/584147",
     teaser: "",
-    stayedIn: [{ area: "Central Funchal" }],
+    stayedIn: [{ name: "Airbnb", area: "Central Funchal" }],
     tags: ["#PicoDoArieiro", "#Toboggan", "#Levada"],
     highlights: ["Sunrise hike", "Toboggan", "Whale watching", "Levadas"],
     days: [
@@ -4353,7 +4353,7 @@ export const itineraries: Itinerary[] = [
     cover: tallinn,
     gated: false,
     teaser: "Reached by ferry from Helsinki.",
-    stayedIn: [{ area: "Old Town" }],
+    stayedIn: [{ name: "Hotel Telegraaf", area: "Old Town" }],
     tags: ["#ChristmasMarket", "#OldTown", "#Telliskivi"],
     notes: [
       "The first evening needs the Christmas market and the rink, so this works best in late November and December.",
@@ -4428,7 +4428,10 @@ export const itineraries: Itinerary[] = [
     cover: egypt,
     gated: false,
     teaser: "Book the cruise and the guides ahead.",
-    stayedIn: [{ area: "Downtown", city: "Cairo" }],
+    stayedIn: [
+      { name: "Lotus Home Tahrir Square", area: "Downtown", city: "Cairo" },
+      { name: "The Nile Ritz-Carlton", area: "Downtown", city: "Cairo" },
+    ],
     tags: ["#Nile", "#Giza", "#AbuSimbel"],
     notes: [
       "Do not drink the tap water, and do not eat anything unwashed or uncooked unless you really trust the source. Just being careful about food poisoning.",
@@ -4804,7 +4807,7 @@ export const itineraries: Itinerary[] = [
     cover: krakow,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "Old Town" }],
+    stayedIn: [{ name: "Hotel Saski Krakow", area: "Old Town" }],
     tags: ["#Kazimierz", "#Pierogi", "#MilkBar"],
     highlights: ["Pierogi", "Kazimierz", "Auschwitz", "Jazz", "Milk bars"],
     days: [
@@ -4913,9 +4916,9 @@ export const itineraries: Itinerary[] = [
     gated: false,
     teaser: "",
     stayedIn: [
-      { area: "Chianti countryside" },
-      { area: "Central La Spezia" },
-      { area: "Viareggio seafront" },
+      { name: "Airbnb", area: "Chianti countryside" },
+      { name: "Airbnb", area: "Central La Spezia" },
+      { name: "Grand Hotel Principe di Piemonte", area: "Viareggio seafront" },
     ],
     tags: ["#Villa", "#Viareggio", "#CinqueTerre"],
     highlights: ["Wine tours", "Villa life", "Cinque Terre", "Private chef", "Gelato"],
@@ -5075,7 +5078,7 @@ export const itineraries: Itinerary[] = [
     gated: true,
     bmcUrl: "https://buymeacoffee.com/lexiemeskouris/e/584148",
     teaser: "The town itself takes an afternoon, and the rest depends on the weather.",
-    stayedIn: [{ area: "Tromsøya" }],
+    stayedIn: [{ name: "Boukersen Heim", area: "Tromsøya" }],
     tags: ["#NorthernLights", "#DogSledding", "#Fjords"],
     notes: [
       "The northern lights need dark winter nights, so this only works between roughly late September and late March.",
@@ -5115,7 +5118,7 @@ export const itineraries: Itinerary[] = [
     cover: seoul,
     gated: false,
     teaser: "Based in Hongdae. Two things need booking well ahead.",
-    stayedIn: [{ area: "Hongdae" }],
+    stayedIn: [{ name: "DW Stay Hongdae", area: "Hongdae" }],
     tags: ["#Hongdae", "#DMZ", "#HanRiver"],
     highlights: ["The DMZ", "Palaces", "Bukhansan", "Han River", "Baseball"],
     days: [
@@ -5359,7 +5362,7 @@ export const itineraries: Itinerary[] = [
     gated: false,
     teaser:
       "Based at the InterContinental in St George's Bay, St Julian's. Our boat day got rained off, so it and everything else we did not get to is at the bottom.",
-    stayedIn: [{ area: "St Julian's" }],
+    stayedIn: [{ name: "InterContinental Malta", area: "St Julian's" }],
     tags: ["#Valletta", "#Paceville", "#BlueGrotto"],
     highlights: ["Valletta", "Paceville", "Blue Grotto", "Dingli Cliffs"],
     days: [
@@ -5729,7 +5732,7 @@ export const itineraries: Itinerary[] = [
     cover: victoriaFalls,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "Victoria Falls town", city: "Zimbabwe side" }],
+    stayedIn: [{ name: "Airbnb", area: "Victoria Falls town", city: "Zimbabwe side" }],
     tags: ["#VictoriaFalls", "#Rafting", "#Zambezi"],
     notes: [
       "You cross the border for the rafting, so get a double entry visa for Zimbabwe rather than a single. The US is category B, which is a visa on arrival, but check the current rules and prices before you go.",
@@ -5828,7 +5831,7 @@ export const itineraries: Itinerary[] = [
     cover: stockholm,
     gated: false,
     teaser: "Almost all of it is walkable.",
-    stayedIn: [{ area: "Norrmalm" }],
+    stayedIn: [{ name: "Downtown Camper by Scandic", area: "Norrmalm" }],
     tags: ["#GamlaStan", "#ABBA", "#Fika"],
     notes: [
       "The late evenings only work in summer. At 22:00 the sun is still going down, which is the whole reason for the park at the end of the first night.",
@@ -6048,7 +6051,10 @@ export const itineraries: Itinerary[] = [
     cover: morocco,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "The medina", city: "Marrakech" }, { area: "The medina", city: "Fes" }],
+    stayedIn: [
+      { name: "Riad Papillon", area: "The medina", city: "Marrakech" },
+      { name: "Riad Braya", area: "The medina", city: "Fes" },
+    ],
     tags: ["#Marrakech", "#Chefchaouen", "#Fes"],
     highlights: ["Hot air balloon", "Medinas", "Hammam", "Jardin Majorelle", "Chefchaouen"],
     days: [
@@ -6228,7 +6234,7 @@ export const itineraries: Itinerary[] = [
     cover: cardiff,
     gated: false,
     teaser: "An easy weekend from London by train.",
-    stayedIn: [{ area: "City centre" }],
+    stayedIn: [{ name: "Park Plaza Cardiff", area: "City centre" }],
     tags: ["#PenYFan", "#CardiffBay", "#Rugby"],
     highlights: ["Rugby", "Cardiff Castle", "Pen y Fan", "Live music"],
     days: [
@@ -6303,7 +6309,11 @@ export const itineraries: Itinerary[] = [
     cover: peru,
     gated: false,
     teaser: "",
-    stayedIn: [{ area: "Historic centre", city: "Cusco" }, { area: "Miraflores", city: "Lima" }],
+    stayedIn: [
+      { name: "LP Los Portales Hotel", area: "Historic centre", city: "Cusco" },
+      { name: "Palacio del Inka", area: "Historic centre", city: "Cusco" },
+      { name: "Habitat Hotel", area: "Miraflores", city: "Lima" },
+    ],
     tags: ["#MachuPicchu", "#IncaTrail", "#RainbowMountain"],
     notes: [
       "Cusco sits at about 3,400 metres and Rainbow Mountain tops out above 5,000. This itinerary goes up on the second morning, which is fast. If you have the days, put a spare one in Cusco before the mountain, drink the coca tea, and see a doctor at home about altitude tablets before you fly.",
@@ -6789,7 +6799,7 @@ export const itineraries: Itinerary[] = [
     summary:
       "Two evenings in Ljubljana either side of a day trip to Lake Bled, with cream cake and the view over the island.",
     teaser: "Based in Ljubljana.",
-    stayedIn: [{ area: "Old Town" }],
+    stayedIn: [{ name: "Airbnb", area: "Old Town" }],
     cover: slovenia,
     gated: false,
     tags: ["#LakeBled", "#Ljubljana", "#BledCake"],
@@ -6918,7 +6928,10 @@ export const itineraries: Itinerary[] = [
       "Halloween at Bran Castle, with a day in Brașov before it and a day in Bucharest after.",
     teaser:
       "Built around the Halloween party at Bran Castle, which was obviously the main attraction. Brașov was adorable. Bucharest was not my favourite city.",
-    stayedIn: [{ area: "Old Town", city: "Bucharest" }],
+    stayedIn: [
+      { name: "Airbnb", area: "Brașov" },
+      { name: "InterContinental Athénée Palace", area: "Piața Revoluției", city: "Bucharest" },
+    ],
     cover: romania,
     gated: false,
     tags: ["#Halloween", "#BranCastle", "#Brasov"],
