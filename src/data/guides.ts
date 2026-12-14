@@ -698,6 +698,12 @@ export const guides: Guide[] = [
   {
     slug: "united-kingdom",
     title: "United Kingdom",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7708742254759890190",
+        label: "A day trip to Winchester on TikTok",
+      },
+    ],
     destination: "United Kingdom",
     country: "England",
     coords: { lat: 51.5074, lon: -0.1278 },
@@ -735,6 +741,32 @@ export const guides: Guide[] = [
     slug: "london",
     parent: "united-kingdom",
     title: "London",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7696848555817979150",
+        label: "A fall day in north-west London on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7696547333386833166",
+        label: "A Soho date night on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7695920681975876877",
+        label: "Pole dancing in Soho on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7694986896107261198",
+        label: "Rainy days in Hampstead on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7697971501030575373",
+        label: "A day in Angel, Islington on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7708490419625069855",
+        label: "Dinner at Summer Dumpling on TikTok",
+      },
+    ],
     destination: "London",
     country: "England",
     coords: { lat: 51.5074, lon: -0.1278 },
@@ -750,6 +782,16 @@ export const guides: Guide[] = [
     sections: [
       {
         title: "Westminster, then a night in Notting Hill",
+        tiktok: [
+          {
+            url: "https://www.tiktok.com/@lexiemesko/video/7698342564390374670",
+            label: "The Fat Badger roast on TikTok",
+          },
+          {
+            url: "https://www.tiktok.com/@lexiemesko/photo/7701755254706130190",
+            label: "The Fat Badger roast in photos on TikTok",
+          },
+        ],
         activities: [
           { time: "08:30", description: "Arrive, drop bags, grab coffee." },
           {
@@ -797,6 +839,12 @@ export const guides: Guide[] = [
       },
       {
         title: "Marylebone, the canal, and Clerkenwell",
+        tiktok: [
+          {
+            url: "https://www.tiktok.com/@lexiemesko/video/7696848555817979150",
+            label: "A fall day in north-west London on TikTok",
+          },
+        ],
         activities: [
           {
             description: "At leisure. Brunch at WatchHouse, Abuelo or Chiltern Street Deli.",
@@ -838,6 +886,12 @@ export const guides: Guide[] = [
       },
       {
         title: "A Sunday in East London",
+        tiktok: [
+          {
+            url: "https://www.tiktok.com/@lexiemesko/video/7696848555817979150",
+            label: "A fall day in north-west London on TikTok",
+          },
+        ],
         note: "Columbia Road Flower Market only happens on Sundays, so this one really does have to be a Sunday.",
         activities: [
           {
@@ -885,6 +939,16 @@ export const guides: Guide[] = [
       },
       {
         title: "Little Venice to Notting Hill, then Soho",
+        tiktok: [
+          {
+            url: "https://www.tiktok.com/@lexiemesko/video/7696547333386833166",
+            label: "A Soho date night on TikTok",
+          },
+          {
+            url: "https://www.tiktok.com/@lexiemesko/video/7695920681975876877",
+            label: "Pole dancing in Soho on TikTok",
+          },
+        ],
         activities: [
           {
             time: "06:45",
@@ -1183,7 +1247,16 @@ export const guides: Guide[] = [
     country: "England",
     coords: { lat: 51.833, lon: -1.8433 },
     label: "DAY TRIP",
-    tiktok: "https://www.tiktok.com/@lexiemesko/video/7702449645280185614",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7702449645280185614",
+        label: "Estelle Manor on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7717667282108894494",
+        label: "Cowley Manor Experimental on TikTok",
+      },
+    ],
     summary: "Honey-coloured villages, and which ones are worth the drive.",
     teaser:
       "Doable in a day from London if you start early, better over a weekend. The villages are close together and each one takes about an hour.",
@@ -1277,7 +1350,16 @@ export const guides: Guide[] = [
     sections: [
       {
         title: "A day in Whitstable",
-        tiktok: "https://www.tiktok.com/@lexiemesko/video/7679983128546479374",
+        tiktok: [
+          {
+            url: "https://www.tiktok.com/@lexiemesko/video/7679983128546479374",
+            label: "The Whitstable day on TikTok",
+          },
+          {
+            url: "https://www.tiktok.com/@lexiemesko/video/7696547333386833166",
+            label: "A Soho date night on TikTok",
+          },
+        ],
         photoKey: "whitstable",
         note: "Whitstable is on the Kent coast, a bit over an hour by train from St Pancras. You spend the day out of London and pick the evening back up in town.",
         activities: [
