@@ -116,6 +116,21 @@ export type Itinerary = {
     /** Only when Lexie has said the place itself can be named. */
     name?: string;
   }[];
+  /**
+   * Multi-stop trips: each base in order, how long it got, where the stay
+   * was, and how the trip got there from the stop before. Shown as "Trip at a
+   * glance" in place of the plain stayedIn line.
+   */
+  route?: {
+    stop: string;
+    nights?: number;
+    /** A stop visited and left the same day. */
+    dayTrip?: boolean;
+    stayed?: { name: string; area?: string };
+    /** How the trip got here: "Train from Dublin", "Flight from Lima". */
+    via?: string;
+    note?: string;
+  }[];
   /** Short food/activity hashtags shown as chips on feed cards. */
   tags: string[];
   /**
@@ -1523,6 +1538,11 @@ export const itineraries: Itinerary[] = [
       { name: "Airbnb", area: "Old City", city: "Chiang Mai" },
       { name: "Airbnb", area: "Asok", city: "Bangkok" },
     ],
+    route: [
+      { stop: "Phuket", nights: 6, stayed: { name: "Airbnb", area: "Patong" }, via: "Flight from Singapore" },
+      { stop: "Chiang Mai", nights: 4, stayed: { name: "Airbnb", area: "Old City" }, via: "Flight from Phuket", note: "Chiang Rai and the elephant day are pickups from here" },
+      { stop: "Bangkok", nights: 2, stayed: { name: "Airbnb", area: "Asok" }, via: "Flight from Chiang Mai", note: "Ayutthaya and the floating market are a day trip from here" },
+    ],
     tags: ["#PhiPhi", "#ChiangMai", "#Ayutthaya"],
     highlights: ["Islands", "Cooking class", "Elephants", "Temples", "Floating markets"],
     days: [
@@ -1766,6 +1786,10 @@ export const itineraries: Itinerary[] = [
     stayedIn: [
       { name: "JM Marvel Hotel & Spa", area: "Old Quarter", city: "Hanoi" },
       { name: "Orchids Saigon Hotel", area: "District 3", city: "Ho Chi Minh City" },
+    ],
+    route: [
+      { stop: "Hanoi", nights: 4, stayed: { name: "JM Marvel Hotel & Spa", area: "Old Quarter" }, via: "Flight from Singapore", note: "One of the four nights is out on the Ha Long Bay cruise, about two hours away by minivan" },
+      { stop: "Ho Chi Minh City", nights: 4, stayed: { name: "Orchids Saigon Hotel", area: "District 3" }, via: "Flight from Hanoi" },
     ],
     tags: ["#HaLongBay", "#OldQuarter", "#StreetFood"],
     highlights: ["Ha Long Bay", "Street food", "The Old Quarter", "Bun cha", "Coffee"],
@@ -2143,6 +2167,11 @@ export const itineraries: Itinerary[] = [
       { name: "Airbnb", area: "North inner city", city: "Dublin" },
       { name: "Eyre Square Townhouse", area: "Eyre Square", city: "Galway" },
       { name: "Maldron Hotel Shandon", area: "Shandon", city: "Cork" },
+    ],
+    route: [
+      { stop: "Dublin", nights: 2, stayed: { name: "Airbnb", area: "North inner city" } },
+      { stop: "Galway", nights: 2, stayed: { name: "Eyre Square Townhouse", area: "Eyre Square" }, via: "Train from Dublin", note: "The Cliffs of Moher are a day tour from here" },
+      { stop: "Cork", nights: 2, stayed: { name: "Maldron Hotel Shandon", area: "Shandon" }, via: "Train from Galway", note: "Blarney Castle is a short bus ride out" },
     ],
     tags: ["#StPatricks", "#CliffsOfMoher", "#Blarney"],
     notes: [
@@ -2657,6 +2686,10 @@ export const itineraries: Itinerary[] = [
     gated: false,
     teaser: "The Ibiza half is deliberately not scheduled.",
     stayedIn: [{ name: "Airbnb", area: "Pollença" }],
+    route: [
+      { stop: "Pollença", nights: 4, stayed: { name: "Airbnb" }, via: "Flight into Palma", note: "Palma and the Santa Maria market are drives from here" },
+      { stop: "Ibiza", nights: 3, stayed: { name: "Airbnb", area: "Platja d'en Bossa" }, via: "Flight from Palma" },
+    ],
     tags: ["#Pollenca", "#BoatDay", "#Ibiza"],
     notes: [
       "The Ibiza nights depend entirely on who is playing that week, so this lists the clubs rather than a schedule. Check the line-ups before you book anything.",
@@ -3242,6 +3275,10 @@ export const itineraries: Itinerary[] = [
     gated: false,
     teaser: "",
     stayedIn: [{ name: "Balmers Hostel", area: "Interlaken" }],
+    route: [
+      { stop: "Interlaken", nights: 2, stayed: { name: "Balmers Hostel", area: "Matten" }, via: "Train from Zurich" },
+      { stop: "Zurich", dayTrip: true, via: "Train from Interlaken" },
+    ],
     tags: ["#Interlaken", "#Uetliberg", "#Fondue"],
     notes: [
       "Sunday counts as a public holiday in Zurich and a lot of the shops close. The Zurich day below is built around that.",
@@ -3507,6 +3544,11 @@ export const itineraries: Itinerary[] = [
       { name: "Airbnb", area: "Puerto Ayora", city: "Santa Cruz" },
       { name: "Airbnb", area: "Puerto Baquerizo Moreno", city: "San Cristóbal" },
     ],
+    route: [
+      { stop: "Santa Cruz", nights: 2, stayed: { name: "Airbnb", area: "Puerto Ayora" }, via: "Flight from Quito into Baltra" },
+      { stop: "San Cristóbal", nights: 3, stayed: { name: "Airbnb", area: "Puerto Baquerizo Moreno" }, via: "Ferry from Santa Cruz" },
+      { stop: "Santa Cruz", nights: 2, stayed: { name: "Airbnb", area: "Puerto Ayora" }, via: "Ferry from San Cristóbal" },
+    ],
     tags: ["#Galapagos", "#Snorkelling", "#SeaLions"],
     notes: [
       "Costs here are what we paid on this trip, so treat them as a rough guide, not current prices.",
@@ -3591,6 +3633,13 @@ export const itineraries: Itinerary[] = [
       { name: "Via Inn Prime Kyoto Station Hachijoguchi", area: "Kyoto Station", city: "Kyoto" },
       { name: "APA Hotel & Resort Osaka Namba Ekimae Tower", area: "Namba", city: "Osaka" },
       { name: "Shibuya Tokyu REI Hotel", area: "Shibuya", city: "Tokyo" },
+    ],
+    route: [
+      { stop: "Tokyo", nights: 3, stayed: { name: "Hotel Ann Tsukiji", area: "Tsukiji" } },
+      { stop: "Kyoto", nights: 3, stayed: { name: "Via Inn Prime Kyoto Station Hachijoguchi", area: "Kyoto Station" }, via: "Train from Tokyo" },
+      { stop: "Nara", dayTrip: true, via: "Train from Kyoto" },
+      { stop: "Osaka", nights: 2, stayed: { name: "APA Hotel & Resort Osaka Namba Ekimae Tower", area: "Namba" }, via: "Train from Nara" },
+      { stop: "Tokyo", nights: 3, stayed: { name: "Shibuya Tokyu REI Hotel", area: "Shibuya" }, via: "Train from Osaka" },
     ],
     tags: ["#GoldenGai", "#Kyoto", "#Tsukiji"],
     highlights: ["Tokyo nightlife", "Fish market", "Kyoto", "Nara", "Go-karting"],
@@ -4432,6 +4481,11 @@ export const itineraries: Itinerary[] = [
       { name: "Lotus Home Tahrir Square", area: "Downtown", city: "Cairo" },
       { name: "The Nile Ritz-Carlton", area: "Downtown", city: "Cairo" },
     ],
+    route: [
+      { stop: "Luxor", nights: 1, via: "Flight into Luxor" },
+      { stop: "The Nile", nights: 3, stayed: { name: "Nile cruise, Aswan to Luxor" }, via: "Transfer from Luxor to Aswan", note: "Abu Simbel is an early pickup from Aswan" },
+      { stop: "Cairo", nights: 3, stayed: { name: "Lotus Home Tahrir Square, then The Nile Ritz-Carlton", area: "Downtown" }, via: "Flight from Luxor" },
+    ],
     tags: ["#Nile", "#Giza", "#AbuSimbel"],
     notes: [
       "Do not drink the tap water, and do not eat anything unwashed or uncooked unless you really trust the source. Just being careful about food poisoning.",
@@ -4919,6 +4973,11 @@ export const itineraries: Itinerary[] = [
       { name: "Airbnb", area: "Chianti countryside" },
       { name: "Airbnb", area: "Central La Spezia" },
       { name: "Grand Hotel Principe di Piemonte", area: "Viareggio seafront" },
+    ],
+    route: [
+      { stop: "Chianti countryside", nights: 2, stayed: { name: "Airbnb", area: "Near Montespertoli" }, via: "Flight into Pisa, then an hour's drive in a hire car" },
+      { stop: "La Spezia", nights: 2, stayed: { name: "Airbnb", area: "Central La Spezia" }, via: "Train", note: "The Cinque Terre villages are a short train ride from here" },
+      { stop: "Viareggio", nights: 1, stayed: { name: "Grand Hotel Principe di Piemonte", area: "Seafront" }, via: "Train" },
     ],
     tags: ["#Villa", "#Viareggio", "#CinqueTerre"],
     highlights: ["Wine tours", "Villa life", "Cinque Terre", "Private chef", "Gelato"],
@@ -5513,6 +5572,11 @@ export const itineraries: Itinerary[] = [
     gated: false,
     teaser: "",
     stayedIn: [{ name: "Kloof Street Hotel", area: "Gardens", city: "Cape Town" }],
+    route: [
+      { stop: "Cape Town", stayed: { name: "Kloof Street Hotel", area: "Gardens" }, note: "The wine tour, Cape Point and Robben Island are all day trips from here" },
+      { stop: "The Garden Route", nights: 2, via: "Three-day small-group tour from Cape Town", note: "The tour drops you back in Cape Town" },
+      { stop: "Johannesburg", nights: 1, via: "Flight from Cape Town", note: "Soweto is a short drive from the city" },
+    ],
     tags: ["#TableMountain", "#Soweto", "#VictoriaFalls"],
     notes: ["May is autumn in South Africa, not spring."],
     seeAlso: {
@@ -6055,6 +6119,11 @@ export const itineraries: Itinerary[] = [
       { name: "Riad Papillon", area: "The medina", city: "Marrakech" },
       { name: "Riad Braya", area: "The medina", city: "Fes" },
     ],
+    route: [
+      { stop: "Marrakech", nights: 3, stayed: { name: "Riad Papillon", area: "The medina" }, via: "Flight into Marrakech" },
+      { stop: "The Sahara", nights: 2, stayed: { name: "Hotel in Tinghir, then a desert camp" }, via: "Three-day desert tour from Marrakech", note: "The tour ends in Fes, so there is no going back to Marrakech" },
+      { stop: "Fes", nights: 4, stayed: { name: "Riad Braya", area: "The medina" }, via: "End of the desert tour", note: "Chefchaouen is a day trip from here" },
+    ],
     tags: ["#Marrakech", "#Chefchaouen", "#Fes"],
     highlights: ["Hot air balloon", "Medinas", "Hammam", "Jardin Majorelle", "Chefchaouen"],
     days: [
@@ -6313,6 +6382,12 @@ export const itineraries: Itinerary[] = [
       { name: "LP Los Portales Hotel", area: "Historic centre", city: "Cusco" },
       { name: "Palacio del Inka", area: "Historic centre", city: "Cusco" },
       { name: "Habitat Hotel", area: "Miraflores", city: "Lima" },
+    ],
+    route: [
+      { stop: "Cusco", nights: 2, stayed: { name: "LP Los Portales Hotel", area: "Historic centre" }, via: "Flight from Lima", note: "Rainbow Mountain is a day trip from here" },
+      { stop: "The Inca Trail", nights: 1, stayed: { name: "Camping on the trail" }, via: "Trek pickup in Cusco" },
+      { stop: "Cusco", nights: 1, stayed: { name: "Palacio del Inka", area: "Historic centre" } },
+      { stop: "Lima", nights: 1, stayed: { name: "Habitat Hotel", area: "Miraflores" }, via: "Flight from Cusco" },
     ],
     tags: ["#MachuPicchu", "#IncaTrail", "#RainbowMountain"],
     notes: [
@@ -6931,6 +7006,10 @@ export const itineraries: Itinerary[] = [
     stayedIn: [
       { name: "Airbnb", area: "Brașov" },
       { name: "InterContinental Athénée Palace", area: "Piața Revoluției", city: "Bucharest" },
+    ],
+    route: [
+      { stop: "Brașov", nights: 1, stayed: { name: "Airbnb" }, via: "Train from Bucharest", note: "Bran Castle is a minivan ride away" },
+      { stop: "Bucharest", nights: 1, stayed: { name: "InterContinental Athénée Palace", area: "Piața Revoluției" }, via: "Train from Brașov" },
     ],
     cover: romania,
     gated: false,
@@ -8676,6 +8755,10 @@ export const itineraries: Itinerary[] = [
     cover: cologneDusseldorf,
     gated: false,
     teaser: "Based in Düsseldorf, with a day trip to Cologne.",
+    route: [
+      { stop: "Düsseldorf", note: "The base for all three days" },
+      { stop: "Cologne", dayTrip: true, via: "Train from Düsseldorf" },
+    ],
     tags: ["#ChristmasMarkets", "#KurzeStrasse", "#LittleTokyo"],
     highlights: ["Christmas markets", "Altstadt bars", "Little Tokyo"],
     days: [

@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { PhotoStrip, TikTokLinks } from "@/components/PhotoStrip";
 import { photosFor } from "@/data/photos";
+import { TripAtAGlance } from "@/components/TripAtAGlance";
 import { getItinerary, itineraries, BMC_URL, placeName } from "@/data/itineraries";
 import { ActivityList, bullet, placeHref, placeLinkClass } from "@/lib/places";
 import { DealList } from "@/components/Deals";
@@ -141,24 +142,7 @@ function ItineraryDetail() {
         ))}
       </div>
 
-      {/* Where to base yourself: the neighbourhood, never the hotel. */}
-      {it.stayedIn && it.stayedIn.length > 0 && (
-        <div className="mt-4 flex max-w-3xl flex-wrap items-center gap-2">
-          <span className="text-xs font-bold uppercase tracking-wide text-muted-foreground">
-            Where I stayed
-          </span>
-          {it.stayedIn.map((s) => (
-            <span
-              key={`${s.city ?? ""}${s.area}`}
-              className="rounded-full bg-card px-3 py-1 text-sm font-bold text-foreground ring-1 ring-border"
-            >
-              {s.name && <>{s.name} &middot; </>}
-              {s.area}
-              {s.city && <span className="font-semibold text-muted-foreground">, {s.city}</span>}
-            </span>
-          ))}
-        </div>
-      )}
+      <TripAtAGlance it={it} />
 
 
 
