@@ -5063,13 +5063,28 @@ export const itineraries: Itinerary[] = [
           },
           {
             time: "11:00",
-            description: "Colour and skeletal analysis at Mood Collect in Gangnam, until 13:50.",
-            places: [{ name: "Mood Collect", near: "Seoul, South Korea" }],
+            description:
+              "Personal colour, skeletal and body type analysis at Mood Collect in Gangnam, until 13:50. Book the Gangnam branch and the Personal Color + Skeletal Analysis package. ₩300,000 per person, including interpretation, 1 hour 50 minutes.",
+            places: [
+              { name: "Mood Collect", url: "https://moodcollect.setmore.com/" },
+              {
+                name: "Mood Collect on Klook",
+                url: "https://www.klook.com/activity/157533-personal-color-make-up-body-analysis-gangnam/",
+              },
+            ],
           },
           {
             time: "14:30",
-            description: "AI skin analysis and an aqua facial at Shinebeam Clinic Gangnam, until 16:30.",
-            places: [{ name: "Shinebeam Clinic Gangnam", near: "Seoul, South Korea" }],
+            description:
+              "EVE AI skin analysis and an Aqua Peel facial at Shinebeam Clinic Gangnam, until 16:30. Book by WhatsApp or Instagram DM and ask for both by name. They speak English, and prices change with their promotions.",
+            places: [
+              { name: "Shinebeam Clinic Gangnam", url: "https://gangnam.shinebeam.co.kr/en" },
+              { name: "Shinebeam WhatsApp booking", url: "https://linktr.ee/shinebeamgangnamen" },
+              {
+                name: "Shinebeam Instagram",
+                url: "https://www.instagram.com/shinebeam_gangnam_en/",
+              },
+            ],
           },
           {
             description: "Mini croissants at NUDAKE Haus Dosan.",
@@ -5196,8 +5211,21 @@ export const itineraries: Itinerary[] = [
           },
           {
             description:
-              "Custom foundation at Amore Seongsu, matched to your shade. They also make custom lip colour and custom skincare.",
-            places: [{ name: "Amore Seongsu", near: "Seoul, South Korea" }],
+              "Custom foundation at Amore Seongsu, matched to your shade. They also do custom lip colour. Slots open daily at midnight Korean time, up to 14 days ahead. Seongsu is closed for relocation until late January 2027, so book Amore Yongsan until then: HERA Silky Stay Custom Foundation ₩70,000, Reflection Skin Glow Foundation ₩72,000, Custom Black Cushion ₩52,000, Sensual Custom Lip ₩45,000. The custom skincare essence has been discontinued, and the closest thing is LANEIGE Bespoke Cream Skin in Myeongdong.",
+            places: [
+              { name: "Amore Seongsu", near: "Seoul, South Korea" },
+              {
+                name: "Amore reservations",
+                url: "https://www.amoremall.com/kr/ko/store//foreigner/gate",
+              },
+              { name: "Amore booking hub", url: "https://litt.ly/amorestore" },
+              { name: "Amore Yongsan", url: "https://global.amoremall.com/blogs/fss/amore-yongsan" },
+              { name: "Amore Instagram", url: "https://www.instagram.com/amorestore.official/" },
+              {
+                name: "Amore bespoke experiences",
+                url: "https://www.amorebespokelab.com/brand/store",
+              },
+            ],
           },
           {
             description: "Seoul Forest Park, one to two hours.",
