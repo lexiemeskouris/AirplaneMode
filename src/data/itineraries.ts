@@ -6097,13 +6097,15 @@ export const itineraries: Itinerary[] = [
         title: "The Desert",
         activities: [
           {
+            time: "07:30",
             description:
-              "3-Day Desert Trip to Fes from Marrakech, booked through Viator. It leaves from Marrakech and ends in Fes, so it doubles as the transfer. Camping, ATVs, and whatever else.",
+              "3-Day Desert Trip to Fes from Marrakech, booked through Viator on the Deluxe Camp Tent option. It leaves from Marrakech and ends in Fes, so it doubles as the transfer. The first night is a hotel in Tinghir and the second is a deluxe camp tent with a private bathroom. Camping, ATVs, and whatever else.",
             places: [
               {
                 name: "3-Day Desert Trip to Fes from Marrakech",
                 url: "https://www.viator.com/tours/Marrakech/3-Day-Desert-trip-to-Fes-from-Marrakech/d5408-115777P4",
               },
+              { name: "Tinghir", near: "Morocco" },
               { name: "Sahara Desert", near: "Morocco" },
             ],
           },
