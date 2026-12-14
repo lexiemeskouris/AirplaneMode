@@ -125,4 +125,8 @@ export const roasts: Roast[] = [
     "I don't love a prix fixe, pre-paid meal, but this place is a classic. You are there for the atmosphere and the famous bone marrow. You really can never go wrong heading here."),
   r("Carlton Tavern", "Maida Vale", [5, 4, 3, 4, 3, 3, 4, 5, 5, 3], 4.04,
     "Unbelievable for a casual, not well known spot, and incredibly priced and portioned. Everything was superb, except that you have to stand up and order at the bar. The cauliflower cheese had blue cheese in it, which was interesting."),
+  r("The Clifton NW8", "Maida Vale", [4, 3, 3, 5, 3, 3, 4, 3, 5, 5], 3.84,
+    "A really good casual group roast. Easy to get a reservation, and a large, reasonably priced portion."),
+  r("The Horseshoe", "Hampstead", [5, 4, 3, 3, 4, 4, 0, 4, 3, 3], 3.83,
+    "Very loud, but great food, and a great area if you want to make a day of it."),
 ];
