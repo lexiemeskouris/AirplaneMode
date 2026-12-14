@@ -172,7 +172,24 @@ export const itineraries: Itinerary[] = [
     cover: sanSebastian,
     gated: false,
     teaser: "Stay in Parte Vieja, the Old Town: everything is walkable from there.",
-    tiktok: "https://www.tiktok.com/@lexiemesko/video/7682108674856242445",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7682108674856242445",
+        label: "The San Sebastián itinerary on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7676569289587019022",
+        label: "The Bar Antonio and Bar Néstor tortillas on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7676187483394067726",
+        label: "San Sebastián on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7675472558912785678",
+        label: "Sangria in Donostia on TikTok",
+      },
+    ],
     tags: ["#Pintxos", "#LaConcha", "#BasqueCheesecake"],
     highlights: ["Pintxos", "Basque cheesecake", "La Concha", "Monte Urgull", "Monte Igueldo"],
     days: [
@@ -1943,6 +1960,12 @@ export const itineraries: Itinerary[] = [
     coords: { lat: 48.2082, lon: 16.3738 },
     duration: "3 days",
     season: "Early Spring",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7711145256300891422",
+        label: "The Salzburg day trip on TikTok",
+      },
+    ],
     summary:
       "Churches and the State Opera, a day trip to Salzburg, and the museums with the sausage stands taken seriously.",
     cover: vienna,
@@ -2086,6 +2109,12 @@ export const itineraries: Itinerary[] = [
     coords: { lat: 53.3498, lon: -6.2603 },
     duration: "8 days",
     season: "March",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7709904612089662734",
+        label: "St Patrick's Day in Ireland on TikTok",
+      },
+    ],
     summary:
       "Dublin for St Patrick's Day, then west to Galway for the Cliffs of Moher and south to Cork.",
     cover: ireland,
@@ -3442,6 +3471,12 @@ export const itineraries: Itinerary[] = [
     coords: { lat: -0.7437, lon: -90.3139 },
     duration: "8 days",
     season: "March",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/photo/7711728233061944607",
+        label: "Island-hopping the Galápagos on TikTok",
+      },
+    ],
     summary:
       "Island-hopping between Santa Cruz and San Cristóbal by ferry, snorkelling everything in between.",
     cover: galapagos,
@@ -4838,6 +4873,12 @@ export const itineraries: Itinerary[] = [
     coords: { lat: 43.7228, lon: 10.4017 },
     duration: "6 days",
     season: "Autumn",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/photo/7710295702915599630",
+        label: "Grand Hotel Principe di Piemonte on TikTok",
+      },
+    ],
     summary:
       "A villa, vineyards and a private chef, then the train up the coast to Viareggio and La Spezia for the Cinque Terre.",
     cover: tuscany,
@@ -5030,6 +5071,12 @@ export const itineraries: Itinerary[] = [
     coords: { lat: 37.5665, lon: 126.978 },
     duration: "7 days",
     season: "Early Summer",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7717082745553308942",
+        label: "The Korean beauty day on TikTok",
+      },
+    ],
     summary:
       "Palaces, a DMZ day, a mountain hike, a baseball game, and a skin analysis in Gangnam.",
     cover: seoul,
@@ -6694,7 +6741,16 @@ export const itineraries: Itinerary[] = [
     coords: { lat: 46.0569, lon: 14.5058 },
     duration: "3 days",
     season: "Autumn",
-    tiktok: "https://www.tiktok.com/@lexiemesko/video/7699872648536280333",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7699872648536280333",
+        label: "Ljubljana on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7705740525323701517",
+        label: "The Slovenia weekend on TikTok",
+      },
+    ],
     summary:
       "Two evenings in Ljubljana either side of a day trip to Lake Bled, with cream cake and the view over the island.",
     teaser: "Based in Ljubljana.",
@@ -6812,7 +6868,16 @@ export const itineraries: Itinerary[] = [
     coords: { lat: 45.5152, lon: 25.3672 },
     duration: "4 days",
     season: "Autumn",
-    tiktok: "https://www.tiktok.com/@lexiemesko/video/7702860780349230349",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7702860780349230349",
+        label: "Halloween at Bran Castle on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7706289239427779854",
+        label: "The Halloween weekend vlog on TikTok",
+      },
+    ],
     summary:
       "Halloween at Bran Castle, with a day in Brașov before it and a day in Bucharest after.",
     teaser:
@@ -8556,6 +8621,12 @@ export const itineraries: Itinerary[] = [
     coords: { lat: 50.9375, lon: 6.9603 },
     duration: "3 days",
     season: "December",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7716277347845950733",
+        label: "Birthday dinner at Da Clà on TikTok",
+      },
+    ],
     summary:
       "Christmas markets in both cities, a night out on Kurze Straße, and Düsseldorf's Little Tokyo.",
     cover: cologneDusseldorf,

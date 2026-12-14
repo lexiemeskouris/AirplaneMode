@@ -218,6 +218,12 @@ export const guides: Guide[] = [
   {
     slug: "miami",
     title: "Miami Recommendations",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/photo/7709423830405500173",
+        label: "The Miami list on TikTok",
+      },
+    ],
     destination: "Miami",
     country: "United States",
     coords: { lat: 25.7617, lon: -80.1918 },
@@ -1104,6 +1110,12 @@ export const guides: Guide[] = [
     slug: "cambridge",
     parent: "united-kingdom",
     title: "Cambridge",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/photo/7709086010709118222",
+        label: "A day in Cambridge on TikTok",
+      },
+    ],
     destination: "Cambridge",
     country: "England",
     coords: { lat: 52.2053, lon: 0.1218 },
@@ -1327,6 +1339,10 @@ export const guides: Guide[] = [
       {
         url: "https://www.tiktok.com/@lexiemesko/video/7698342564390374670",
         label: "The Fat Badger roast on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/photo/7701755254706130190",
+        label: "The Fat Badger roast in photos on TikTok",
       },
     ],
     summary: "34 roasts, scored across ten categories and weighted. The whole spreadsheet.",
