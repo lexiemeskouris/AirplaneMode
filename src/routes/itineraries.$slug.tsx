@@ -152,6 +152,7 @@ function ItineraryDetail() {
               key={`${s.city ?? ""}${s.area}`}
               className="rounded-full bg-card px-3 py-1 text-sm font-bold text-foreground ring-1 ring-border"
             >
+              {s.name && <>{s.name} &middot; </>}
               {s.area}
               {s.city && <span className="font-semibold text-muted-foreground">, {s.city}</span>}
             </span>

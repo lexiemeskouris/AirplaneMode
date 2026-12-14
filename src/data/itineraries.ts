@@ -110,7 +110,12 @@ export type Itinerary = {
    * The neighbourhood stayed in, never the hotel or flat itself. One entry per
    * base; on a multi-stop trip, `city` says which stop it was.
    */
-  stayedIn?: { area: string; city?: string }[];
+  stayedIn?: {
+    area: string;
+    city?: string;
+    /** Only when Lexie has said the place itself can be named. */
+    name?: string;
+  }[];
   /** Short food/activity hashtags shown as chips on feed cards. */
   tags: string[];
   /**
@@ -5504,6 +5509,7 @@ export const itineraries: Itinerary[] = [
     cover: southAfrica,
     gated: false,
     teaser: "",
+    stayedIn: [{ name: "Kloof Street Hotel", area: "Gardens", city: "Cape Town" }],
     tags: ["#TableMountain", "#Soweto", "#VictoriaFalls"],
     notes: ["May is autumn in South Africa, not spring."],
     seeAlso: {
