@@ -40,7 +40,7 @@ type TileProps = {
   /** Each chip links to the part of the page it is about, when one matches. */
   tags: { label: string; hash?: string | undefined }[];
   /** Yellow chip: the season, or what kind of page this is. */
-  chipA: string;
+  chipA?: string | undefined;
   /** Indigo chip: how long it runs, or how many places it names. */
   chipB: string;
   cta: string;
@@ -96,9 +96,11 @@ function Tile(props: TileProps) {
         </Link>
 
         <div className="pointer-events-none absolute inset-x-2 top-2 z-10 flex flex-wrap gap-1 sm:inset-x-3 sm:top-3 sm:gap-1.5">
-          <span className="rounded-full bg-brand-yellow px-2.5 py-1 text-[0.65rem] font-extrabold tracking-tight text-foreground shadow-sm">
-            {chipA}
-          </span>
+          {chipA && (
+            <span className="rounded-full bg-brand-yellow px-2.5 py-1 text-[0.65rem] font-extrabold tracking-tight text-foreground shadow-sm">
+              {chipA}
+            </span>
+          )}
           <span className="rounded-full bg-accent px-2.5 py-1 text-[0.65rem] font-extrabold tracking-tight text-accent-foreground shadow-sm">
             {chipB}
           </span>
@@ -395,7 +397,7 @@ function Index() {
             label,
             hash: findTarget(label, itineraryTargets(it)),
           }))}
-          chipA={it.season.toUpperCase()}
+          chipA={it.season?.toUpperCase()}
           chipB={it.duration.toUpperCase()}
           cta={
             it.comingSoon

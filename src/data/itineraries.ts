@@ -89,7 +89,12 @@ export type Itinerary = {
   duration: string;
   /** Where the pin goes on the A-Z map. */
   coords: { lat: number; lon: number };
-  season: string;
+  /**
+   * Only when the trip depends on the time of year: an event (Australian Open,
+   * Halloween at Bran), the weather (northern lights) or a holiday (Christmas
+   * markets). Otherwise leave it out: most of these work any time.
+   */
+  season?: string;
   summary: string;
   /** Optional: an itinerary can go up before a photo for it exists. */
   cover?: string;
@@ -171,7 +176,6 @@ export const itineraries: Itinerary[] = [
     country: "Spain",
     coords: { lat: 43.3183, lon: -1.9812 },
     duration: "3 days",
-    season: "Summer",
     summary:
       "Two beaches, two hills, and as many Basque pintxos bars as you can fit into three nights.",
     cover: sanSebastian,
@@ -314,7 +318,6 @@ export const itineraries: Itinerary[] = [
     country: "Tunisia",
     coords: { lat: 36.8065, lon: 10.1815 },
     duration: "3 days",
-    season: "Autumn",
     tiktok: "https://www.tiktok.com/@lexiemesko/video/7693668918862384397",
     summary:
       "Mosaics in the morning, Carthage in the afternoon, and a beach club an hour down the coast.",
@@ -375,7 +378,6 @@ export const itineraries: Itinerary[] = [
     country: "Germany",
     coords: { lat: 52.52, lon: 13.405 },
     duration: "3 days",
-    season: "Late Summer",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/video/7693188499339627789",
@@ -532,7 +534,6 @@ export const itineraries: Itinerary[] = [
     country: "Taiwan",
     coords: { lat: 25.033, lon: 121.5654 },
     duration: "3 days",
-    season: "Spring",
     summary:
       "A night market food tour, a sunset hike, and dumplings at Taipei 101. Mostly done on foot.",
     cover: taipei,
@@ -638,7 +639,6 @@ export const itineraries: Itinerary[] = [
     country: "Netherlands",
     coords: { lat: 52.3676, lon: 4.9041 },
     duration: "3 days",
-    season: "Early Summer",
     summary: "Museums, a booze cruise, a food tour, and a whole day of wandering.",
     cover: amsterdam,
     gated: false,
@@ -799,7 +799,6 @@ export const itineraries: Itinerary[] = [
     country: "United States",
     coords: { lat: 36.1627, lon: -86.7816 },
     duration: "4 days",
-    season: "Winter",
     summary:
       "Four dinners worth booking, a spa morning to recover, and as much of Broadway as you can take.",
     cover: nashville,
@@ -1063,7 +1062,6 @@ export const itineraries: Itinerary[] = [
     country: "France",
     coords: { lat: 48.8566, lon: 2.3522 },
     duration: "5 days",
-    season: "Late Spring",
     summary: "Roland-Garros, a day in Champagne, and the rest of Paris covered on foot.",
     cover: paris,
     gated: false,
@@ -1277,7 +1275,6 @@ export const itineraries: Itinerary[] = [
     country: "Denmark",
     coords: { lat: 55.6761, lon: 12.5683 },
     duration: "3 days",
-    season: "Early Spring",
     tiktok: "https://www.tiktok.com/@lexiemesko/video/7703690095769029902",
     summary: "The whole city on foot, and one very good burger.",
     cover: copenhagen,
@@ -1416,7 +1413,6 @@ export const itineraries: Itinerary[] = [
     country: "Hungary",
     coords: { lat: 47.4979, lon: 19.0402 },
     duration: "3 days",
-    season: "Early Spring",
     summary:
       "Castle Hill and the heavy museums on one day, the baths and a long dinner on the next.",
     teaser: "",
@@ -1512,7 +1508,6 @@ export const itineraries: Itinerary[] = [
     country: "Thailand",
     coords: { lat: 13.7563, lon: 100.5018 },
     duration: "13 days",
-    season: "December",
     summary:
       "Phuket, Chiang Mai and Bangkok in one run: islands, elephants, temples and a lot of booked tours.",
     cover: thailand,
@@ -1678,7 +1673,6 @@ export const itineraries: Itinerary[] = [
     country: "Singapore",
     coords: { lat: 1.3521, lon: 103.8198 },
     duration: "3 days",
-    season: "January",
     summary:
       "Orchard Road and the Botanic Gardens, a jungle hike with monkeys, and Gardens by the Bay after dark.",
     cover: singapore,
@@ -1759,7 +1753,6 @@ export const itineraries: Itinerary[] = [
     country: "Vietnam",
     coords: { lat: 21.0285, lon: 105.8542 },
     duration: "7 days",
-    season: "January",
     summary:
       "Hanoi's Old Quarter, an overnight cruise on Ha Long Bay, then street food on the back of a motorbike in Saigon.",
     cover: vietnam,
@@ -1912,7 +1905,6 @@ export const itineraries: Itinerary[] = [
     country: "Cambodia",
     coords: { lat: 13.3671, lon: 103.8448 },
     duration: "3 days",
-    season: "January",
     summary:
       "Angkor Wat at sunrise, a pottery class, and a bike ride through the countryside from Siem Reap.",
     cover: cambodia,
@@ -1981,7 +1973,6 @@ export const itineraries: Itinerary[] = [
     country: "Austria",
     coords: { lat: 48.2082, lon: 16.3738 },
     duration: "3 days",
-    season: "Early Spring",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/video/7711145256300891422",
@@ -2131,7 +2122,7 @@ export const itineraries: Itinerary[] = [
     country: "Ireland",
     coords: { lat: 53.3498, lon: -6.2603 },
     duration: "8 days",
-    season: "March",
+    season: "St Patrick's Day",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/video/7709904612089662734",
@@ -2461,7 +2452,6 @@ export const itineraries: Itinerary[] = [
     country: "United States",
     coords: { lat: 44.3386, lon: -68.2733 },
     duration: "5 days",
-    season: "Summer",
     summary:
       "Acadia at its hardest: sunrise on Cadillac Mountain, the Beehive before breakfast, and a lot of lobster.",
     cover: maine,
@@ -2656,7 +2646,6 @@ export const itineraries: Itinerary[] = [
     country: "Spain",
     coords: { lat: 39.6953, lon: 3.0176 },
     duration: "7 days",
-    season: "Summer",
     summary:
       "Pollença as a base, a market day in Palma, a boat day in the south, then over to Ibiza for the clubs.",
     cover: mallorca,
@@ -2823,7 +2812,6 @@ export const itineraries: Itinerary[] = [
     country: "United States",
     coords: { lat: 42.3601, lon: -73.2854 },
     duration: "3 days",
-    season: "Spring",
     summary:
       "A slow weekend out of New York: a spa afternoon, a lot of cafes, and hikes if you want them.",
     cover: berkshires,
@@ -2932,7 +2920,6 @@ export const itineraries: Itinerary[] = [
     country: "Italy",
     coords: { lat: 45.4642, lon: 9.19 },
     duration: "3 days",
-    season: "Any",
     summary: "One day of Milan on foot, then two in Venice doing the famous things back to back.",
     cover: milan,
     gated: false,
@@ -3041,7 +3028,6 @@ export const itineraries: Itinerary[] = [
     country: "Scotland",
     coords: { lat: 55.9533, lon: -3.1883 },
     duration: "3 days",
-    season: "Any",
     summary: "A night out in Glasgow, a day in the Highlands, and Edinburgh Castle.",
     cover: edinburgh,
     gated: false,
@@ -3168,7 +3154,6 @@ export const itineraries: Itinerary[] = [
     country: "Belgium",
     coords: { lat: 50.8503, lon: 4.3517 },
     duration: "3 days",
-    season: "Any",
     summary: "A walking tour, a chocolate tasting, and a full day out in Ghent and Bruges.",
     cover: brussels,
     gated: false,
@@ -3247,7 +3232,6 @@ export const itineraries: Itinerary[] = [
     country: "Switzerland",
     coords: { lat: 47.3769, lon: 8.5417 },
     duration: "3 days",
-    season: "Any",
     summary: "Interlaken, and one very full day in Zurich.",
     cover: switzerland,
     gated: false,
@@ -3342,7 +3326,6 @@ export const itineraries: Itinerary[] = [
     country: "Portugal",
     coords: { lat: 38.7223, lon: -9.1393 },
     duration: "3 days",
-    season: "Any",
     summary:
       "Alfama on foot, a day out to Sintra and Cabo da Roca, and the best chocolate cake in the city.",
     cover: lisbon,
@@ -3444,7 +3427,6 @@ export const itineraries: Itinerary[] = [
     country: "Ecuador",
     coords: { lat: -0.1807, lon: -78.4678 },
     duration: "1 day",
-    season: "March",
     summary:
       "One day at altitude before the Galápagos: the equator, the cable car and the old town.",
     cover: quito,
@@ -3504,7 +3486,6 @@ export const itineraries: Itinerary[] = [
     country: "Ecuador",
     coords: { lat: -0.7437, lon: -90.3139 },
     duration: "8 days",
-    season: "March",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/photo/7711728233061944607",
@@ -3596,7 +3577,6 @@ export const itineraries: Itinerary[] = [
     country: "Japan",
     coords: { lat: 35.6762, lon: 139.6503 },
     duration: "12 days",
-    season: "Late Spring",
     summary: "Tokyo, Kyoto and Osaka, organised almost entirely around what and where to eat next.",
     cover: japan,
     gated: false,
@@ -4037,7 +4017,6 @@ export const itineraries: Itinerary[] = [
     country: "Mexico",
     coords: { lat: 19.4326, lon: -99.1332 },
     duration: "4 days",
-    season: "January",
     summary: "A taco crawl, Rosetta, and a free walking tour of the historic centre, at altitude.",
     cover: mexicoCity,
     gated: false,
@@ -4197,7 +4176,6 @@ export const itineraries: Itinerary[] = [
     country: "Portugal",
     coords: { lat: 32.6669, lon: -16.9241 },
     duration: "3 days",
-    season: "Spring",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/photo/7697657242669108493",
@@ -4270,7 +4248,7 @@ export const itineraries: Itinerary[] = [
     country: "Finland",
     coords: { lat: 60.1699, lon: 24.9384 },
     duration: "2 days",
-    season: "Winter",
+    season: "Christmas markets",
     summary:
       "A library, a design museum, a sauna on the waterfront, and the Christmas market at Senate Square.",
     cover: helsinki,
@@ -4364,7 +4342,7 @@ export const itineraries: Itinerary[] = [
     country: "Estonia",
     coords: { lat: 59.437, lon: 24.7536 },
     duration: "2 days",
-    season: "Winter",
+    season: "Christmas markets",
     summary:
       "A Christmas market eaten as dinner, ice skating, and a medieval old town the next day.",
     cover: tallinn,
@@ -4440,7 +4418,6 @@ export const itineraries: Itinerary[] = [
     country: "Egypt",
     coords: { lat: 30.0444, lon: 31.2357 },
     duration: "8 days",
-    season: "Spring",
     summary:
       "Luxor, a four night cruise up the Nile to Aswan and Abu Simbel, then Giza and Cairo with a guide.",
     cover: egypt,
@@ -4645,7 +4622,6 @@ export const itineraries: Itinerary[] = [
     country: "Turkey",
     coords: { lat: 41.0082, lon: 28.9784 },
     duration: "3 days",
-    season: "Early Autumn",
     summary: "The old city in one morning, sunset up in Bebek, and a ferry over to the Asian side.",
     cover: istanbul,
     gated: false,
@@ -4818,7 +4794,6 @@ export const itineraries: Itinerary[] = [
     country: "Poland",
     coords: { lat: 50.0647, lon: 19.945 },
     duration: "3 days",
-    season: "Autumn",
     summary:
       "Auschwitz on the middle day, and the rest given over to pierogi, milk bars and the Jewish quarter.",
     cover: krakow,
@@ -4921,7 +4896,6 @@ export const itineraries: Itinerary[] = [
     country: "Italy",
     coords: { lat: 43.7228, lon: 10.4017 },
     duration: "6 days",
-    season: "Autumn",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/photo/7710295702915599630",
@@ -5125,7 +5099,6 @@ export const itineraries: Itinerary[] = [
     country: "South Korea",
     coords: { lat: 37.5665, lon: 126.978 },
     duration: "7 days",
-    season: "Early Summer",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/video/7717082745553308942",
@@ -5375,7 +5348,6 @@ export const itineraries: Itinerary[] = [
     country: "Malta",
     coords: { lat: 35.8997, lon: 14.5146 },
     duration: "3 days",
-    season: "Summer",
     tiktok: "https://www.tiktok.com/@lexiemesko/photo/7697221905467723022",
     summary: "Valletta in a day, big nights in Paceville, and a boat into the Blue Grotto.",
     cover: malta,
@@ -5526,7 +5498,6 @@ export const itineraries: Itinerary[] = [
     country: "South Africa",
     coords: { lat: -33.9249, lon: 18.4241 },
     duration: "10 days",
-    season: "May",
     tiktok: "https://www.tiktok.com/@lexiemesko/video/7700609283372666125",
     summary:
       "Cape Town for six days, the Garden Route with a 4x4 safari, and a day in Johannesburg for Soweto.",
@@ -5747,7 +5718,6 @@ export const itineraries: Itinerary[] = [
     country: "Zimbabwe and Zambia",
     coords: { lat: -17.9243, lon: 25.8572 },
     duration: "4 days",
-    season: "May",
     summary:
       "The falls from the Zimbabwe side, rafting from the Zambian side, and high tea in between.",
     cover: victoriaFalls,
@@ -5847,7 +5817,6 @@ export const itineraries: Itinerary[] = [
     country: "Sweden",
     coords: { lat: 59.3293, lon: 18.0686 },
     duration: "3 days",
-    season: "Summer",
     summary:
       "Gamla Stan on foot, ABBA and a food hall, and a park at ten at night while the sun is still going down.",
     cover: stockholm,
@@ -6068,7 +6037,6 @@ export const itineraries: Itinerary[] = [
     country: "Morocco",
     coords: { lat: 31.6295, lon: -7.9811 },
     duration: "10 days",
-    season: "June",
     summary:
       "Marrakech at full tilt, three days in the desert, then Fes, with a day trip up to Chefchaouen.",
     cover: morocco,
@@ -6249,7 +6217,6 @@ export const itineraries: Itinerary[] = [
     country: "Wales",
     coords: { lat: 51.4816, lon: -3.1791 },
     duration: "2 days",
-    season: "Early Autumn",
     summary:
       "The castle, the arcades and Cardiff Bay on the first day, then Pen y Fan and a rugby game on the second.",
     cover: cardiff,
@@ -6325,7 +6292,6 @@ export const itineraries: Itinerary[] = [
     country: "Peru",
     coords: { lat: -13.5319, lon: -71.9675 },
     duration: "7 days",
-    season: "Late November",
     summary:
       "Rainbow Mountain at dawn, the two day Inca Trail into Machu Picchu, then Lima for the food.",
     cover: peru,
@@ -6804,7 +6770,6 @@ export const itineraries: Itinerary[] = [
     country: "Slovenia",
     coords: { lat: 46.0569, lon: 14.5058 },
     duration: "3 days",
-    season: "Autumn",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/video/7699872648536280333",
@@ -6932,7 +6897,7 @@ export const itineraries: Itinerary[] = [
     country: "Romania",
     coords: { lat: 45.5152, lon: 25.3672 },
     duration: "4 days",
-    season: "Autumn",
+    season: "Halloween",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/video/7702860780349230349",
@@ -7099,7 +7064,6 @@ export const itineraries: Itinerary[] = [
     country: "Oman",
     coords: { lat: 23.588, lon: 58.3829 },
     duration: "6 days",
-    season: "January",
     summary:
       "Wadis, a night in the dunes, mountain villages and Muscat, driven in a 4x4.",
     cover: oman,
@@ -7326,7 +7290,6 @@ export const itineraries: Itinerary[] = [
     country: "Malaysia",
     coords: { lat: 3.139, lon: 101.6869 },
     duration: "3 days",
-    season: "January",
     summary:
       "Chinatown, Batu Caves, the Petronas Towers and a lot of cheap eating.",
     cover: kualaLumpur,
@@ -7774,7 +7737,6 @@ export const itineraries: Itinerary[] = [
     country: "New Zealand",
     coords: { lat: -44.0, lon: 170.15 },
     duration: "7 days",
-    season: "January",
     summary:
       "A South Island road trip from Christchurch to Queenstown, by way of Lake Tekapo, Aoraki/Mount Cook and Wānaka.",
     cover: newZealand,
@@ -8072,7 +8034,6 @@ export const itineraries: Itinerary[] = [
     country: "India",
     coords: { lat: 27.1751, lon: 78.0421 },
     duration: "7 days",
-    season: "February",
     summary:
       "Delhi, sunrise at the Taj Mahal, two safaris in Ranthambore and the Pink City in Jaipur.",
     cover: india,
@@ -8301,7 +8262,6 @@ export const itineraries: Itinerary[] = [
     country: "United Arab Emirates",
     coords: { lat: 25.2048, lon: 55.2708 },
     duration: "3 days",
-    season: "February",
     summary:
       "Kite Beach, Downtown and the Burj Khalifa, and a beach club day, based in Dubai Marina.",
     cover: dubai,
@@ -8401,7 +8361,6 @@ export const itineraries: Itinerary[] = [
     country: "China",
     coords: { lat: 39.9042, lon: 116.4074 },
     duration: "11 days",
-    season: "Spring",
     summary:
       "The Forbidden City and the Great Wall, hotpot in Chongqing, pandas in Chengdu, a night on the Bund, and the stone pillars of Zhangjiajie.",
     cover: china,
@@ -8686,7 +8645,7 @@ export const itineraries: Itinerary[] = [
     country: "Germany",
     coords: { lat: 50.9375, lon: 6.9603 },
     duration: "3 days",
-    season: "December",
+    season: "Christmas markets",
     tiktok: [
       {
         url: "https://www.tiktok.com/@lexiemesko/video/7716277347845950733",
