@@ -120,7 +120,7 @@ function GuidePage() {
       {/* The intro, and anything to know before you start, as plain text. */}
       <div className="mt-6 space-y-3 leading-relaxed text-foreground/90">
         <p className="text-lg">{g.teaser}</p>
-        {(g.notes ?? []).map((n) => (
+        {(g.roastTable ? [] : (g.notes ?? [])).map((n) => (
           <p key={n}>{n}</p>
         ))}
       </div>
@@ -222,7 +222,7 @@ function GuidePage() {
 
       {g.roastTable && (
         <div className="mt-10">
-          <RoastTable />
+          <RoastTable notes={g.notes ?? []} />
         </div>
       )}
 
@@ -237,7 +237,7 @@ function GuidePage() {
 
       <SpotsMap spots={spotsFor(g.slug)} onGuide />
 
-      <PhotoStrip photos={photosFor(g.slug)} />
+      {!g.roastTable && <PhotoStrip photos={photosFor(g.slug)} />}
 
       <section className="mt-10 rounded-3xl bg-brand-rust px-6 py-8 text-center">
         <h2 className="font-display text-2xl font-extrabold tracking-tight text-background">

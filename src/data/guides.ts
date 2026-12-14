@@ -1,3 +1,4 @@
+import roastCover from "@/assets/photos/sunday-roasts/05-w.jpg";
 import type { Activity, Place } from "./itineraries";
 import kilimanjaro from "@/assets/kilimanjaro.jpg";
 import barcelona from "@/assets/barcelona.jpg";
@@ -1326,6 +1327,7 @@ export const guides: Guide[] = [
     parent: "united-kingdom",
     hideFromIndex: true,
     roastTable: true,
+    cover: roastCover,
     title: "Sunday Roasts, Ranked",
     destination: "Sunday Roasts",
     country: "England",
