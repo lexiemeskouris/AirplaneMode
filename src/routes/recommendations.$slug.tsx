@@ -12,6 +12,8 @@ import { SpotsMap } from "@/components/SpotsMap";
 import { spotsFor } from "@/data/savedSpots";
 import { dealsFor, placeDeals } from "@/data/deals";
 import { ZoomableImage } from "@/components/Lightbox";
+import { LondonDirectory } from "@/components/LondonDirectory";
+import { UkDays } from "@/components/UkDays";
 
 export const Route = createFileRoute("/recommendations/$slug")({
   loader: ({ params }) => {
@@ -127,6 +129,8 @@ function GuidePage() {
 
       <ChildTiles parent={g.slug} />
 
+      {g.ukDays && <UkDays />}
+
       {/* A city page can run to a dozen sections, so jump straight to one. */}
       {g.sections.length > 2 && (
         <nav aria-label="Sections" className="mt-6 flex flex-wrap gap-2">
@@ -219,6 +223,8 @@ function GuidePage() {
           </section>
         ))}
       </div>
+
+      {g.londonDirectory && <LondonDirectory />}
 
       {g.roastTable && (
         <div className="mt-10">

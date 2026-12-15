@@ -37,6 +37,10 @@ export type GuideSection = {
    * for a section that is really its own place, like a day trip.
    */
   photoKey?: string;
+  /** London neighbourhood a day belongs to, for sorting days by area. */
+  area?: import("./londonAreas").Area;
+  /** One line on the day, for its card on the United Kingdom page. */
+  blurb?: string;
 };
 
 export type Guide = {
@@ -69,6 +73,10 @@ export type Guide = {
   hideFromIndex?: boolean;
   /** Render the Sunday roast spreadsheet on this page. */
   roastTable?: boolean;
+  /** Render the sortable London recommendations on this page. */
+  londonDirectory?: boolean;
+  /** Render the London days and day trips picker on this page. */
+  ukDays?: boolean;
   sections: GuideSection[];
 };
 
@@ -712,11 +720,12 @@ export const guides: Guide[] = [
     summary:
       "London itself, three day trips out of it, and 34 Sunday roasts scored on every category.",
     teaser:
-      "I live here, so this is the one I keep adding to. London has its own page with nine full days on it. The day trips have their own, and so do the roasts, because that spreadsheet got out of hand.",
+      "I live here, so this is the one I keep adding to. London has its own page, with a day for each neighbourhood and every place I recommend. The day trips have their own, and so do the roasts, because that spreadsheet got out of hand.",
     tags: ["Sunday roast", "London", "Day trips"],
     notes: [
-      "Pick a page below. Everything on the London page is a self-contained day, so nothing needs doing in order.",
+      "Pick a day below, by part of London or by trip out of it.",
     ],
+    ukDays: true,
     sections: [
       {
         title: "Day trip: Stonehenge and Bath",
@@ -766,22 +775,135 @@ export const guides: Guide[] = [
         url: "https://www.tiktok.com/@lexiemesko/video/7708490419625069855",
         label: "Dinner at Summer Dumpling on TikTok",
       },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7699105047107423502",
+        label: "Birthday dinner at Fan on TikTok",
+      },
     ],
     destination: "London",
     country: "England",
     coords: { lat: 51.5074, lon: -0.1278 },
     cover: london,
     label: "CITY",
-    summary: "Nine full days through London, plus the museums, the sandwiches and where to shop.",
+    summary:
+      "Eight days, one neighbourhood each, and every place I recommend, sortable by area or by cuisine.",
     teaser:
-      "Nine routes I have actually walked people through, each one a self-contained day. Take whichever fits the day you have and the part of town you are staying in. A few only work on a Sunday, and those say so.",
-    tags: ["London", "Marylebone", "Notting Hill"],
+      "Each day keeps to one part of town, in the order you would walk it, so you never cross London for one stop. Under the days is every restaurant, museum, cafe, bar and shop I recommend, which you can sort by neighbourhood or by cuisine.",
+    tags: ["London", "Marylebone", "Notting Hill", "Restaurants", "Museums"],
     notes: [
-      "These are not meant to be done in order. Pick the one that matches where you are staying.",
+      "None of the days need doing in order. A few only work on a Sunday, and those say so.",
     ],
+    londonDirectory: true,
     sections: [
       {
-        title: "Westminster, then a night in Notting Hill",
+        title: "Westminster",
+        area: "Westminster and St James's",
+        blurb: "Trafalgar Square down to Parliament, the War Rooms and St James's Park, then fish and chips and a martini in Mayfair.",
+        activities: [
+          {
+            description: "National Gallery, on Trafalgar Square.",
+            places: [{ name: "National Gallery" }],
+          },
+          {
+            description: "Walk down Whitehall to Westminster.",
+            places: [{ name: "Westminster" }],
+          },
+          {
+            description: "Churchill War Rooms.",
+            places: [{ name: "Churchill War Rooms" }],
+          },
+          {
+            description: "Walk through St James's Park and on through Green Park.",
+            places: [{ name: "St James's Park" }, { name: "Green Park" }],
+          },
+          {
+            description: "Fish and chips at The Mayfair Chippy.",
+            places: [{ name: "The Mayfair Chippy" }],
+          },
+          {
+            description:
+              "Martinis at The Connaught Bar. Two maximum, we will die. Walk in and be prepared to wait.",
+            places: [{ name: "The Connaught Bar" }],
+          },
+        ],
+      },
+      {
+        title: "Marylebone",
+        area: "Marylebone",
+        blurb: "Marylebone High Street and the Sunday farmers' market, a roast, then up through Regent's Park to Primrose Hill and along the canal to Camden.",
+        note: "Do this one on a Sunday, for the farmers' market (until 14:00) and the roast.",
+        tiktok: [
+          {
+            url: "https://www.tiktok.com/@lexiemesko/video/7696848555817979150",
+            label: "A fall day in north-west London on TikTok",
+          },
+        ],
+        activities: [
+          {
+            description: "Coffee at WatchHouse, or brunch at Abuelo.",
+            places: [
+              { name: "WatchHouse", near: "Marylebone, London" },
+              { name: "Abuelo", near: "Cavendish Place, London" },
+            ],
+          },
+          {
+            description:
+              "Shop on Marylebone High Street, with La Fromagerie and Bonne Bouche on the way.",
+            places: [
+              { name: "Marylebone High Street", note: "My favourite in central London." },
+              { name: "La Fromagerie", near: "Marylebone, London" },
+              { name: "Bonne Bouche", near: "Marylebone, London" },
+            ],
+          },
+          {
+            description: "Marylebone Farmers Market. Get the Turkish gözleme.",
+            places: [{ name: "Marylebone Farmers Market" }],
+          },
+          {
+            description: "Sunday roast at The George.",
+            places: [{ name: "The George", near: "Great Portland Street, London" }],
+          },
+          {
+            description: "Walk up through Regent's Park to Primrose Hill.",
+            places: [{ name: "Regent's Park" }, { name: "Primrose Hill" }],
+          },
+          {
+            description: "Follow Regent's Canal along to Camden Market.",
+            places: [{ name: "Regent's Canal" }, { name: "Camden Market" }],
+          },
+        ],
+      },
+      {
+        title: "Clerkenwell and Exmouth Market",
+        area: "Clerkenwell",
+        blurb: "An evening: drinks, games and dinner on Exmouth Market, then live music late.",
+        activities: [
+          {
+            description: "Drinks at Sessions Arts Club, on Clerkenwell Green.",
+            places: [{ name: "Sessions Arts Club" }],
+          },
+          {
+            description: "Walk up to Exmouth Market for wine and games at Cafe Kick.",
+            places: [{ name: "Exmouth Market" }, { name: "Cafe Kick" }],
+          },
+          {
+            description: "Dinner at Shawarma Bar. Incredible food, and very easy to get a reservation.",
+            places: [{ name: "Shawarma Bar" }],
+          },
+          {
+            description: "A casual drink at Coin Laundry, a few doors down.",
+            places: [{ name: "Coin Laundry" }],
+          },
+          {
+            description: "Nightjar, for live music until late.",
+            places: [{ name: "Nightjar", near: "City Road, London" }],
+          },
+        ],
+      },
+      {
+        title: "Notting Hill",
+        area: "Notting Hill",
+        blurb: "Little Venice into Notting Hill, Portobello Road, dinner at The Pelican and a night at The Fat Badger.",
         tiktok: [
           {
             url: "https://www.tiktok.com/@lexiemesko/video/7698342564390374670",
@@ -793,334 +915,145 @@ export const guides: Guide[] = [
           },
         ],
         activities: [
-          { time: "08:30", description: "Arrive, drop bags, grab coffee." },
           {
-            time: "09:30",
-            description: "Easy breakfast near Westminster.",
-            places: [{ name: "Westminster" }],
+            description: "Start at Little Venice and walk into Notting Hill.",
+            places: [{ name: "Little Venice" }, { name: "Notting Hill" }],
           },
           {
-            time: "13:00",
-            description: "Churchill War Rooms, until 15:15.",
-            places: [{ name: "Churchill War Rooms" }],
+            description: "Sandwiches at Dal Fiorentino, on Westbourne Grove.",
+            places: [{ name: "Dal Fiorentino", near: "Westbourne Grove, London" }],
           },
           {
-            time: "15:15",
             description:
-              "Stroll through St James's Park, then fish and chips at The Mayfair Chippy.",
-            places: [{ name: "St James's Park" }, { name: "The Mayfair Chippy" }],
+              "Portobello Road Market. Stop at Clobber in the market for vintage Burberry at great prices.",
+            places: [
+              { name: "Portobello Road Market" },
+              { name: "Clobber", near: "Portobello Road, London" },
+            ],
           },
-          { time: "17:00", description: "Rest, shower, reset." },
           {
-            time: "19:30",
             description: "Dinner at The Pelican.",
-            places: [{ name: "The Pelican" }],
+            places: [{ name: "The Pelican", near: "Notting Hill, London" }],
           },
           {
             description:
-              "Check the queue at The Fat Badger, and drink at Frankie's or the Golborne Deli & Wine Store while you wait.",
+              "Check the queue at The Fat Badger, and wait with a drink at Frankie's or the Golborne Deli & Wine Store.",
             places: [
               { name: "The Fat Badger" },
-              { name: "Frankie's" },
+              { name: "Frankie's", near: "Golborne Road, London" },
               { name: "Golborne Deli & Wine Store" },
             ],
           },
           { description: "Night out at The Fat Badger. Live music, cute guys." },
           {
-            description: "Alternative: The Westbourne.",
+            description: "Or The Westbourne, for casual, lively drinks.",
             places: [
               {
                 name: "The Westbourne",
-                note: "Great pub for casual, lively drinks. Lots of Americans and really cute guys",
+                note: "Lots of Americans and really cute guys",
               },
             ],
           },
         ],
       },
       {
-        title: "Marylebone, the canal, and Clerkenwell",
-        tiktok: [
-          {
-            url: "https://www.tiktok.com/@lexiemesko/video/7696848555817979150",
-            label: "A fall day in north-west London on TikTok",
-          },
-        ],
+        title: "Kensington",
+        area: "Kensington",
+        blurb: "The Design Museum, Kensington High Street, afternoon tea, Kensington Palace and Hyde Park, then a roast.",
+        note: "Best on a Sunday, because it ends with a roast.",
         activities: [
           {
-            description: "At leisure. Brunch at WatchHouse, Abuelo or Chiltern Street Deli.",
-            places: [{ name: "WatchHouse" }, { name: "Abuelo" }, { name: "Chiltern Street Deli" }],
-          },
-          {
-            description: "Shop on Marylebone High Street.",
-            places: [{ name: "Marylebone High Street", note: "My favourite in central London." }],
-          },
-          {
-            description:
-              "An hour along Regent's Canal, entering at Little Venice and walking toward Maida Vale.",
-            places: [{ name: "Regent's Canal" }, { name: "Little Venice" }, { name: "Maida Vale" }],
-          },
-          { description: "Get ready for dinner." },
-          {
-            description: "Head to Clerkenwell for wine and games at Cafe Kick.",
-            places: [{ name: "Clerkenwell" }, { name: "Cafe Kick" }],
-          },
-          {
-            description: "Walk through Exmouth Market.",
-            places: [{ name: "Exmouth Market" }],
-          },
-          {
-            time: "18:45",
-            description:
-              "Dinner at Shawarma Bar, in Clerkenwell. Incredible food, and very easy to get a reservation.",
-            places: [{ name: "Shawarma Bar" }],
-          },
-          {
-            description: "Drinks and a night out nearby.",
-            places: [
-              { name: "Nightjar", note: "The Farringdon one. Live music, late." },
-              { name: "The Gibson", note: "Classy cocktails." },
-              { name: "Coin Laundry", note: "Casual, late." },
-            ],
-          },
-        ],
-      },
-      {
-        title: "A Sunday in East London",
-        tiktok: [
-          {
-            url: "https://www.tiktok.com/@lexiemesko/video/7696848555817979150",
-            label: "A fall day in north-west London on TikTok",
-          },
-        ],
-        note: "Columbia Road Flower Market only happens on Sundays, so this one really does have to be a Sunday.",
-        activities: [
-          {
-            time: "11:00",
-            description:
-              "Coffee and a pastry in St John's Wood, at places like No. 49, Johnny Green or England's Grace.",
-            places: [
-              { name: "No. 49", near: "St John's Wood, London" },
-              { name: "Johnny Green", near: "St John's Wood, London" },
-              { name: "England's Grace", near: "St John's Wood, London" },
-            ],
-          },
-          {
-            time: "11:30",
-            description: "Head to Hackney Central, arriving around 12:15.",
-            places: [{ name: "Hackney Central" }],
-          },
-          {
-            time: "12:15",
-            description: "Hackney City Farm.",
-            places: [{ name: "Hackney City Farm" }],
-          },
-          {
-            time: "13:30",
-            description: "Walk over to Columbia Road Flower Market and wander it.",
-            places: [{ name: "Columbia Road Flower Market" }],
-          },
-          {
-            time: "14:15",
-            description: "Sunday roast at The Royal Oak.",
-            places: [{ name: "The Royal Oak" }],
-          },
-          {
-            time: "16:00",
-            description: "Browse Brick Lane Vintage Market.",
-            places: [{ name: "Brick Lane Vintage Market" }],
-          },
-          { time: "18:00", description: "Back to St John's Wood." },
-          {
-            time: "19:00",
-            description: "A cosy Sunday night in, or drinks at The Elgin with live music.",
-            places: [{ name: "The Elgin" }],
-          },
-        ],
-      },
-      {
-        title: "Little Venice to Notting Hill, then Soho",
-        tiktok: [
-          {
-            url: "https://www.tiktok.com/@lexiemesko/video/7696547333386833166",
-            label: "A Soho date night on TikTok",
-          },
-          {
-            url: "https://www.tiktok.com/@lexiemesko/video/7695920681975876877",
-            label: "Pole dancing in Soho on TikTok",
-          },
-        ],
-        activities: [
-          {
-            time: "06:45",
-            description: "Land at Heathrow.",
-            places: [{ name: "Heathrow Airport" }],
-          },
-          { time: "09:00", description: "Arrive, shower and change." },
-          {
-            description: "Walk Little Venice, along Regent's Canal and into Notting Hill.",
-            places: [
-              { name: "Little Venice" },
-              { name: "Regent's Canal" },
-              { name: "Notting Hill" },
-            ],
-          },
-          { description: "Walk through Hyde Park.", places: [{ name: "Hyde Park" }] },
-          {
-            time: "13:30",
-            description: "Afternoon tea at Candella.",
-            places: [{ name: "Candella Tea Room" }],
-          },
-          {
-            time: "16:30",
-            description:
-              "Nap and get ready for dinner. Trust me, you will need it. Every single guest crashes around 15:30.",
-          },
-          { time: "18:45", description: "Leave for drinks." },
-          {
-            time: "19:45",
-            description: "Drinks at Seed Library.",
-            places: [{ name: "Seed Library" }],
-          },
-          { time: "20:50", description: "Walk to Lagana." },
-          {
-            time: "21:00",
-            description: "Dinner at Lagana.",
-            places: [{ name: "Lagana" }],
-          },
-          {
-            time: "23:00",
-            description: "Bars if you are up for it, otherwise home. Early start tomorrow.",
-          },
-        ],
-      },
-      {
-        title: "Primrose Hill, pilates, and martinis",
-        activities: [
-          { time: "10:00", description: "Wake up." },
-          { time: "10:30", description: "Coffee on the high street." },
-          {
-            time: "11:00",
-            description: "Walk through Primrose Hill to get to pilates.",
-            places: [{ name: "Primrose Hill" }],
-          },
-          {
-            time: "12:00",
-            description: "Burn at Reformcore.",
-            places: [{ name: "Reformcore" }],
-          },
-          {
-            time: "13:00",
-            description: "Brunch at Arvo. The schnitzel and Turkish eggs are to die for.",
-            places: [{ name: "Arvo" }],
-          },
-          { time: "14:30", description: "Home to get ready for the evening." },
-          {
-            time: "16:00",
-            description:
-              "Drinks at The Connaught Bar or Dukes. Two martinis maximum, we will die. Walk in and be prepared to wait: have a drink at one of their other bars in the meantime.",
-            places: [{ name: "The Connaught Bar" }, { name: "Dukes Bar" }],
-          },
-        ],
-      },
-      {
-        title: "A Marylebone Sunday",
-        note: "The farmers' market is Sundays only, and open until 14:00.",
-        activities: [
-          {
-            description: "Marylebone Farmers Market. Get the Turkish gözleme.",
-            places: [{ name: "Marylebone Farmers Market" }],
-          },
-          {
-            time: "15:00",
-            description: "Sunday roast at The George.",
-            places: [{ name: "The George" }],
-          },
-        ],
-      },
-      {
-        title: "Brick Lane and Shoreditch",
-        activities: [
-          {
-            description: "Leave St John's Wood for Brick Lane.",
-            places: [{ name: "Brick Lane" }],
-          },
-          {
-            description: "Salt beef bagels from Beigel Bake.",
-            places: [{ name: "Beigel Bake" }],
-          },
-          {
-            description: "Vintage shopping at Brick Lane Vintage Market and the shops around it.",
-            places: [{ name: "Brick Lane Vintage Market" }],
-          },
-          {
-            description: "Shopping at Old Spitalfields Market.",
-            places: [{ name: "Old Spitalfields Market" }],
-          },
-          {
-            description: "Lunch at Dishoom Shoreditch.",
-            places: [{ name: "Dishoom Shoreditch" }],
-          },
-          {
-            description:
-              "Explore Shoreditch High Street, maybe with a drink at Sessions Arts Club or Library.",
-            places: [
-              { name: "Shoreditch High Street" },
-              { name: "Sessions Arts Club" },
-              { name: "Library" },
-            ],
-          },
-          {
-            time: "19:15",
-            description: "Dinner at Bottarga, in Chelsea.",
-            places: [{ name: "Bottarga" }],
-          },
-        ],
-      },
-      {
-        title: "Notting Hill and Kensington",
-        tiktok: [
-          {
-            url: "https://www.tiktok.com/@lexiemesko/video/7699105047107423502",
-            label: "Birthday dinner at Fan on TikTok",
-          },
-        ],
-        activities: [
-          {
-            description:
-              "Walk through Portobello Road Market on the way to the Design Museum. Stop at Clobber in the market for vintage Burberry at great prices.",
-            places: [
-              { name: "Portobello Road Market" },
-              { name: "Clobber", near: "Portobello Road, London" },
-              { name: "Design Museum" },
-            ],
+            description: "Design Museum.",
+            places: [{ name: "Design Museum" }],
           },
           {
             description: "Walk Kensington High Street, for the shops and the cafes.",
             places: [{ name: "Kensington High Street" }],
           },
           {
-            time: "17:30",
+            description: "Afternoon tea at Candella.",
+            places: [{ name: "Candella Tea Room" }],
+          },
+          {
+            description: "Kensington Palace, then walk through Kensington Gardens into Hyde Park.",
+            places: [{ name: "Kensington Palace" }, { name: "Hyde Park" }],
+          },
+          {
             description: "Sunday roast at the Hereford Arms.",
             places: [{ name: "Hereford Arms" }],
           },
         ],
       },
       {
+        title: "Columbia Road and Brick Lane",
+        area: "Bethnal Green and Columbia Road",
+        blurb: "Hackney City Farm, the flower market, a roast on Columbia Road, then Brick Lane and Spitalfields.",
+        note: "Columbia Road Flower Market only happens on Sundays, so this one really does have to be a Sunday.",
+        activities: [
+          {
+            description: "Hackney City Farm.",
+            places: [{ name: "Hackney City Farm" }],
+          },
+          {
+            description: "Walk over to Columbia Road Flower Market and wander it.",
+            places: [{ name: "Columbia Road Flower Market" }],
+          },
+          {
+            description: "Sunday roast at The Royal Oak.",
+            places: [{ name: "The Royal Oak", near: "Columbia Road, London" }],
+          },
+          {
+            description: "Browse Brick Lane Vintage Market.",
+            places: [{ name: "Brick Lane Vintage Market" }],
+          },
+          {
+            description: "Old Spitalfields Market.",
+            places: [{ name: "Old Spitalfields Market" }],
+          },
+        ],
+      },
+      {
+        title: "Brick Lane and Shoreditch",
+        area: "Shoreditch",
+        blurb: "Bagels on Brick Lane, the shops on Redchurch Street, then drinks at Seed Library and dinner at Lagana.",
+        activities: [
+          {
+            description: "Salt beef bagels from Beigel Bake.",
+            places: [{ name: "Beigel Bake" }],
+          },
+          {
+            description: "Walk up Brick Lane and along Redchurch Street.",
+            places: [{ name: "Brick Lane" }, { name: "Redchurch Street" }],
+          },
+          {
+            description: "Explore Shoreditch High Street.",
+            places: [{ name: "Shoreditch High Street" }],
+          },
+          {
+            description: "Drinks at Seed Library.",
+            places: [{ name: "Seed Library" }],
+          },
+          {
+            description: "Dinner at Lagana.",
+            places: [{ name: "Lagana", near: "Great Eastern Street, London" }],
+          },
+        ],
+      },
+      {
         title: "Walthamstow",
+        area: "Walthamstow",
+        blurb: "Brunch, an indoor market, a yard full of neon signs and the William Morris Gallery.",
         note: "God's Own Junkyard only opens Friday to Sunday.",
         activities: [
           {
-            time: "11:00",
             description: "Brunch at Hucks.",
             places: [{ name: "Hucks", near: "Walthamstow, London" }],
           },
           {
-            time: "12:15",
             description: "Wood Street Indoor Market.",
             places: [{ name: "Wood Street Indoor Market", near: "Walthamstow, London" }],
           },
           {
-            time: "13:30",
             description: "God's Own Junkyard, with a drink at the Rolling Scones cafe inside.",
             places: [
               { name: "God's Own Junkyard", near: "Walthamstow, London" },
@@ -1128,75 +1061,10 @@ export const guides: Guide[] = [
             ],
           },
           {
-            time: "15:00",
             description: "William Morris Gallery.",
             places: [{ name: "William Morris Gallery", near: "Walthamstow, London" }],
           },
         ],
-      },
-      {
-        title: "Museums",
-        note: "All four are free. Pick one, not four.",
-        places: [
-          {
-            name: "British Museum",
-            near: "London, England",
-            note: "Way too big for one visit. Pick a wing",
-          },
-          {
-            name: "Tate Modern",
-            near: "London, England",
-            note: "Modern art in the old power station on the South Bank. Go up for the view",
-          },
-          {
-            name: "National Gallery",
-            near: "London, England",
-            note: "Right on Trafalgar Square, and the easiest one to pop into for an hour",
-          },
-          {
-            name: "Victoria and Albert Museum",
-            near: "London, England",
-            note: "Fashion, furniture and design. Sit in the courtyard when you're done",
-          },
-        ],
-      },
-      {
-        title: "Sandwiches",
-        places: [{ name: "Rogue Sarnies" }, { name: "Dal Fiorentino" }],
-      },
-      {
-        title: "London brands",
-        places: [
-          { name: "Barbour" },
-          { name: "ME+EM" },
-          { name: "Rixo", note: "Dresses." },
-          { name: "With Nothing Underneath", note: "Best button downs." },
-        ],
-      },
-      {
-        title: "Department stores, food and gifts",
-        places: [
-          { name: "Harrods" },
-          { name: "Selfridges" },
-          { name: "Fortnum & Mason", note: "Gift baskets." },
-          { name: "Regent Street", note: "Flagship stores." },
-          { name: "Oxford Street", note: "Flagship stores." },
-        ],
-      },
-      {
-        title: "High streets and shopping districts",
-        places: [
-          { name: "Sloane Square" },
-          { name: "King's Road" },
-          { name: "Carnaby Street", note: "Classic stores." },
-          { name: "Newburgh Street" },
-          { name: "Bond Street", note: "Luxury." },
-          { name: "Mayfair" },
-        ],
-      },
-      {
-        title: "Flea markets",
-        places: [{ name: "Camden Market" }, { name: "Greenwich Market" }],
       },
     ],
   },
