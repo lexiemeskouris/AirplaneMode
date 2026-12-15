@@ -61,7 +61,8 @@ function GuidePage() {
   // Sections with a folder of their own (a day trip inside a bigger page)
   // keep it; the page's own photos go to the section they belong to.
   const placed = placePhotos(
-    g.roastTable ? [] : photosFor(g.slug),
+    // A section keyed to this page's own folder already shows every photo.
+    g.roastTable || g.sections.some((s) => s.photoKey === g.slug) ? [] : photosFor(g.slug),
     g.sections.map((s) => (s.photoKey ? { title: "" } : { title: s.title, activities: s.activities, places: s.places, note: s.note })),
   );
   const tours = placeDeals(

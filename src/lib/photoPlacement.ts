@@ -20,7 +20,7 @@ const STOP = new Set(
 
 /** Capitalised but generic: "Rockefeller Center" and "World Trade Center" are not the same place. */
 const GENERIC = new Set(
-  "center centre park street court plaza square bridge museum market house church palace tower river road beach hotel cafe restaurant coffee garden gardens city bay hill lake mountain trail station gallery bar pub castle cathedral island new old great royal north south east west".split(
+  "center centre college manor chapel hall park street court plaza square bridge museum market house church palace tower river road beach hotel cafe restaurant coffee garden gardens city bay hill lake mountain trail station gallery bar pub castle cathedral island new old great royal north south east west".split(
     " ",
   ),
 );
@@ -85,7 +85,10 @@ export function placePhotos(photos: Photo[], blocks: Block[]) {
     const best = sorted[0] ?? 0;
     const second = sorted[1] ?? 0;
     const bi = scores.indexOf(best);
-    if (!cap || best < 1 || best < second * 2) rest.push(photo);
+    // With one day on the page there is nothing to confuse it with, so one
+    // shared proper noun ("Trinity") is enough.
+    const min = blocks.filter((b) => b.title).length <= 1 ? 0.5 : 1;
+    if (!cap || best < min || best < second * 2) rest.push(photo);
     else per[bi]!.push(photo);
   }
   return { per, rest };
