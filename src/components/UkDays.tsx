@@ -9,7 +9,7 @@ type Card = {
   title: string;
   blurb: string;
   /** Guide page to open, and the day on it when it is one of several. */
-  to: { kind: "rec" | "trip"; slug: string; hash?: string | undefined };
+  to: { kind: "rec" | "trip"; slug: string; hash?: string | undefined } | { kind: "url"; href: string };
 };
 
 const guideCard = (slug: string, title?: string, hash?: string): Card => {
@@ -33,6 +33,11 @@ const dayTrips = (): Card[] => [
     blurb: "Both in one day, which is what makes it worth it.",
     to: { kind: "rec", slug: "united-kingdom", hash: sectionId("Day trip: Stonehenge and Bath") },
   },
+  {
+    title: "Winchester",
+    blurb: "No page yet. The day is on TikTok.",
+    to: { kind: "url", href: "https://www.tiktok.com/@lexiemesko/video/7708742254759890190" },
+  },
 ];
 
 /** Further than a day trip. */
@@ -49,6 +54,12 @@ function CardLink({ c, meta }: { c: Card; meta?: string }) {
     </>
   );
   const cls = "group block rounded-2xl border border-border bg-card px-4 py-3 transition-shadow hover:shadow-lg";
+  if (c.to.kind === "url")
+    return (
+      <a href={c.to.href} target="_blank" rel="noopener noreferrer" className={cls}>
+        {inner}
+      </a>
+    );
   return c.to.kind === "trip" ? (
     <Link to="/itineraries/$slug" params={{ slug: c.to.slug }} className={cls}>
       {inner}

@@ -706,12 +706,6 @@ export const guides: Guide[] = [
   {
     slug: "united-kingdom",
     title: "United Kingdom",
-    tiktok: [
-      {
-        url: "https://www.tiktok.com/@lexiemesko/video/7708742254759890190",
-        label: "A day trip to Winchester on TikTok",
-      },
-    ],
     destination: "United Kingdom",
     country: "England",
     coords: { lat: 51.5074, lon: -0.1278 },
