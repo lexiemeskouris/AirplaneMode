@@ -1,4 +1,4 @@
-import roastCover from "@/assets/photos/sunday-roasts/05-w.jpg";
+import roastCover from "@/assets/sunday-roasts.jpg";
 import type { Activity, Place } from "./itineraries";
 import kilimanjaro from "@/assets/kilimanjaro.jpg";
 import barcelona from "@/assets/barcelona.jpg";
