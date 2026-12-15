@@ -718,7 +718,7 @@ export const guides: Guide[] = [
     cover: london,
     label: "CITY",
     summary:
-      "London itself, three day trips out of it, and 34 Sunday roasts scored on every category.",
+      "London itself, day trips out of it, and every Sunday roast I have scored on every category.",
     teaser:
       "I live here, so this is the one I keep adding to. London has its own page, with a day for each neighbourhood and every place I recommend. The day trips have their own, and so do the roasts, because that spreadsheet got out of hand.",
     tags: ["Sunday roast", "London", "Day trips"],
@@ -1326,7 +1326,7 @@ export const guides: Guide[] = [
         label: "The Fat Badger roast in photos on TikTok",
       },
     ],
-    summary: "34 roasts, scored across ten categories and weighted. The whole spreadsheet.",
+    summary: "Every roast I have had, scored across ten categories and weighted. The whole spreadsheet.",
     teaser:
       "I have been keeping a spreadsheet. Every roast is scored out of five on ten separate things, weighted, and averaged. Here it is in full, best first, with what I actually thought of each one.",
     tags: ["Sunday roast", "London", "Spreadsheet"],
