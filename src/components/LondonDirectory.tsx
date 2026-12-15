@@ -22,7 +22,8 @@ const TABS: Tab[] = [
 ];
 
 export const recHref = (r: LondonRec) =>
-  r.cid ? `https://maps.google.com/?cid=${r.cid}` : mapsSearch(r.name, r.near ?? "London");
+  r.url ??
+  (r.cid ? `https://maps.google.com/?cid=${r.cid}` : mapsSearch(r.name, r.near ?? "London"));
 
 /** Every London recommendation in one place, sorted by area or by cuisine. */
 export function LondonDirectory() {

@@ -21,6 +21,8 @@ export type LondonRec = {
   note?: string;
   /** Google Maps place id, so the link opens the exact place. */
   cid?: string;
+  /** A link of its own, for a place with no Maps listing. */
+  url?: string;
   /** Search hint when there is no cid. */
   near?: string;
 };
@@ -337,6 +339,7 @@ export const londonRecs: LondonRec[] = [
   { name: "Oxford Street", kind: "shop", area: "Marylebone", type: "Shopping streets", note: "Flagship stores" },
   { name: "Petersham Nurseries", kind: "shop", area: "Richmond and Twickenham", type: "Shops", note: "Cute garden nursery with a restaurant on site", cid: "17012015399118559120" },
   { name: "Portobello Road Market", kind: "shop", area: "Notting Hill", type: "Markets", note: "Stop at Clobber in the market for vintage Burberry at great prices" },
+  { name: "Clobber", kind: "shop", area: "Notting Hill", type: "Shops", note: "A stall in Portobello Road Market. Vintage Burberry at great prices", url: "https://www.instagram.com/clobberoflondon/" },
   { name: "REDValentino", kind: "shop", area: "Knightsbridge", type: "Shops", note: "This whole area is great for high-end shopping, round Sloane Square and Old Bond Street", cid: "11650270531800724099" },
   { name: "Regent Street", kind: "shop", area: "Mayfair", type: "Shopping streets", note: "Flagship stores" },
   { name: "Rixo", kind: "shop", type: "London brands", note: "Dresses" },

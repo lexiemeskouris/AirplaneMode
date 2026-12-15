@@ -922,7 +922,7 @@ export const guides: Guide[] = [
               "Portobello Road Market. Stop at Clobber in the market for vintage Burberry at great prices.",
             places: [
               { name: "Portobello Road Market" },
-              { name: "Clobber", near: "Portobello Road, London" },
+              { name: "Clobber", url: "https://www.instagram.com/clobberoflondon/" },
             ],
           },
           {
