@@ -4,6 +4,7 @@ import { findTarget, guideTargets, placeId, sectionId, useJumpOnArrival } from "
 import { RoastTable } from "@/components/RoastTable";
 import { PhotoStrip, TikTokLinks } from "@/components/PhotoStrip";
 import { photosFor } from "@/data/photos";
+import { placePhotos } from "@/lib/photoPlacement";
 import { BMC_URL, placeName } from "@/data/itineraries";
 import { ActivityList, placeHref, placeLinkClass, bullet } from "@/lib/places";
 import { getGuide, guides } from "@/data/guides";
@@ -57,6 +58,12 @@ function GuidePage() {
   const others = guides.filter((x) => x.slug !== g.slug);
   const targets = guideTargets(g);
   useJumpOnArrival(g.slug);
+  // Sections with a folder of their own (a day trip inside a bigger page)
+  // keep it; the page's own photos go to the section they belong to.
+  const placed = placePhotos(
+    g.roastTable ? [] : photosFor(g.slug),
+    g.sections.map((s) => (s.photoKey ? { title: "" } : { title: s.title, activities: s.activities, places: s.places, note: s.note })),
+  );
   const tours = placeDeals(
     dealsFor("recommendation", g.slug),
     g.sections.flatMap((s) =>
@@ -148,7 +155,7 @@ function GuidePage() {
       )}
 
       <div className="mt-8 space-y-4">
-        {g.sections.map((section) => (
+        {g.sections.map((section, si) => (
           <section
             key={section.title}
             id={sectionId(section.title)}
@@ -220,6 +227,11 @@ function GuidePage() {
                 <PhotoStrip photos={photosFor(section.photoKey)} compact />
               </div>
             )}
+            {placed.per[si]!.length > 0 && (
+              <div className="border-t border-border px-6 pb-6 pt-2">
+                <PhotoStrip photos={placed.per[si]!} title="Photos" compact />
+              </div>
+            )}
           </section>
         ))}
       </div>
@@ -243,7 +255,12 @@ function GuidePage() {
 
       <SpotsMap spots={spotsFor(g.slug)} onGuide />
 
-      {!g.roastTable && <PhotoStrip photos={photosFor(g.slug)} />}
+      {!g.roastTable && (
+        <PhotoStrip
+          photos={placed.rest}
+          {...(placed.rest.length < photosFor(g.slug).length ? { title: "More from the camera roll" } : {})}
+        />
+      )}
 
       <section className="mt-10 rounded-3xl bg-brand-rust px-6 py-8 text-center">
         <h2 className="font-display text-2xl font-extrabold tracking-tight text-background">

@@ -714,7 +714,7 @@ export const guides: Guide[] = [
     country: "England",
     coords: { lat: 51.5074, lon: -0.1278 },
     cover: london,
-    label: "CITY",
+
     summary:
       "London itself, day trips out of it, and every Sunday roast I have scored on every category.",
     teaser:
@@ -782,7 +782,7 @@ export const guides: Guide[] = [
     country: "England",
     coords: { lat: 51.5074, lon: -0.1278 },
     cover: london,
-    label: "CITY",
+    label: "NEIGHBOURHOOD DAYS",
     summary:
       "Eight days, one neighbourhood each, and every place I recommend, sortable by area or by cuisine.",
     teaser:
@@ -1405,7 +1405,7 @@ export const guides: Guide[] = [
     country: "United States",
     coords: { lat: 40.7128, lon: -74.006 },
     cover: newYork,
-    label: "CITY",
+    label: "DAY ROUTES",
     summary:
       "Five routes through the city, built for people visiting, plus a very long list of everything else.",
     teaser:

@@ -423,6 +423,15 @@ function Index() {
           0,
         );
         const tips = g.sections.reduce((n, s) => n + (s.items?.length ?? 0), 0);
+        // A page with pages under it (United Kingdom) is a hub: count the
+        // days and day trips it leads to, not the handful of places on it.
+        const family = guides.filter((x) => x.parent === g.slug);
+        const isTrip = (x: (typeof guides)[number]) => x.label === "DAY TRIP";
+        const dayTrips =
+          family.filter(isTrip).length + g.sections.filter((s) => /^Day trip/.test(s.title)).length;
+        const dayPlans = family
+          .filter((x) => !isTrip(x))
+          .reduce((n, x) => n + x.sections.filter((s) => s.activities?.length).length, 0);
         // Count whichever the page is actually made of: "2 SPOTS" would
         // undersell a guide that is sixty pieces of advice.
         return {
@@ -439,10 +448,16 @@ function Index() {
               country={g.country}
               summary={g.summary}
               tags={g.tags.map((label) => ({ label, hash: findTarget(label, guideTargets(g)) }))}
-              chipA={g.label ?? "RECS"}
-              chipB={spots >= tips ? `${spots} SPOTS` : `${tips} TIPS`}
-              cta="See the list"
-              recsOnly={!g.sections.some((s) => s.activities?.length)}
+              chipA={family.length ? `${dayPlans} DAY PLANS` : (g.label ?? "RECS")}
+              chipB={
+                family.length
+                  ? `${dayTrips} DAY TRIPS`
+                  : spots >= tips
+                    ? `${spots} SPOTS`
+                    : `${tips} TIPS`
+              }
+              cta={family.length ? "See the days" : "See the list"}
+              recsOnly={![g, ...family].some((x) => x.sections.some((s) => s.activities?.length))}
             />
           ),
         };

@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { PhotoStrip, TikTokLinks } from "@/components/PhotoStrip";
 import { photosFor } from "@/data/photos";
+import { placePhotos } from "@/lib/photoPlacement";
 import { TripAtAGlance } from "@/components/TripAtAGlance";
 import { getItinerary, itineraries, BMC_URL, placeName } from "@/data/itineraries";
 import { ActivityList, bullet, placeHref, placeLinkClass } from "@/lib/places";
@@ -58,6 +59,10 @@ function ItineraryDetail() {
   const targets = itineraryTargets(it);
   useJumpOnArrival(it.slug);
   const showDays = !it.comingSoon && (it.days?.length ?? 0) > 0;
+  const placed = placePhotos(
+    photosFor(it.slug),
+    it.comingSoon ? [] : (it.days ?? []).map((d) => ({ title: d.title, activities: d.activities })),
+  );
   const tours = placeDeals(
     dealsFor("itinerary", it.slug),
     showDays
@@ -209,13 +214,21 @@ function ItineraryDetail() {
                   anchorPrefix={dayId(di)}
                   dealsAt={tours.at}
                 />
+                {placed.per[di]!.length > 0 && (
+                  <div className="border-t border-border px-5 pb-5 pt-1">
+                    <PhotoStrip photos={placed.per[di]!} title="Photos from this day" compact />
+                  </div>
+                )}
               </div>
             ))}
           </div>
         </section>
       )}
 
-      <PhotoStrip photos={photosFor(it.slug)} />
+      <PhotoStrip
+        photos={placed.rest}
+        {...(placed.rest.length < photosFor(it.slug).length ? { title: "More from the camera roll" } : {})}
+      />
 
       {it.extras && it.extras.length > 0 && (
         <div className="mt-10 space-y-6">
