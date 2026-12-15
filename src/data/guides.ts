@@ -712,7 +712,7 @@ export const guides: Guide[] = [
     summary:
       "London itself, three day trips out of it, and 34 Sunday roasts scored on every category.",
     teaser:
-      "I live here, so this is the one I keep adding to. London has its own page with eight full days on it. The day trips have their own, and so do the roasts, because that spreadsheet got out of hand.",
+      "I live here, so this is the one I keep adding to. London has its own page with nine full days on it. The day trips have their own, and so do the roasts, because that spreadsheet got out of hand.",
     tags: ["Sunday roast", "London", "Day trips"],
     notes: [
       "Pick a page below. Everything on the London page is a self-contained day, so nothing needs doing in order.",
@@ -772,9 +772,9 @@ export const guides: Guide[] = [
     coords: { lat: 51.5074, lon: -0.1278 },
     cover: london,
     label: "CITY",
-    summary: "Eight full days through London, plus the museums, the sandwiches and where to shop.",
+    summary: "Nine full days through London, plus the museums, the sandwiches and where to shop.",
     teaser:
-      "Eight routes I have actually walked people through, each one a self-contained day. Take whichever fits the day you have and the part of town you are staying in. A few only work on a Sunday, and those say so.",
+      "Nine routes I have actually walked people through, each one a self-contained day. Take whichever fits the day you have and the part of town you are staying in. A few only work on a Sunday, and those say so.",
     tags: ["London", "Marylebone", "Notting Hill"],
     notes: [
       "These are not meant to be done in order. Pick the one that matches where you are staying.",
@@ -1102,6 +1102,35 @@ export const guides: Guide[] = [
             time: "17:30",
             description: "Sunday roast at the Hereford Arms.",
             places: [{ name: "Hereford Arms" }],
+          },
+        ],
+      },
+      {
+        title: "Walthamstow",
+        note: "God's Own Junkyard only opens Friday to Sunday.",
+        activities: [
+          {
+            time: "11:00",
+            description: "Brunch at Hucks.",
+            places: [{ name: "Hucks", near: "Walthamstow, London" }],
+          },
+          {
+            time: "12:15",
+            description: "Wood Street Indoor Market.",
+            places: [{ name: "Wood Street Indoor Market", near: "Walthamstow, London" }],
+          },
+          {
+            time: "13:30",
+            description: "God's Own Junkyard, with a drink at the Rolling Scones cafe inside.",
+            places: [
+              { name: "God's Own Junkyard", near: "Walthamstow, London" },
+              { name: "Rolling Scones", near: "Walthamstow, London" },
+            ],
+          },
+          {
+            time: "15:00",
+            description: "William Morris Gallery.",
+            places: [{ name: "William Morris Gallery", near: "Walthamstow, London" }],
           },
         ],
       },
