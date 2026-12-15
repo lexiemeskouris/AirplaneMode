@@ -3,6 +3,16 @@
  * and on the itinerary or guide it belongs to, so the link sits next to the
  * trip that used it.
  */
+export const DEAL_KINDS = [
+  "Food tours",
+  "Walking and city tours",
+  "Day tours and safaris",
+  "Treks",
+  "Cooking classes",
+  "Northern Lights",
+] as const;
+export type DealKind = (typeof DEAL_KINDS)[number];
+
 export type DealPage = { kind: "itinerary" | "recommendation"; slug: string };
 
 export type Deal = {
@@ -12,6 +22,10 @@ export type Deal = {
   operator: string;
   /** What the tour is. */
   tour: string;
+  /** Kind of tour, for filtering the deals page. */
+  kind: DealKind;
+  /** The tour in a few words, for the small card on the deals page. */
+  short: string;
   url: string;
   /**
    * What the reader gets off. Left out when the link carries no reader
@@ -106,6 +120,8 @@ export const deals: Deal[] = [
     country,
     operator: "Secret Food Tours",
     tour: `${city} food tour`,
+    kind: "Food tours" as const,
+    short: "Food Tour",
     url: secretFoodTours(citySlug),
     page,
     match: /(?<!self-guided [a-z]+ )food tour/i,
@@ -114,6 +130,8 @@ export const deals: Deal[] = [
     city: "Berlin",
     country: "Germany",
     operator: "Insider Tour",
+    kind: "Walking and city tours",
+    short: "Walking Tours",
     tour: "Third Reich, Cold War, Potsdam and Sachsenhausen walking tours",
     url: "https://www.insidertour.com/",
     discount: "10% off with code LEXIE10, on any public or private tour except shore excursions",
@@ -124,6 +142,8 @@ export const deals: Deal[] = [
     city: "Cape Town",
     country: "South Africa",
     operator: "Hotspots2c",
+    kind: "Day tours and safaris",
+    short: "Day Tours and Safaris",
     tour: "Cape day tours, Winelands, Garden Route trips and safaris",
     url: "https://t.ly/airplanemode",
     page: it("south-africa"),
@@ -133,6 +153,8 @@ export const deals: Deal[] = [
     city: "Cusco",
     country: "Peru",
     operator: "Alpaca Expeditions",
+    kind: "Treks",
+    short: "Inca Trail Trek",
     tour: "Inca Trail and Machu Picchu treks",
     url: "https://www.alpacaexpeditions.com/",
     discount:
@@ -144,6 +166,8 @@ export const deals: Deal[] = [
     city: "Kilimanjaro",
     country: "Tanzania",
     operator: "Monkey Adventures",
+    kind: "Treks",
+    short: "Kilimanjaro Trek",
     tour: "Kilimanjaro treks",
     url: "https://monkey.travel/en/usd/",
     mention: "Quote referral code 21731580 when you enquire or book",
@@ -152,6 +176,8 @@ export const deals: Deal[] = [
     city: "Marrakech",
     country: "Morocco",
     operator: "Marrakech City Tours by Jamal",
+    kind: "Walking and city tours",
+    short: "City Tour",
     tour: "Guided Marrakech city tours with Jamal",
     url: "https://wa.me/212654080957",
     discount: "Use Lexie when reaching out for bookings to get a discounted price.",
@@ -163,6 +189,8 @@ export const deals: Deal[] = [
     city: "Phuket",
     country: "Thailand",
     operator: "The Guide Thailand",
+    kind: "Cooking classes",
+    short: "Cooking Class",
     tour: "Thai cooking class and market tour with Wooddy",
     url: "https://wa.me/66952742719",
     discount: "Use Lexie when reaching out for bookings to get a discounted price.",
@@ -174,6 +202,8 @@ export const deals: Deal[] = [
     city: "Tromsø",
     country: "Norway",
     operator: "Panion",
+    kind: "Northern Lights",
+    short: "Northern Lights Safari",
     tour: "Northern Lights safari",
     url: "https://www.panion.travel/p/lexiemesko",
     page: it("tromso"),
