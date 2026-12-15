@@ -33,11 +33,7 @@ const dayTrips = (): Card[] => [
     blurb: "Both in one day, which is what makes it worth it.",
     to: { kind: "rec", slug: "united-kingdom", hash: sectionId("Day trip: Stonehenge and Bath") },
   },
-  {
-    title: "Winchester",
-    blurb: "No page yet. The day is on TikTok.",
-    to: { kind: "url", href: "https://www.tiktok.com/@lexiemesko/video/7708742254759890190" },
-  },
+  guideCard("winchester"),
 ];
 
 /** Further than a day trip. */

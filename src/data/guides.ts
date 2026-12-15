@@ -1131,6 +1131,66 @@ export const guides: Guide[] = [
     ],
   },
   {
+    slug: "winchester",
+    parent: "united-kingdom",
+    title: "Winchester",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7708742254759890190",
+        label: "A day trip to Winchester on TikTok",
+      },
+    ],
+    destination: "Winchester",
+    country: "England",
+    coords: { lat: 51.0632, lon: -1.308 },
+    label: "DAY TRIP",
+    summary: "About an hour by train from London: a long lunch, three pubs and pizza.",
+    teaser:
+      "Right on the edge of the South Downs, full of old streets and cosy pubs, and less than an hour from Waterloo.",
+    tags: ["Day trip", "Pubs", "Lunch"],
+    sections: [
+      {
+        title: "A day in Winchester",
+        activities: [
+          {
+            description: "Train from London Waterloo to Winchester.",
+            places: [
+              { name: "London Waterloo", near: "London, England" },
+              { name: "Winchester", near: "England" },
+            ],
+          },
+          {
+            description: "Walk down the High Street to lunch at Chesil Rectory.",
+            places: [
+              {
+                name: "Chesil Rectory",
+                near: "Winchester, England",
+                note: "Wild mushroom and truffle tartlet 10/10, confit duck terrine 9/10, roast Alresford pheasant 8/10, pork fillet 8/10, boozy espresso sundae 4/10",
+              },
+            ],
+          },
+          {
+            description: "A pint at the Wykeham Arms.",
+            places: [{ name: "Wykeham Arms", near: "Winchester, England" }],
+          },
+          {
+            description: "Drinks at The Old Vine, by the cathedral.",
+            places: [{ name: "The Old Vine", near: "Winchester, England" }],
+          },
+          {
+            description: "Cocktails at Greens, on Jewry Street.",
+            places: [{ name: "Greens", near: "Jewry Street, Winchester, England" }],
+          },
+          {
+            description: "Pizza at Five Boroughs, a few doors along.",
+            places: [{ name: "Five Boroughs Pizza", near: "Jewry Street, Winchester, England" }],
+          },
+          { description: "Train back to London." },
+        ],
+      },
+    ],
+  },
+  {
     slug: "cotswolds",
     parent: "united-kingdom",
     title: "The Cotswolds",
