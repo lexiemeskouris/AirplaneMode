@@ -10,6 +10,10 @@ import charleston from "@/assets/charleston.jpg";
 import dover from "@/assets/dover.jpg";
 import london from "@/assets/london.jpg";
 import newYork from "@/assets/new-york.jpg";
+import cambridge from "@/assets/cambridge.jpg";
+import cotswolds from "@/assets/cotswolds.jpg";
+import whitstable from "@/assets/whitstable.jpg";
+import winchester from "@/assets/winchester.jpg";
 
 /**
  * A city I have opinions about but no itinerary for. Same links and the same
@@ -1074,6 +1078,7 @@ export const guides: Guide[] = [
     ],
     destination: "Cambridge",
     country: "England",
+    cover: cambridge,
     coords: { lat: 52.2053, lon: 0.1218 },
     label: "DAY TRIP",
     summary: "An hour from London, and a full day once you are there.",
@@ -1142,6 +1147,7 @@ export const guides: Guide[] = [
     ],
     destination: "Winchester",
     country: "England",
+    cover: winchester,
     coords: { lat: 51.0632, lon: -1.308 },
     label: "DAY TRIP",
     summary: "About an hour by train from London: a long lunch, three pubs and pizza.",
@@ -1196,6 +1202,7 @@ export const guides: Guide[] = [
     title: "The Cotswolds",
     destination: "Cotswolds",
     country: "England",
+    cover: cotswolds,
     coords: { lat: 51.833, lon: -1.8433 },
     label: "DAY TRIP",
     tiktok: [
@@ -1291,6 +1298,7 @@ export const guides: Guide[] = [
     title: "Whitstable",
     destination: "Whitstable",
     country: "England",
+    cover: whitstable,
     coords: { lat: 51.361, lon: 1.0257 },
     label: "DAY TRIP",
     tiktok: "https://www.tiktok.com/@lexiemesko/video/7679983128546479374",
