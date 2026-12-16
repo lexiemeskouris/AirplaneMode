@@ -5258,7 +5258,7 @@ export const itineraries: Itinerary[] = [
         activities: [
           {
             description:
-              "Hanbok rental, optional, about ₩20,000 (about $15) for two hours. Wearing traditional dress gets you into the palace free.",
+              "Hanbok rental, optional. Wearing traditional dress gets you into the palace free.",
           },
           {
             time: "09:00",
@@ -5294,7 +5294,7 @@ export const itineraries: Itinerary[] = [
           {
             time: "18:30",
             description:
-              "Cable car up to N Seoul Tower for the observatory, about ₩15,000 (about $12) return for the cable car and ₩26,000 (about $20) for the observatory. Sunset is at 19:54, so head up around 18:30.",
+              "Cable car up to N Seoul Tower for the observatory. Sunset is at 19:54, so head up around 18:30.",
             places: [{ name: "N Seoul Tower" }],
           },
           { description: "Pick up pastries or sandwiches for tomorrow." },
@@ -5307,11 +5307,11 @@ export const itineraries: Itinerary[] = [
           {
             time: "07:00",
             description:
-              "Full day DMZ tour until 15:00, with the optional suspension bridge, the longest in the world. About $70 with the bridge. Meeting point is Myeongdong station, exit 5.",
+              "Full day DMZ tour until 15:00, with the optional suspension bridge, the longest in the world. Meeting point is Myeongdong station, exit 5.",
             places: [{ name: "DMZ", near: "South Korea" }],
           },
           { description: "Afternoon nap." },
-          { time: "19:00", description: "Street food tour, until 21:00. About $80." },
+          { time: "19:00", description: "Street food tour, until 21:00." },
         ],
       },
       {
@@ -5386,7 +5386,7 @@ export const itineraries: Itinerary[] = [
           {
             time: "18:30",
             description:
-              "Baseball at Jamsil, about ₩20,000 (about $15) for an outfield seat. Apparently sick fried chicken and all round good vibes.",
+              "Baseball at Jamsil. Apparently sick fried chicken and all round good vibes.",
             places: [{ name: "Jamsil Baseball Stadium", near: "Seoul, South Korea" }],
           },
         ],
