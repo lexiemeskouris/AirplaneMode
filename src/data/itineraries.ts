@@ -5207,7 +5207,7 @@ export const itineraries: Itinerary[] = [
           {
             time: "11:00",
             description:
-              "Personal colour, skeletal and body type analysis at Mood Collect in Gangnam, until 13:50. Book the Gangnam branch and the Personal Color + Skeletal Analysis package. ₩300,000 per person, including interpretation, 1 hour 50 minutes.",
+              "Personal colour, skeletal and body type analysis at Mood Collect in Gangnam, until 13:50. Book the Gangnam branch and the Personal Color + Skeletal Analysis package. ₩300,000 (about $230) per person, including interpretation, 1 hour 50 minutes.",
             places: [
               { name: "Mood Collect", url: "https://moodcollect.setmore.com/" },
               {
@@ -5219,7 +5219,7 @@ export const itineraries: Itinerary[] = [
           {
             time: "14:30",
             description:
-              "EVE AI skin analysis and an Aqua Peel facial at Shinebeam Clinic Gangnam, until 16:30. Book by WhatsApp or Instagram DM and ask for both by name. They speak English, and prices change with their promotions.",
+              "EVE AI skin analysis and an Aqua Peel facial at Shinebeam Clinic Gangnam, until 16:30. Book by WhatsApp or Instagram DM and ask for both by name. They speak English. I paid about ₩89,000 (about $70) for both, and prices change with their promotions.",
             places: [
               { name: "Shinebeam Clinic Gangnam", url: "https://gangnam.shinebeam.co.kr/en" },
               { name: "Shinebeam WhatsApp booking", url: "https://linktr.ee/shinebeamgangnamen" },
@@ -5258,7 +5258,7 @@ export const itineraries: Itinerary[] = [
         activities: [
           {
             description:
-              "Hanbok rental, optional. Wearing traditional dress gets you into the palace free.",
+              "Hanbok rental, optional, about ₩20,000 (about $15) for two hours. Wearing traditional dress gets you into the palace free.",
           },
           {
             time: "09:00",
@@ -5294,7 +5294,7 @@ export const itineraries: Itinerary[] = [
           {
             time: "18:30",
             description:
-              "Cable car up to N Seoul Tower for the observatory. Sunset is at 19:54, so head up around 18:30.",
+              "Cable car up to N Seoul Tower for the observatory, about ₩15,000 (about $12) return for the cable car and ₩26,000 (about $20) for the observatory. Sunset is at 19:54, so head up around 18:30.",
             places: [{ name: "N Seoul Tower" }],
           },
           { description: "Pick up pastries or sandwiches for tomorrow." },
@@ -5307,11 +5307,11 @@ export const itineraries: Itinerary[] = [
           {
             time: "07:00",
             description:
-              "Full day DMZ tour until 15:00, with the optional suspension bridge, the longest in the world. Meeting point is Myeongdong station, exit 5.",
+              "Full day DMZ tour until 15:00, with the optional suspension bridge, the longest in the world. About $70 with the bridge. Meeting point is Myeongdong station, exit 5.",
             places: [{ name: "DMZ", near: "South Korea" }],
           },
           { description: "Afternoon nap." },
-          { time: "19:00", description: "Street food tour, until 21:00." },
+          { time: "19:00", description: "Street food tour, until 21:00. About $80." },
         ],
       },
       {
@@ -5354,7 +5354,7 @@ export const itineraries: Itinerary[] = [
           },
           {
             description:
-              "Custom foundation at Amore Seongsu, matched to your shade. They also do custom lip colour. Slots open daily at midnight Korean time, up to 14 days ahead. Seongsu is closed for relocation until late January 2027, so book Amore Yongsan until then: HERA Silky Stay Custom Foundation ₩70,000, Reflection Skin Glow Foundation ₩72,000, Custom Black Cushion ₩52,000, Sensual Custom Lip ₩45,000. The custom skincare essence has been discontinued, and the closest thing is LANEIGE Bespoke Cream Skin in Myeongdong.",
+              "Custom foundation at Amore Seongsu, matched to your shade. I paid about ₩70,000 (about $55). They also do custom lip colour. Slots open daily at midnight Korean time, up to 14 days ahead. Seongsu is closed for relocation until late January 2027, so book Amore Yongsan until then: HERA Silky Stay Custom Foundation ₩70,000, Reflection Skin Glow Foundation ₩72,000, Custom Black Cushion ₩52,000, Sensual Custom Lip ₩45,000. The custom skincare essence has been discontinued, and the closest thing is LANEIGE Bespoke Cream Skin in Myeongdong.",
             places: [
               { name: "Amore Seongsu", near: "Seoul, South Korea" },
               {
@@ -5386,7 +5386,7 @@ export const itineraries: Itinerary[] = [
           {
             time: "18:30",
             description:
-              "Baseball at Jamsil. Apparently sick fried chicken and all round good vibes.",
+              "Baseball at Jamsil, about ₩20,000 (about $15) for an outfield seat. Apparently sick fried chicken and all round good vibes.",
             places: [{ name: "Jamsil Baseball Stadium", near: "Seoul, South Korea" }],
           },
         ],
