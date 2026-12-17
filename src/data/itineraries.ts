@@ -104,6 +104,11 @@ export type Itinerary = {
    * the intro without the plan. Kept out of the spin wheel and the free count.
    */
   comingSoon?: boolean;
+  /**
+   * With comingSoon: the trip hasn't happened yet, but the plan is written,
+   * so the day-by-day shows under a "not been yet" note.
+   */
+  showPlan?: boolean;
   /** A short intro shown for both free and gated itineraries. */
   teaser: string;
   /**
@@ -7167,6 +7172,7 @@ export const itineraries: Itinerary[] = [
     cover: oman,
     gated: false,
     comingSoon: true,
+    showPlan: true,
     teaser: "A road trip with four of us in one car.",
     tags: ["#Wadis", "#Dunes", "#Muscat"],
     highlights: ["Wadis", "Desert camp", "Mountains", "Muscat"],
@@ -7364,18 +7370,46 @@ export const itineraries: Itinerary[] = [
             places: [{ name: "Sultan Qaboos Grand Mosque", near: "Muscat, Oman" }],
           },
           {
-            time: "12:00",
+            time: "11:30",
+            description: "Tour of the Royal Opera House Muscat. Tickets from the box office.",
+            places: [{ name: "Royal Opera House Muscat", near: "Muscat, Oman" }],
+          },
+          {
+            time: "12:30",
             description: "Lunch at Mani's Café, Qurum.",
             places: [{ name: "Mani's Café", near: "Muscat, Oman" }],
           },
           {
-            time: "13:30",
+            time: "14:00",
             description: "Qurum beach.",
             places: [{ name: "Qurum Beach", near: "Muscat, Oman" }],
           },
           {
             time: "17:45",
             description: "Return the 4x4 at Muscat airport.",
+          },
+        ],
+      },
+    ],
+    extras: [
+      {
+        title: "What didn't fit",
+        note: "Recommendations passed on to me that I couldn't fit into six days, and what it would take to add them.",
+        places: [
+          {
+            name: "Ras al Jinz Turtle Reserve",
+            near: "Ras al Jinz, Oman",
+            note: "Sea turtles nesting on the beach, seen on guided night and dawn watches. It's about an hour past Sur and roughly 2.5 hours from the desert camp at Bidiyah, so it means swapping the desert night for a night at Ras al Jinz or Sur. Book the watch ahead",
+          },
+          {
+            name: "Wadi Dawkah",
+            near: "Salalah, Oman",
+            note: "The frankincense trees, part of the UNESCO Land of Frankincense. It's outside Salalah, about 1,000 km south of Muscat: a flight of under two hours or a full day's drive, so it needs its own few days",
+          },
+          {
+            name: "Dhofar mountains",
+            near: "Salalah, Oman",
+            note: "The mountains towards the Yemen border, also reached from Salalah. They only turn green in the khareef monsoon, roughly June to September, and are dry the rest of the year",
           },
         ],
       },

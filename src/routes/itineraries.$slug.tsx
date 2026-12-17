@@ -58,10 +58,11 @@ function ItineraryDetail() {
   const more = itineraries.filter((i) => i.slug !== it.slug).slice(0, 3);
   const targets = itineraryTargets(it);
   useJumpOnArrival(it.slug);
-  const showDays = !it.comingSoon && (it.days?.length ?? 0) > 0;
+  const planHidden = it.comingSoon && !it.showPlan;
+  const showDays = !planHidden && (it.days?.length ?? 0) > 0;
   const placed = placePhotos(
     photosFor(it.slug),
-    it.comingSoon ? [] : (it.days ?? []).map((d) => ({ title: d.title, activities: d.activities })),
+    planHidden ? [] : (it.days ?? []).map((d) => ({ title: d.title, activities: d.activities })),
   );
   const tours = placeDeals(
     dealsFor("itinerary", it.slug),
@@ -178,7 +179,17 @@ function ItineraryDetail() {
         </nav>
       )}
 
-      {it.comingSoon && (
+      {it.comingSoon && it.showPlan && (
+        <section className="mt-8 rounded-2xl bg-foreground px-6 py-5 text-background">
+          <h2 className="font-display text-xl font-extrabold tracking-tight">Coming soon</h2>
+          <p className="mt-1 leading-relaxed text-background/70">
+            I haven't done this trip yet. This is the plan, and photos and how it actually went
+            come after.
+          </p>
+        </section>
+      )}
+
+      {planHidden && (
         <section className="mt-12 rounded-[2rem] bg-foreground p-8 text-center text-background md:p-12">
           <h2 className="font-display text-4xl font-extrabold tracking-tight">Coming soon</h2>
           <p className="mx-auto mt-4 max-w-md leading-relaxed text-background/70">
@@ -187,7 +198,7 @@ function ItineraryDetail() {
         </section>
       )}
 
-      {!it.comingSoon && it.days && it.days.length > 0 && (
+      {showDays && it.days && (
         <section className="mt-8">
           <h2 className="font-display text-2xl font-extrabold tracking-tight text-foreground">
             {it.gated ? "A free sample day" : "The plan, day by day"}
