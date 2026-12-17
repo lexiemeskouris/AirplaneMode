@@ -26,6 +26,7 @@ const tripCard = (slug: string, title: string): Card => ({
 /** Out of London, there and back in a day. */
 const dayTrips = (): Card[] => [
   guideCard("cambridge"),
+  guideCard("oxford"),
   guideCard("whitstable"),
   guideCard("cotswolds"),
   {

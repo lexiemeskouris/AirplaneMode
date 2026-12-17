@@ -14,6 +14,7 @@ import cambridge from "@/assets/cambridge.jpg";
 import cotswolds from "@/assets/cotswolds.jpg";
 import whitstable from "@/assets/whitstable.jpg";
 import winchester from "@/assets/winchester.jpg";
+import oxford from "@/assets/oxford.jpg";
 
 /**
  * A city I have opinions about but no itinerary for. Same links and the same
@@ -1192,6 +1193,73 @@ export const guides: Guide[] = [
             places: [{ name: "Five Boroughs Pizza", near: "Jewry Street, Winchester, England" }],
           },
           { description: "Train back to London." },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "oxford",
+    parent: "united-kingdom",
+    title: "Oxford",
+    destination: "Oxford",
+    country: "England",
+    cover: oxford,
+    coords: { lat: 51.752, lon: -1.2577 },
+    label: "DAY TRIP",
+    summary: "The Christmas market, lunch on Little Clarendon Street, the Bear Inn, the colleges and Einstein's blackboard.",
+    teaser: "Colleges, markets and old pubs, about an hour and a half from Marylebone.",
+    tags: ["Day trip", "Christmas market", "Colleges"],
+    sections: [
+      {
+        title: "A day in Oxford",
+        activities: [
+          {
+            time: "10:06",
+            description: "Train from London Marylebone to Oxford.",
+            places: [
+              { name: "London Marylebone", near: "London, England" },
+              { name: "Oxford", near: "England" },
+            ],
+          },
+          {
+            description: "Broad Street Christmas Market, then up St Giles' to Little Clarendon Street.",
+            places: [
+              { name: "Broad Street", near: "Oxford, England" },
+              { name: "St Giles'", near: "Oxford, England" },
+              { name: "Little Clarendon Street", near: "Oxford, England" },
+            ],
+          },
+          {
+            time: "12:30",
+            description: "Lunch at Pierre Victoire.",
+            places: [{ name: "Pierre Victoire", near: "Little Clarendon Street, Oxford, England" }],
+          },
+          {
+            description: "Oxford Covered Market.",
+            places: [{ name: "Oxford Covered Market", near: "Oxford, England" }],
+          },
+          {
+            description: "Drinks at The Bear Inn.",
+            places: [{ name: "The Bear Inn", near: "Oxford, England" }],
+          },
+          {
+            description: "St Mary's Passage, the Radcliffe Camera, the Old Bodleian courtyard and the Bridge of Sighs.",
+            places: [
+              { name: "St Mary's Passage", near: "Oxford, England" },
+              { name: "Radcliffe Camera", near: "Oxford, England" },
+              { name: "Bodleian Library", near: "Oxford, England" },
+              { name: "Bridge of Sighs", near: "Oxford, England" },
+            ],
+          },
+          {
+            description: "New College chapel and the Harry Potter filming spots.",
+            places: [{ name: "New College", near: "Oxford, England" }],
+          },
+          {
+            description: "Einstein's blackboard at the History of Science Museum.",
+            places: [{ name: "History of Science Museum", near: "Oxford, England" }],
+          },
+          { time: "16:19", description: "Train back to London Marylebone." },
         ],
       },
     ],

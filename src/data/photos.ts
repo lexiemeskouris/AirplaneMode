@@ -596,6 +596,8 @@ const CAPTIONS: Record<string, string> = {
   "united-kingdom/01.jpg": "Walking the shingle under the Seven Sisters.",
   "united-kingdom/02.jpg": "The Radcliffe Camera in Oxford.",
   "united-kingdom/03-w.jpg": "Outside the Bodleian in Oxford.",
+  "oxford/01.jpg": "The Radcliffe Camera.",
+  "oxford/02-w.jpg": "Outside the Bodleian.",
 
   // Cardiff.
   "cardiff/01.jpg": "Castle Arcade, under the glass roof.",
