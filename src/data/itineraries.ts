@@ -7201,22 +7201,19 @@ export const itineraries: Itinerary[] = [
             description: "Pick up the 4x4 at Muscat airport and get cash (Omani rials) before the drive.",
           },
           {
-            time: "09:00",
+            time: "09:30",
             description: "Bimmah Sinkhole.",
             places: [{ name: "Bimmah Sinkhole", near: "Oman" }],
           },
           {
-            time: "10:00",
+            time: "10:15",
             description: "Wadi Shab: boat across (cash), then hike in and swim to the keyhole cave.",
             places: [{ name: "Wadi Shab", near: "Oman" }],
           },
           {
-            time: "13:30",
-            description: "Lunch at Tiwi Restaurant on Tiwi beach or Vaidyans Fish & Grill in Sur.",
-            places: [
-              { name: "Tiwi Restaurant", near: "Tiwi, Oman" },
-              { name: "Vaidyans Fish & Grill", near: "Sur, Oman" },
-            ],
+            time: "14:00",
+            description: "Lunch at Tiwi Restaurant, Tiwi.",
+            places: [{ name: "Tiwi Restaurant", near: "Tiwi, Oman" }],
           },
           {
             time: "16:45",
@@ -7224,7 +7221,7 @@ export const itineraries: Itinerary[] = [
             places: [{ name: "Infinity Camp", near: "Bidiyah, Oman" }],
           },
           {
-            time: "17:15",
+            time: "17:30",
             description: "Sunset on the dunes.",
           },
           {
@@ -7238,31 +7235,31 @@ export const itineraries: Itinerary[] = [
         title: "Wadi Bani Khalid to Misfat Al Abriyeen",
         activities: [
           {
-            time: "07:30",
+            time: "07:00",
             description: "Breakfast at camp, then drive out of the desert.",
           },
           {
-            time: "08:30",
+            time: "09:30",
             description: "Wadi Bani Khalid and Muqal cave.",
             places: [{ name: "Wadi Bani Khalid", near: "Oman" }],
           },
           {
-            time: "13:15",
-            description: "Lunch at Bin Ateeq, Nizwa.",
-            places: [{ name: "Bin Ateeq", near: "Nizwa, Oman" }],
+            time: "14:30",
+            description: "Lunch at Turath Al Mandi, Nizwa Souk.",
+            places: [{ name: "Turath Al Mandi Restaurant", near: "Nizwa, Oman" }],
           },
           {
-            time: "15:00",
+            time: "16:15",
             description: "Optional: Bait Al Safah museum in Al Hamra.",
             places: [{ name: "Bait Al Safah", near: "Al Hamra, Oman" }],
           },
           {
-            time: "16:00",
+            time: "17:00",
             description: "Check in at Al Misfah Hospitality Inn.",
             places: [{ name: "Al Misfah Hospitality Inn", near: "Misfat Al Abriyeen, Oman" }],
           },
           {
-            time: "16:15",
+            time: "17:15",
             description: "Walk the village, terraces and falaj until sunset.",
             places: [{ name: "Misfat Al Abriyeen", near: "Oman" }],
           },
@@ -7281,22 +7278,22 @@ export const itineraries: Itinerary[] = [
             description: "Breakfast at the inn, then drive up Jebel Shams.",
           },
           {
-            time: "08:45",
+            time: "09:00",
             description: "The Balcony Walk (W6), starting from Al Khitaym Guest House.",
             places: [{ name: "Balcony Walk W6", near: "Jebel Shams, Oman" }],
           },
           {
-            time: "12:45",
+            time: "13:00",
             description: "Lunch at Jebel Shams Resort.",
             places: [{ name: "Jebel Shams Resort", near: "Jebel Shams, Oman" }],
           },
           {
-            time: "14:00",
+            time: "14:15",
             description: "Check in at Al Khitaym Guest House.",
             places: [{ name: "Al Khitaym Guest House", near: "Jebel Shams, Oman" }],
           },
           {
-            time: "17:15",
+            time: "17:30",
             description: "Sunset on the canyon rim outside the guesthouse.",
           },
           {
@@ -7310,7 +7307,7 @@ export const itineraries: Itinerary[] = [
         title: "Nizwa to Muscat",
         activities: [
           {
-            time: "06:45",
+            time: "07:00",
             description: "Nizwa Friday goat market.",
             places: [{ name: "Nizwa Goat Market", near: "Nizwa, Oman" }],
           },
@@ -7331,8 +7328,8 @@ export const itineraries: Itinerary[] = [
           },
           {
             time: "12:00",
-            description: "Lunch at Al Aqr Traditional Restaurant.",
-            places: [{ name: "Al Aqr Traditional Restaurant", near: "Nizwa, Oman" }],
+            description: "Lunch at Kattarah, by Nizwa Souk.",
+            places: [{ name: "Kattarah Restaurant", near: "Nizwa, Oman" }],
           },
           {
             time: "15:30",
