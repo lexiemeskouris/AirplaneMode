@@ -59,6 +59,8 @@ function ItineraryDetail() {
   const targets = itineraryTargets(it);
   useJumpOnArrival(it.slug);
   const planHidden = it.comingSoon && !it.showPlan;
+  // The lists under the plan stay back with it until the page opens.
+  const extras = planHidden ? [] : (it.extras ?? []);
   const showDays = !planHidden && (it.days?.length ?? 0) > 0;
   const placed = placePhotos(
     photosFor(it.slug),
@@ -153,7 +155,7 @@ function ItineraryDetail() {
 
 
       {/* Straight to a day, or to one of the lists under the plan. */}
-      {(showDays ? it.days!.length : 0) + (it.extras?.length ?? 0) > 1 && (
+      {(showDays ? it.days!.length : 0) + extras.length > 1 && (
         <nav aria-label="Jump to" className="mt-6 flex flex-wrap gap-2">
           {showDays &&
             it.days!.map((d, di) => (
@@ -166,7 +168,7 @@ function ItineraryDetail() {
                 {d.day}
               </JumpLink>
             ))}
-          {(it.extras ?? []).map((g) => (
+          {extras.map((g) => (
             <JumpLink
               key={g.title}
               to={groupId(g.title)}
@@ -241,9 +243,9 @@ function ItineraryDetail() {
         {...(placed.rest.length < photosFor(it.slug).length ? { title: "More from the camera roll" } : {})}
       />
 
-      {it.extras && it.extras.length > 0 && (
+      {extras.length > 0 && (
         <div className="mt-10 space-y-6">
-          {it.extras.map((group) => (
+          {extras.map((group) => (
             <section key={group.title} id={groupId(group.title)} className="scroll-mt-24">
               <h2 className="font-display text-2xl font-extrabold tracking-tight text-foreground">
                 {group.title}

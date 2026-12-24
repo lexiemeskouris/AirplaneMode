@@ -26,6 +26,7 @@ import galapagos from "@/assets/galapagos.jpg";
 import japan from "@/assets/japan.jpg";
 import mexicoCity from "@/assets/mexico-city.jpg";
 import madeira from "@/assets/madeira.jpg";
+import azores from "@/assets/azores.jpg";
 import helsinki from "@/assets/helsinki.jpg";
 import tallinn from "@/assets/tallinn.jpg";
 import egypt from "@/assets/egypt.jpg";
@@ -4296,6 +4297,250 @@ export const itineraries: Itinerary[] = [
             description: "Dinner at Akua.",
             places: [{ name: "Akua", near: "Funchal, Madeira" }],
           },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "azores",
+    title: "Seven Days in the Azores",
+    destination: "São Miguel, Azores",
+    country: "Portugal",
+    coords: { lat: 37.7804, lon: -25.497 },
+    duration: "7 days",
+    summary:
+      "Crater lakes, hot springs, a tea plantation and a boat around an islet, driving across São Miguel.",
+    cover: azores,
+    gated: false,
+    comingSoon: true,
+    teaser: "All on São Miguel, with a rental car.",
+    route: [
+      { stop: "Ribeira Grande", nights: 2, stayed: { name: "Airbnb" }, via: "Overnight flight from Newark to Ponta Delgada, then a rental car" },
+      { stop: "Povoação", nights: 4, stayed: { name: "Hotel do Mar" }, via: "Drive, by way of Sete Cidades", note: "The base for Furnas and Vila Franca do Campo" },
+      { stop: "Ponta Delgada", nights: 1, stayed: { name: "Hotel Ponta Delgada" }, via: "Drive from Povoação" },
+    ],
+    tags: ["#SeteCidades", "#Furnas", "#HotSprings"],
+    highlights: ["Crater lakes", "Hot springs", "Hikes", "Tea plantation", "Furnas"],
+    notes: [
+      "The clay in the natural pools stains swimsuits for good, so don't bring one you love.",
+      "Bring swimsuits, towels, chairs, water and snorkelling gear everywhere you go.",
+    ],
+    days: [
+      {
+        day: "Day One",
+        title: "Ponta Delgada to Ribeira Grande",
+        activities: [
+          { time: "08:40", description: "Land in Ponta Delgada." },
+          { time: "10:00", description: "Pick up the rental car at the airport." },
+          {
+            description: "Walk around the Jardim Botânico António Borges.",
+            places: [{ name: "Jardim Botânico António Borges", near: "Ponta Delgada, Azores" }],
+          },
+          {
+            description: "Breakfast at Jardim Natural Food & Coffee, inside the garden.",
+            places: [{ name: "Jardim Natural Food & Coffee", near: "Ponta Delgada, Azores" }],
+          },
+          {
+            description: "Drive to Ribeira Grande and go to the beach.",
+            places: [{ name: "Ribeira Grande", near: "São Miguel, Azores" }],
+          },
+          { time: "14:00", description: "Check into the Airbnb." },
+          { description: "Buy snacks and pack food and towels for the Sete Cidades day." },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Lagoa do Fogo and Chá Gorreana",
+        activities: [
+          {
+            description:
+              "Drive to Caldeira Velha and park there for Lagoa do Fogo. Get there before 09:00, when the shuttles start.",
+            places: [
+              { name: "Caldeira Velha", near: "Ribeira Grande, Azores" },
+              { name: "Lagoa do Fogo", near: "São Miguel, Azores" },
+            ],
+          },
+          { description: "Hike out and back to see the crater lake. Moderate, 3.9 miles at most." },
+          { description: "Finish with a dip in the hot springs at Caldeira Velha." },
+          {
+            description: "Tour and tasting at the Chá Gorreana tea plantation.",
+            places: [{ name: "Chá Gorreana", near: "São Miguel, Azores" }],
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "Sete Cidades and the West Coast",
+        activities: [
+          { time: "09:00", description: "Pack the car and lunches, and check out." },
+          {
+            description: "Miradouro da Vista do Rei, for the Blue Lake and the Green Lake.",
+            places: [{ name: "Miradouro da Vista do Rei", near: "Sete Cidades, Azores" }],
+          },
+          {
+            time: "10:20",
+            description: "Pick up a kayak in Sete Cidades and explore the lagoons.",
+            places: [{ name: "Sete Cidades", near: "São Miguel, Azores" }],
+          },
+          { description: "Hike around the rim." },
+          {
+            description: "Swim in the thermal ocean pool at Ponta da Ferraria.",
+            places: [{ name: "Ponta da Ferraria", near: "São Miguel, Azores" }],
+          },
+          {
+            description: "The natural pools at Caneiros and Mosteiros.",
+            places: [
+              { name: "Caneiros", near: "Mosteiros, São Miguel, Azores" },
+              { name: "Mosteiros", near: "São Miguel, Azores" },
+            ],
+          },
+          {
+            description: "Drive to Povoação and check in at Hotel do Mar.",
+            places: [{ name: "Hotel do Mar", near: "Povoação, Azores" }],
+          },
+          { description: "Dinner in Furnas.", places: [{ name: "Furnas", near: "São Miguel, Azores" }] },
+        ],
+      },
+      {
+        day: "Day Four",
+        title: "A Hike or the Beach, Then Hot Springs",
+        activities: [
+          { description: "A hike, the beach, or both, depending on how you feel." },
+          {
+            time: "20:00",
+            description: "Poça da Dona Beija hot springs, until 21:30.",
+            places: [{ name: "Poça da Dona Beija", near: "Furnas, Azores" }],
+          },
+        ],
+      },
+      {
+        day: "Day Five",
+        title: "Furnas",
+        activities: [
+          {
+            time: "10:30",
+            description:
+              "Parque Terra Nostra, for the garden and the thermal pool. Tickets are day passes with no time slot, so go when it opens.",
+            places: [{ name: "Parque Terra Nostra", near: "Furnas, Azores" }],
+          },
+          {
+            description: "Walk around Furnas village and eat cozido das Furnas.",
+            places: [{ name: "Furnas", near: "São Miguel, Azores" }],
+          },
+          {
+            description: "See the Caldeiras das Furnas.",
+            places: [{ name: "Caldeiras das Furnas", near: "Furnas, Azores" }],
+          },
+        ],
+      },
+      {
+        day: "Day Six",
+        title: "Vila Franca do Campo",
+        activities: [
+          {
+            description: "Breakfast at Queijadas do Morgado, for the queijadas de Vila Franca do Campo.",
+            places: [{ name: "Queijadas do Morgado", near: "Vila Franca do Campo, Azores" }],
+          },
+          {
+            time: "13:30",
+            description: "Boat around the Ilhéu de Vila Franca do Campo.",
+            places: [
+              {
+                name: "Ilhéu de Vila Franca do Campo",
+                near: "São Miguel, Azores",
+                note: "Swimming was banned in 2025, so check before you go. Kayaking is another way to see it",
+              },
+            ],
+          },
+          {
+            description: "Late lunch or dinner at Estrela do Mar, for the seafood.",
+            places: [{ name: "Estrela do Mar", near: "Vila Franca do Campo, Azores" }],
+          },
+          {
+            description: "End the day with a drink at Bar Caloura.",
+            places: [{ name: "Bar Caloura", near: "São Miguel, Azores" }],
+          },
+        ],
+      },
+      {
+        day: "Day Seven",
+        title: "Ponta Delgada",
+        activities: [
+          { time: "11:00", description: "Check out of Hotel do Mar and drive to Ponta Delgada." },
+          {
+            description: "See the city: Portas da Cidade, the promenade and Museu Carlos Machado.",
+            places: [
+              { name: "Portas da Cidade", near: "Ponta Delgada, Azores" },
+              { name: "Museu Carlos Machado", near: "Ponta Delgada, Azores" },
+            ],
+          },
+          {
+            description: "Visit the pineapple plantation, Ananases A Arruda.",
+            places: [{ name: "Ananases A Arruda", near: "Ponta Delgada, Azores" }],
+          },
+          {
+            time: "15:00",
+            description: "Check in at Hotel Ponta Delgada.",
+            places: [{ name: "Hotel Ponta Delgada", near: "Ponta Delgada, Azores" }],
+          },
+          { time: "19:00", description: "Return the rental car." },
+          {
+            description:
+              "Last dinner at A Tasca, which is small, so call to reserve. Or Taberna Na Boavista, which doesn't take reservations but has a beautiful outdoor area to wait in.",
+            places: [
+              { name: "A Tasca", near: "Ponta Delgada, Azores" },
+              { name: "Taberna Na Boavista", near: "Ponta Delgada, Azores" },
+            ],
+          },
+        ],
+      },
+    ],
+    extras: [
+      {
+        title: "More places to eat",
+        places: [
+          { name: "Restaurante Terra Nostra", near: "Furnas, Azores", note: "Cozido das Furnas, somewhere nicer" },
+          { name: "Tukátulá Beach Bar", near: "Ribeira Grande, Azores", note: "On Santa Bárbara beach" },
+          { name: "O Silva", near: "Ribeira Grande, Azores" },
+          { name: "Padaria Flora", near: "São Miguel, Azores", note: "Local bakery" },
+        ],
+      },
+      {
+        title: "More hikes on São Miguel",
+        places: [
+          { name: "Sanguinho to Faial da Terra", near: "São Miguel, Azores", note: "Ends at a waterfall and a cute village" },
+          { name: "Miradouro da Boca do Inferno", near: "Sete Cidades, Azores", note: "Overlooks the crater lakes" },
+          { name: "Mata do Canário", near: "Sete Cidades, Azores", note: "Along the rim of a volcanic crater" },
+          { name: "Sete Cidades caldera", near: "Sete Cidades, Azores", note: "Three hours. You can also do it by e-bike" },
+          { name: "Pico da Vara", near: "São Miguel, Azores", note: "The big one" },
+          { name: "Parque Natural da Ribeira dos Caldeirões", near: "Nordeste, Azores" },
+        ],
+      },
+      {
+        title: "More beaches, waterfalls and views on São Miguel",
+        places: [
+          { name: "Santa Bárbara beach", near: "Ribeira Grande, Azores", note: "Black sand, good for sunset" },
+          { name: "Praia de Água d'Alto", near: "São Miguel, Azores" },
+          { name: "Salto do Cabrito", near: "Ribeira Grande, Azores", note: "Waterfall" },
+          { name: "Miradouro do Pico da Barrosa", near: "São Miguel, Azores" },
+          { name: "Casa dos Barcos", near: "Lagoa das Furnas, Azores" },
+          { name: "Nordeste", near: "São Miguel, Azores", note: "For the drive" },
+        ],
+      },
+      {
+        title: "On the other islands",
+        note: "Ideas for a longer trip, since this one stays on São Miguel.",
+        places: [
+          { name: "Mount Pico", near: "Pico, Azores", note: "Portugal's highest peak. Three to four hours up, with proper hiking gear" },
+          { name: "Cara do Índio", near: "Corvo, Azores", note: "Hike through wildflower fields and green craters" },
+          { name: "Flores", near: "Azores, Portugal" },
+          { name: "Mistérios Negros", near: "Terceira, Azores", note: "Hike" },
+          { name: "Passagem das Bestas", near: "Terceira, Azores", note: "Hike" },
+          { name: "Biscoitos natural pools", near: "Terceira, Azores", note: "Swim" },
+          { name: "Algar do Carvão", near: "Terceira, Azores" },
+          { name: "Furnas do Enxofre", near: "Terceira, Azores" },
+          { name: "Angra do Heroísmo", near: "Terceira, Azores", note: "UNESCO-listed streets" },
+          { name: "Museu de Angra do Heroísmo", near: "Terceira, Azores" },
         ],
       },
     ],

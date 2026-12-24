@@ -61,11 +61,12 @@ export const placeId = (prefix: string, pi: number) => `${prefix}-p${pi + 1}`;
 
 export function itineraryTargets(it: Itinerary): Target[] {
   const t: Target[] = [];
-  if (!it.comingSoon || it.showPlan)
-    (it.days ?? []).forEach((d, di) => {
-      t.push({ id: dayId(di), text: `${d.title} ${d.activities.map(activityText).join(" ")}`, specific: false, title: d.title });
-      d.activities.forEach((a, ai) => t.push({ id: activityId(dayId(di), ai), text: activityText(a), specific: true, title: names(a.places) }));
-    });
+  // Nothing to jump to while the plan and its lists are held back.
+  if (it.comingSoon && !it.showPlan) return t;
+  (it.days ?? []).forEach((d, di) => {
+    t.push({ id: dayId(di), text: `${d.title} ${d.activities.map(activityText).join(" ")}`, specific: false, title: d.title });
+    d.activities.forEach((a, ai) => t.push({ id: activityId(dayId(di), ai), text: activityText(a), specific: true, title: names(a.places) }));
+  });
   (it.extras ?? []).forEach((g) => {
     const gid = groupId(g.title);
     t.push({
