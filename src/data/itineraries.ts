@@ -3630,6 +3630,12 @@ export const itineraries: Itinerary[] = [
     country: "Japan",
     coords: { lat: 35.6762, lon: 139.6503 },
     duration: "12 days",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/photo/7721744415458446606",
+        label: "The truffle ramen in Tokyo on TikTok",
+      },
+    ],
     summary: "Tokyo, Kyoto and Osaka, organised almost entirely around what and where to eat next.",
     cover: japan,
     gated: false,
@@ -9024,6 +9030,10 @@ export const itineraries: Itinerary[] = [
       {
         url: "https://www.tiktok.com/@lexiemesko/video/7716277347845950733",
         label: "Birthday dinner at Da Clà on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7719304064588188942",
+        label: "The Christmas markets weekend on TikTok",
       },
     ],
     summary:

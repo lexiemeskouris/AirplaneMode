@@ -751,6 +751,18 @@ export const guides: Guide[] = [
     title: "London",
     tiktok: [
       {
+        url: "https://www.tiktok.com/@lexiemesko/video/7720479545022860558",
+        label: "A Christmas lights walk on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7721766059493051661",
+        label: "A Christmas food tour on TikTok",
+      },
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7720289843527421198",
+        label: "The Box, New York vs London on TikTok",
+      },
+      {
         url: "https://www.tiktok.com/@lexiemesko/video/7696848555817979150",
         label: "A fall day in north-west London on TikTok",
       },
@@ -1201,6 +1213,12 @@ export const guides: Guide[] = [
     slug: "oxford",
     parent: "united-kingdom",
     title: "Oxford",
+    tiktok: [
+      {
+        url: "https://www.tiktok.com/@lexiemesko/video/7720637790328818957",
+        label: "The Oxford day trip on TikTok",
+      },
+    ],
     destination: "Oxford",
     country: "England",
     cover: oxford,
@@ -1775,6 +1793,12 @@ export const guides: Guide[] = [
       },
       {
         title: "Nights out and odd things",
+        tiktok: [
+          {
+            url: "https://www.tiktok.com/@lexiemesko/video/7720289843527421198",
+            label: "The Box, New York vs London on TikTok",
+          },
+        ],
         places: [
           { name: "Django", near: "New York, NY" },
           { name: "The Slipper Room", near: "New York, NY" },
