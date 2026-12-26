@@ -7462,12 +7462,12 @@ export const itineraries: Itinerary[] = [
             places: [{ name: "Wadi Shab", near: "Oman" }],
           },
           {
-            time: "14:00",
+            time: "13:30",
             description: "Lunch at Tiwi Restaurant, Tiwi.",
             places: [{ name: "Tiwi Restaurant", near: "Tiwi, Oman" }],
           },
           {
-            time: "16:45",
+            time: "16:15",
             description: "Check in at the Infinity Camp office in Bidiyah, then drive into the dunes to camp.",
             places: [{ name: "Infinity Camp", near: "Bidiyah, Oman" }],
           },
