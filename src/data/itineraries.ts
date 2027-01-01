@@ -53,6 +53,7 @@ import peru from "@/assets/peru.jpg";
 import saudiArabia from "@/assets/saudi-arabia.jpg";
 import slovenia from "@/assets/slovenia.jpg";
 import romania from "@/assets/romania.jpg";
+import joshuaTree from "@/assets/joshua-tree.jpg";
 
 /** A named venue, with its map link if we have a real one. */
 export type Place = {
@@ -9151,6 +9152,198 @@ export const itineraries: Itinerary[] = [
               { name: "Marktplatz", near: "Düsseldorf, Germany" },
               { name: "Roncalli's Weihnachtspromenade", near: "Düsseldorf, Germany" },
             ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "joshua-tree",
+    title: "Six Days in Joshua Tree, Big Bear and LA",
+    destination: "Joshua Tree",
+    country: "United States",
+    coords: { lat: 34.0122, lon: -116.168 },
+    duration: "6 days",
+    summary:
+      "Three sunrises and two sunsets in Joshua Tree National Park, then Big Bear Lake, Los Angeles and Newport Beach.",
+    cover: joshuaTree,
+    gated: false,
+    teaser: "Four days in the desert and the mountains, then two in LA and Newport Beach.",
+    stayedIn: [{ name: "Airbnb", area: "Joshua Tree" }],
+    tags: ["#JoshuaTree", "#BigBear", "#LosAngeles", "#NewportBeach"],
+    highlights: [
+      "Sunrise",
+      "Hiking",
+      "Sunset",
+      "Pioneertown",
+      "Big Bear",
+      "Los Angeles",
+      "Newport Beach",
+    ],
+    days: [
+      {
+        day: "Day One",
+        title: "Arrive in Joshua Tree",
+        activities: [
+          {
+            time: "19:00",
+            description: "Arrive in Joshua Tree for sunset.",
+            places: [{ name: "Joshua Tree", near: "California" }],
+          },
+        ],
+      },
+      {
+        day: "Day Two",
+        title: "Arch Rock, Town and Keys View",
+        activities: [
+          {
+            time: "06:20",
+            description: "Sunrise at the Twin Tanks parking lot, where the Arch Rock Trail starts.",
+            places: [{ name: "Twin Tanks Parking Lot", near: "Joshua Tree National Park, California" }],
+          },
+          {
+            time: "06:40",
+            description: "Walk the Arch Rock Trail to Arch Rock and Heart Rock.",
+            places: [
+              { name: "Arch Rock", near: "Joshua Tree National Park, California" },
+              { name: "Heart Rock", near: "Joshua Tree National Park, California" },
+            ],
+          },
+          {
+            time: "12:20",
+            description: "The giant cowboy at The Station.",
+            places: [{ name: "The Station", near: "Joshua Tree, California" }],
+          },
+          {
+            time: "13:00",
+            description: "Lunch at Crossroads Cafe.",
+            places: [{ name: "Crossroads Cafe", near: "Joshua Tree, California" }],
+          },
+          {
+            time: "14:40",
+            description: "Coyote Corner.",
+            places: [{ name: "Coyote Corner", near: "Joshua Tree, California" }],
+          },
+          {
+            time: "15:00",
+            description: "The World Famous Crochet Museum.",
+            places: [{ name: "World Famous Crochet Museum", near: "Joshua Tree, California" }],
+          },
+          {
+            time: "18:45",
+            description: "Sunset at Keys View.",
+            places: [{ name: "Keys View", near: "Joshua Tree National Park, California" }],
+          },
+        ],
+      },
+      {
+        day: "Day Three",
+        title: "Desert Queen Mine, Pioneertown and Hidden Valley",
+        activities: [
+          {
+            time: "06:00",
+            description: "Sunrise along Desert Queen Mine Road.",
+            places: [{ name: "Desert Queen Mine Road", near: "Joshua Tree National Park, California" }],
+          },
+          {
+            time: "06:35",
+            description: "Walk the Desert Queen Mine Trail.",
+            places: [{ name: "Desert Queen Mine", near: "Joshua Tree National Park, California" }],
+          },
+          {
+            time: "08:25",
+            description: "Skull Rock.",
+            places: [{ name: "Skull Rock", near: "Joshua Tree National Park, California" }],
+          },
+          {
+            time: "10:00",
+            description: "Breakfast in Yucca Valley.",
+            places: [{ name: "Yucca Valley", near: "California" }],
+          },
+          {
+            time: "11:45",
+            description: "Mane Street in Pioneertown.",
+            places: [{ name: "Pioneertown Mane Street", near: "Pioneertown, California" }],
+          },
+          {
+            description: "Pappy & Harriet's.",
+            places: [{ name: "Pappy & Harriet's", near: "Pioneertown, California" }],
+          },
+          {
+            time: "18:00",
+            description: "Picnic from The Dez at Hidden Valley, staying for sunset.",
+            places: [
+              { name: "The Dez", near: "Joshua Tree, California" },
+              { name: "Hidden Valley Nature Trail", near: "Joshua Tree National Park, California" },
+            ],
+          },
+        ],
+      },
+      {
+        day: "Day Four",
+        title: "Barker Dam, Then Big Bear",
+        activities: [
+          {
+            time: "06:15",
+            description: "Sunrise on the Barker Dam Nature Trail.",
+            places: [{ name: "Barker Dam Nature Trail", near: "Joshua Tree National Park, California" }],
+          },
+          {
+            time: "12:30",
+            description: "Hike up the Bob Sled Trail at Snow Summit.",
+            places: [{ name: "Snow Summit", near: "Big Bear Lake, California" }],
+          },
+          {
+            time: "13:35",
+            description: "Ride the chairlift back down.",
+            places: [{ name: "Snow Summit Scenic Sky Chair", near: "Big Bear Lake, California" }],
+          },
+          {
+            time: "14:15",
+            description: "The dock on Big Bear Lake.",
+            places: [{ name: "Big Bear Lake", near: "California" }],
+          },
+        ],
+      },
+      {
+        day: "Day Five",
+        title: "Larchmont and Fairfax",
+        activities: [
+          {
+            time: "16:45",
+            description: "Ice cream at Salt & Straw on Larchmont Boulevard.",
+            places: [{ name: "Salt & Straw", near: "Larchmont Boulevard, Los Angeles" }],
+          },
+          {
+            time: "19:00",
+            description: "Dinner at Jon & Vinny's on Fairfax.",
+            places: [{ name: "Jon & Vinny's", near: "Fairfax Avenue, Los Angeles" }],
+          },
+        ],
+      },
+      {
+        day: "Day Six",
+        title: "Newport Beach, Santa Monica and Malibu",
+        activities: [
+          {
+            time: "10:00",
+            description: "Brunch at Zinqué in Lido Marina Village.",
+            places: [{ name: "Zinqué", near: "Lido Marina Village, Newport Beach, California" }],
+          },
+          {
+            time: "12:15",
+            description: "Walk along the water on Via Lido.",
+            places: [{ name: "Via Lido", near: "Newport Beach, California" }],
+          },
+          {
+            time: "17:30",
+            description: "Santa Monica Pier and Pacific Park.",
+            places: [{ name: "Santa Monica Pier", near: "Santa Monica, California" }],
+          },
+          {
+            time: "21:30",
+            description: "Dinner at Nobu Malibu.",
+            places: [{ name: "Nobu Malibu", near: "Malibu, California" }],
           },
         ],
       },

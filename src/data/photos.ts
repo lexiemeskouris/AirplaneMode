@@ -667,6 +667,30 @@ const CAPTIONS: Record<string, string> = {
   "sunday-roasts/33-w.jpg": "Carlton Tavern, Maida Vale.",
   "sunday-roasts/34-w.jpg": "The Clifton NW8, Maida Vale.",
   "sunday-roasts/35-w.jpg": "The Horseshoe, Hampstead.",
+
+  // Joshua Tree, Big Bear and LA.
+  "joshua-tree/01.jpg": "Sunrise on the Arch Rock Trail.",
+  "joshua-tree/02-w.jpg": "Arch Rock.",
+  "joshua-tree/03.jpg": "Heart Rock.",
+  "joshua-tree/04.jpg": "The giant cowboy at The Station.",
+  "joshua-tree/05.jpg": "At Crossroads Cafe.",
+  "joshua-tree/06.jpg": "The World Famous Crochet Museum.",
+  "joshua-tree/07-w.jpg": "Sunset at Keys View.",
+  "joshua-tree/08-w.jpg": "Sunrise along Desert Queen Mine Road.",
+  "joshua-tree/09-w.jpg": "The Desert Queen Mine Trail.",
+  "joshua-tree/10.jpg": "Skull Rock.",
+  "joshua-tree/11-w.jpg": "Mane Street in Pioneertown.",
+  "joshua-tree/12.jpg": "The picnic from The Dez at Hidden Valley.",
+  "joshua-tree/13-w.jpg": "Sunset at Hidden Valley.",
+  "joshua-tree/14-w.jpg": "Sunrise on the Barker Dam Nature Trail.",
+  "joshua-tree/15-w.jpg": "Big Bear Lake from Snow Summit.",
+  "joshua-tree/16-w.jpg": "The chairlift at Snow Summit.",
+  "joshua-tree/17-w.jpg": "The dock on Big Bear Lake.",
+  "joshua-tree/18.jpg": "Salt & Straw on Larchmont Boulevard.",
+  "joshua-tree/19-w.jpg": "Dinner at Jon & Vinny's.",
+  "joshua-tree/20.jpg": "Brunch at Zinqué.",
+  "joshua-tree/21-w.jpg": "Newport Harbor from Via Lido.",
+  "joshua-tree/22-w.jpg": "Pacific Park on Santa Monica Pier.",
 };
 
 export type Photo = { src: string; alt: string; caption?: string; wide?: boolean };
